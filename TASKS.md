@@ -26,7 +26,7 @@ Order (hardware critical path first; Gemini run 8 runs in parallel from `externa
 5. ~~**T58 follow-ups**~~ **done** (server#119 stop-label scoring, defs#228 D-137 base model). the Turkish `labels.stop` vs dev `advice` forbidden-pattern clash; record the base-model choice as a PROVISIONAL decision from the bake-off numbers.
 6. **T57** explain mode, server side.
 7. ~~**T70**~~ **done** (already folded into `docs/ideas/cubemx-cli.md` §4 in the run 6 review).
-9. **Platform-bus bit-rate constant** in defs gen from `platform.dbc` `Baudrate` (T77 follow-up), then repin rt-core and safety-node and replace their local 500000 / vehicle-constant use.
+9. **Platform-bus bit-rate constant** — defs#229 merged (v0.34.0 prepared, `PLATFORM_BITRATE`); **tag refused by auto mode**, user runs: `gh release create v0.34.0 -R vehicle-platform/vehicle-defs --target d065302ed04ac0c9a00eee9ac3a187feef7afc1a --title v0.34.0 --generate-notes`. Then: in defs gen from `platform.dbc` `Baudrate` (T77 follow-up), then repin rt-core and safety-node and replace their local 500000 / vehicle-constant use.
 10. **T59** grammar-constrained (GBNF) tool choice in llama.cpp (after T57 merges; D-137 settled the base model).
 8. After Gemini run 8 lands: `/external-review`, then the guard patterns from G8-5 and the RAG default from G8-3 (Claude changes both).
 
