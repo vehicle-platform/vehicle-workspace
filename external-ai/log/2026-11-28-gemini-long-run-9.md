@@ -12,9 +12,11 @@ branches:
   - vehicle-defs:ext/gemini-ride-kg
   - vehicle-mcp:ext/gemini-traceability-tests
   - vehicle-server:ext/gemini-eval-growth
+  - vehicle-server:ext/gemini-tool-grammar-setting
 prs:
   - https://github.com/vehicle-platform/vehicle-defs/pull/234
   - https://github.com/vehicle-platform/vehicle-mcp/pull/47
+  - https://github.com/vehicle-platform/vehicle-server/pull/128
 zone: yellow
 review: pending
 ---
