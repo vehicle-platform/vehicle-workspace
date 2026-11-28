@@ -28,7 +28,8 @@ Order (hardware critical path first; Gemini run 8 runs in parallel from `externa
 7. ~~**T70**~~ **done** (already folded into `docs/ideas/cubemx-cli.md` §4 in the run 6 review).
 9. **Platform-bus bit-rate constant** — defs#229 merged (v0.34.0 prepared, `PLATFORM_BITRATE`); **v0.34.0 tagged 2026-11-28** (user approved). Repin **done** (rt-core#100, safety-node#34; safety-reviewer APPROVE WITH CHANGES applied; manifest pin workspace#277).
 10. ~~**T59**~~ **done** (server#125, grammar-constrained tool choice; live measurement is Gemini G9-1).
-8. Gemini run 8 reviewed and closed (workspace#279); still open for Claude: the guard patterns from G8-5 and the RAG default from G8-3 (Claude changes both).
+11. ~~**D-138 software side**~~ **done** (defs v0.35.0 #239 + amendment #241, rt-core#102, linux-node#41; charging balance → proposal #240). Next on this list: T13 glue when the boards arrive (key-off glue + D-139 bus-off cap), Gemini run 9 review when the user says it is finished.
+8. Gemini run 8 reviewed and closed (workspace#279); still open for Claude: the guard patterns from G8-5 and the RAG default from G8-3 (Claude changes both). **G8-5 guard done** (server#131). Still open: G8-3 structural RAG fix, G8-7 re-measure.
 
 ## Cards
 
