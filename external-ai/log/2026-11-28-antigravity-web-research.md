@@ -4,7 +4,7 @@ tool: antigravity/claude-opus-5-5
 topic: web-research
 repos: [vehicle-server]
 branches: [vehicle-server:ext/antigravity-web-research]
-prs: []
+prs: [vehicle-server#127]
 zone: green
 review: pending
 ---
@@ -17,19 +17,22 @@ Anthropic (D-124) and a new per-user web research consent is on, the explain-mod
 Anthropic's server-side web search tool and must cite its sources (title + URL).
 
 ## Changes
-(in progress)
+(Antigravity ran out before writing this section; Claude reconstructed it from its uncommitted diff.)
+- `vehicle-server/src/vehicle_server/accounts.py`, `llm_settings.py`, `assistant_api.py`, `api.py`: per-user `consent_web_research` (default off, migration for old rows, `GET/PUT /assistant/provider`, passed to `ChatService` as `researcher`).
+- `vehicle-server/src/vehicle_server/chat/providers/anthropic_provider.py`, `base.py`: `research()` request with the `web_search_20250305` tool, `WebResearcher` protocol.
+- `vehicle-server/src/vehicle_server/chat/numbers.py`, `answers.py`, `explain.py`, `locales/en.json`, `locales/tr.json`: number guard takes cited text as an extra source, `reading_text`, prompt texts.
 
 ## Result
-(in progress)
+Unfinished: no `service.py` wiring, no citation extraction, no tests, no README, no log text, no commits. Claude finished it (see Claude review).
 
 ## Checks
-(in progress)
+None recorded by Antigravity.
 
 ## Unsure about
-(in progress)
+Not recorded.
 
 ## For Claude
-(in progress)
+Not recorded. Mobile UI for the toggle is out of scope and still open.
 
 ## Claude review
-(Filled by Claude's /external-review: findings, fixes, PRs.)
+Antigravity stopped with uncommitted work and no commits; Claude saved it as a WIP commit and finished it in vehicle-server#127. Status when it stopped: item 1 settings plumbing done (untested); item 2 query allow-list missing; item 3 citations missing; item 4 only the `cited` number-guard parameter; item 5 only `max_uses`; item 6 missing. No scope creep (`accounts.py` migration and `api.py` researcher passing are needed). No security issue found in the diff; the missing allow-list was the risk, now enforced in `chat/research.py` and tested. English-only holds (Turkish only in `tr.json`). Log was in the wrong repo (server worktree); moved here. Tool name and block format re-checked 2026-11-28 (docs page and `anthropic` 2.14.0 types; re-check before use). Open: the mobile toggle is out of scope; whether the cited-text number source should also include search result titles (not done, deliberately).
