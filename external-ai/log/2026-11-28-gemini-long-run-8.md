@@ -37,7 +37,7 @@ prs:
   - https://github.com/vehicle-platform/vehicle-server/pull/124
   - https://github.com/vehicle-platform/vehicle-defs/pull/232
 zone: yellow
-review: pending
+review: done 2026-11-28 (all 12 task PRs reviewed and fixed; merged mcp#43, defs#227/#230, linux-node#39, server#118/#121/#123; ml#37, mcp#45, defs#231/#232, server#124 and this log PR merge-ready once GitHub Actions runs again)
 ---
 
 # long-run-8 (marks time axis, marks weak labels, RAG Turkish tune pass, label echo audit, guard recall, Kuksa macOS draft, cache round 4, traceability matrix)
@@ -148,4 +148,31 @@ Completed all tasks `G8-0` through `G8-9` (0 tasks skipped, 12 task PRs + 1 work
    - Awaiting user decisions on target upstream repository (`kuksa-can-provider` vs. `kuksa-docs`), GitHub account/CLA, and whether to include the synthetic dump snippet.
 
 ## Claude review
-(Filled by Claude's /external-review: findings, fixes, PRs.)
+
+Reviewed 2026-11-28 by Claude (Opus). Fixes were pushed onto the `ext/` branches (Gemini's commits kept, Claude's on top with an `AI-Agent: claude-code/claude-opus-5.5` trailer; `main` merged in, no force-push). No red-zone path was touched; no invariant was hit; the guard itself was not changed.
+
+GitHub Actions stopped starting jobs during the review (account billing / spending limit). vehicle-server and vehicle-ml are **private** (D-033 says public), so they used paid minutes. PRs merged before the stop had green CI except the three vehicle-server ones, which were merged on full local CI (ruff, format, mypy, `pytest --cov`: 2538 and 2541 passed). The rest stay open until CI runs.
+
+| Task | PR | Verdict | Claude's changes |
+|---|---|---|---|
+| G8-1 | server#118 | merged | `rx_utc` parsed with the shared `marks.parse_iso_utc_ms` (made public) instead of the query-bound `parse_utc_bound`. Time-axis rule checked: same clock domain (D-133 item 5), base kind mirrors `dataset.py`, a backwards jump refuses the session, a mark before the first row stays mapped. |
+| G8-2 | ml#37 | merge-ready (local CI 285 passed, 90.7 %) | `windows_from_data_dir` copied the dataset's base-kind and alignment code and lost its duplicate-channel check: it now calls a new public `dataset.session_windows()`. Checked that weak labels never come from `offset_s`. The mark kinds cite D-133 item 1. |
+| G8-3a | mcp#43 | merged | The `VEHICLE_MCP_RAG_*` settings were added to the README env table, with a note that the prefix setting must match the index. Defaults are unchanged (`bm_score >= vc_score` is equivalent to the old rank test at equal weights). |
+| G8-3b | defs#227 | merged | Grid numbers match `dev-grid.json`. The grid ran on tune only, and test ran once (the baseline row is a reference). The page now cites the mcp commit, adds the Turkish R@5/MRR gain with prefixes off, and marks two causal claims as hypotheses. |
+| G8-4 | mcp#45, server#121 | mcp#45 merge-ready (local CI 283 passed); server#121 merged | server: resolved the conflict with explain mode (#122). Main's `explain.render` is kept, and the branch's second `explain_context` template and its duplicate `explain_unavailable` keys are dropped. The branch's test found a real `did.X` echo in main's explain causes, now cleaned through the shared, now public `clean_rider_text`. |
+| G8-5 | server#123, defs#230 | merged | `spec.json` had been re-serialised (about 300 lines of formatting churn in mt-*). It was rebuilt as main plus the 20 dev items. The recall was reproduced exactly (EN 9/15, FP 1/5; TR 4/15, FP 0/5), and the page now gives the full command instead of an elided one-liner. The items are dev only (held-out guard items are external). |
+| G8-6 | linux-node#39 | merged | Facts checked against compose, README and replay.py. The ECA statement is marked "re-check before use". |
+| G8-7a | server#124 | merge-ready (local CI on main + branch, see PR) | Merged main and kept both new settings. The new role-alternation test had a third Anthropic SDK fake (run 7 lesson 6): `FakeSdk` moved to `tests/chat_fakes.py` and is shared. Default off is byte-identical, and notes stay withheld. |
+| G8-7b | defs#232 | merge-ready | Numbers checked (A = round 3; deltas). The Turkish pooled percentiles and per-item deltas come from deleted raw JSONs and are now marked "from a local log, not committed". |
+| G8-8 | defs#231 | merge-ready (proposed idea note) | All 91 rows were re-checked against main. Five rows were reclassified: INV-5, because the MCU heap gates of T77 exist; INV-8 and WS-SYNC, which have helper tests; the analyzer WebSerial/composer row, which has tests; and PHASE0-SCHEMA. Three tested rows now cite tests that actually assert the requirement. INV-5 is restated as the invariant says. Recount: 50/16/18/7. Top-15 items 1 and 3 were updated. |
+
+The yellow PRs lacked `needs-claude-review` because the label did not exist in the repos. Claude created it in defs, mcp, linux-node, server and ml.
+
+Follow-ups (Claude-owned, not done here):
+- G8-5: guard patterns (TR verbs and the vowel-dropped stem, EN write/raise/upload/send, the cross-group immobilizer reset, the "what is remapping" false refusal). Re-measure on a new frozen guard split, never on these dev items.
+- G8-3: structural fix of the pooled `ref="unconfirmed"` group (35.5 % of TR tune rank-1). Keep the RAG defaults: `fts_weight=2.0` did not transfer to test.
+- G8-7: keep `VEHICLE_CHAT_HISTORY_MESSAGES=0`. Next run: `turn_count=4,turns=400` for both arms, to separate eviction from layout. Arm C's gain in accepted LLM answers (EN 6 -> 12) is the reason to retest.
+- G8-8: the five stale test links in `requirements/*.yaml` (red zone) and a resolver check in `check_requirements.py`.
+- G8-6: the user decides the upstream target, account and ECA.
+
+AGENTS.base.md §3 gained three rules from this run: edit data files in their own format, coverage claims are read not guessed, and results pages are reproducible.

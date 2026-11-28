@@ -50,6 +50,9 @@ You are an AI coding tool (Codex, Gemini, DeepSeek, Cursor, Aider, Copilot, …)
 - **Totals over the full data, each value once.** Counts are computed before a list is truncated; a quantity is not repeated as a raw field next to it; a missing input becomes a `warnings` entry, never a silent null; an unknown category is its own bucket.
 - **A scripted multi-step run stops at the first failed step** (conversation, retry chain, migration) and marks the rest as not run; cleanup in `finally` never masks the original error.
 - **Diagram and topology facts are checked per arrow** against the code or the DBC: who transmits on which bus, which services a node sends.
+- **Edit data files in their own format.** Add items to a JSON/YAML/ARB file in the style the file already uses; never re-serialise it (a diff that reformats untouched lines is a finding).
+- **Coverage claims are read, not guessed.** "Tested" names a test whose assertions check the requirement; before writing "untested" or "no test exists", grep the tests and the CI workflows of every repo that could hold one.
+- **Results pages are reproducible.** Every command is complete and runnable (no `...`), and every figure from a file that is not committed (a deleted raw JSON, a local log) is marked "from a local log, not committed".
 
 ## 4. Workflow
 
