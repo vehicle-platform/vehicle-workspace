@@ -5,11 +5,14 @@ topic: long-run-9
 repos:
   - vehicle-workspace
   - vehicle-defs
+  - vehicle-mcp
 branches:
   - vehicle-workspace:ext/gemini-long-run-9-log
   - vehicle-defs:ext/gemini-ride-kg
-prs: []
-zone: green
+  - vehicle-mcp:ext/gemini-traceability-tests
+prs:
+  - https://github.com/vehicle-platform/vehicle-defs/pull/234
+zone: yellow
 review: pending
 ---
 
