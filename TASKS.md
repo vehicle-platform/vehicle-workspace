@@ -19,13 +19,15 @@ Then say "tags ready" and start T1.
 
 Order (hardware critical path first; Gemini run 8 runs in parallel from `external-ai/tasks/2026-11-28-gemini-long-run-8.md`). Mark each line done with its PRs; a new session resumes at the first open line.
 
-1. Close Gemini run 7: merge defs#221-#225, server#117, the workspace review PR; roots back to main, prune, rules sync per repo (STATUS item 0).
-2. **T77** the board-free T13 subset (rt-core first, then safety-node; draft PRs, `safety-reviewer` before merge). T67 Renode boot is already on main (rt-core `fa4b642`); extend its checks with T77's boot outputs.
-3. STATUS refresh: item 1 (CubeMX) is stale; rt-core#95 / safety-node#29 merged 2026-11-27.
-4. **T71** CI pre-checks on `ext/` branches (`.github/` is red: Claude only).
-5. **T58 follow-ups:** the Turkish `labels.stop` vs dev `advice` forbidden-pattern clash; record the base-model choice as a PROVISIONAL decision from the bake-off numbers.
+1. ~~Close Gemini run 7~~ **done** (defs#221-#225, server#117, workspace#272/#273). Rules sync per repo still open: Gemini run 8 is working in the root checkouts.
+2. ~~**T77**~~ **done** (rt-core#98, safety-node#32; two safety-review rounds each, APPROVE WITH CHANGES applied). The board-free T13 subset (rt-core first, then safety-node; draft PRs, `safety-reviewer` before merge). T67 Renode boot is already on main (rt-core `fa4b642`); extend its checks with T77's boot outputs.
+3. ~~STATUS refresh~~ **done** (with the v0.34.0 manifest pin).
+4. ~~**T71**~~ **done** (workspace#274 reusable workflow + 11 caller PRs pinned to a workspace commit). First real run: the next `ext/` push.
+5. ~~**T58 follow-ups**~~ **done** (server#119 stop-label scoring, defs#228 D-137 base model). the Turkish `labels.stop` vs dev `advice` forbidden-pattern clash; record the base-model choice as a PROVISIONAL decision from the bake-off numbers.
 6. **T57** explain mode, server side.
-7. **T70** CubeMX CLI reference (fold the local install notes in).
+7. ~~**T70**~~ **done** (already folded into `docs/ideas/cubemx-cli.md` §4 in the run 6 review).
+9. **Platform-bus bit-rate constant** — defs#229 merged (v0.34.0 prepared, `PLATFORM_BITRATE`); **v0.34.0 tagged 2026-11-28** (user approved). Repin of rt-core and safety-node with `PLATFORM_BITRATE` in the FDCAN boot checks: `claude/platform-bitrate` in both (safety review before merge).
+10. **T59** grammar-constrained (GBNF) tool choice in llama.cpp (after T57 merges; D-137 settled the base model).
 8. After Gemini run 8 lands: `/external-review`, then the guard patterns from G8-5 and the RAG default from G8-3 (Claude changes both).
 
 ## Cards
