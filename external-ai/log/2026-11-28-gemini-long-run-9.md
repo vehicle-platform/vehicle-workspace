@@ -6,12 +6,15 @@ repos:
   - vehicle-workspace
   - vehicle-defs
   - vehicle-mcp
+  - vehicle-server
 branches:
   - vehicle-workspace:ext/gemini-long-run-9-log
   - vehicle-defs:ext/gemini-ride-kg
   - vehicle-mcp:ext/gemini-traceability-tests
+  - vehicle-server:ext/gemini-eval-growth
 prs:
   - https://github.com/vehicle-platform/vehicle-defs/pull/234
+  - https://github.com/vehicle-platform/vehicle-mcp/pull/47
 zone: yellow
 review: pending
 ---
