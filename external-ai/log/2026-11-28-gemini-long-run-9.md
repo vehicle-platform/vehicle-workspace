@@ -4,8 +4,10 @@ tool: gemini-cli/gemini-4
 topic: long-run-9
 repos:
   - vehicle-workspace
+  - vehicle-defs
 branches:
   - vehicle-workspace:ext/gemini-long-run-9-log
+  - vehicle-defs:ext/gemini-ride-kg
 prs: []
 zone: green
 review: pending
