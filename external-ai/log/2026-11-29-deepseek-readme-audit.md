@@ -21,7 +21,7 @@ prs:
   - https://github.com/vehicle-platform/vehicle-mcp/pull/50
   - https://github.com/vehicle-platform/vehicle-server/pull/134
 zone: yellow
-review: pending
+review: done 2026-11-29 (audit finished by a Claude subagent after the DeepSeek limit; PRs rt-core#103, conn#68, mcp#50, server#134 and workspace#290 merged, 5 repos clean)
 ---
 
 # README truth audit
