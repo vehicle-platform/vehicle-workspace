@@ -17,6 +17,7 @@ branches:
   - vehicle-mcp:ext/deepseek-readme-audit
 prs:
   - https://github.com/vehicle-platform/vehicle-rt-core/pull/103
+  - https://github.com/vehicle-platform/vehicle-connectivity-node/pull/68
 zone: yellow
 review: pending
 ---
@@ -35,7 +36,8 @@ Fix only what is plainly wrong; no reformatting, no new sections.
 - vehicle-analyzer: no README change (all named paths exist, submodule v0.31.0, `npm test` 485 passed, build OK).
 - vehicle-ml: no README change (all named paths exist, submodule v0.33.0, 285 tests pass, ruff clean, CLI help exits 0).
 - vehicle-rt-core: `README.md` fixed (stale "once the board is chosen" wording; CubeMX image exists in `cubemx/` but is not wired into the root build).
-- (in progress: connectivity-node, hil-bench, linux-node, mcp)
+- vehicle-connectivity-node: `README.md` fixed (tester handover wording; RX queue is 64 frames in every build since D-080).
+- (in progress: hil-bench, linux-node, mcp)
 
 ## Result
 
@@ -106,6 +108,21 @@ but not part of the root build (T13). README now says the image exists and is no
 - Not run: `target-m7-debug` (no `arm-none-eabi-gcc` on this host); cppcheck/`host-tsan` (README-only
   change, no code touched).
 
+### vehicle-connectivity-node
+Every module, path and env named in `README.md` exists (`src/HondaCANModule*`, `src/DiscoveryScan.h`,
+`src/TesterLatch.h`, `src/CanCapture*`, `src/hal/Twai*`, `src/hal/CanRxQueue.h`,
+`src/RiderInputCore.h`, `src/TesterStatsTracker.h`, `scripts/native_tests.sh`,
+`platformio_local.ini.example`, `sdkconfig.defaults` with the TWAI listen-only errata fix,
+`external/vehicle-defs/gen/c/conn/ble_schema.h`; envs `esp32-s3-devkitc-1`, `-mock`, `-listen-only`,
+`-probe`, `native`; submodule v0.31.0). The cppcheck command in the README is byte-for-byte the CI
+command. Stale-term grep: no hits. Fixed: "Until `vehicle-rt-core` exists" (rt-core exists now; the
+node stays the temporary tester until rt-core takes over, D-021/D-023) and "32 in the other builds"
+for the RX queue (D-080 made it 64 in every build; `src/hal/CanRxQueue.h` has no 32 branch).
+- `scripts/native_tests.sh`: all native suites pass.
+- cppcheck 2.22.0 with the README/CI flags: 21/21 files, no findings.
+- Not run: `pio run -e esp32-s3-devkitc-1-mock` and `pio test -e native` (PlatformIO not installed
+  on this host); `pio run` for the other envs (same reason).
+
 ## Checks
 - vehicle-server: `uv sync --locked --all-extras` OK; `uv run pytest` 2648 passed; `ruff check .` OK;
   `ruff format --check .` 198 files; CLI helps exit 0; `make_demo_session` exit 0.
@@ -114,6 +131,7 @@ but not part of the root build (T13). README now says the image exists and is no
 - vehicle-ml: `uv sync` OK; `uv run pytest` 285 passed; `uv run ruff check .` OK; CLI helps and
   `list-models` exit 0.
 - vehicle-rt-core: host-tests configure/build/ctest 58/58 passed.
+- vehicle-connectivity-node: `scripts/native_tests.sh` all suites pass; cppcheck 2.22.0 clean.
 
 ## Unsure about
 - (in progress)
