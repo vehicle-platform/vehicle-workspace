@@ -74,6 +74,18 @@ class Trailer(unittest.TestCase):
             sh(repo, "merge", "-q", "--no-ff", "-m", "Merge main", "main")
             self.assertTrue(ext_precheck.check_trailer(repo, "origin/main")[0])
 
+    def test_claude_review_commit_exempt(self) -> None:
+        with tempfile.TemporaryDirectory() as d:
+            repo = make_repo(Path(d), "r")
+            sh(repo, "checkout", "-q", "-b", "ext/x")
+            commit(repo, "a.txt", "feat: a\n\nAI-Agent: gemini-cli/gemini-4")
+            commit(repo, "b.txt", "fix: b\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>")
+            ok, msgs = ext_precheck.check_trailer(repo, "origin/main")
+            self.assertTrue(ok)
+            self.assertIn("1 Claude review", "\n".join(msgs))
+            commit(repo, "c.txt", "fix: c\n\nCo-Authored-By: Someone <someone@example.invalid>")
+            self.assertFalse(ext_precheck.check_trailer(repo, "origin/main")[0])
+
     def test_malformed_value(self) -> None:
         with tempfile.TemporaryDirectory() as d:
             repo = make_repo(Path(d), "r")
