@@ -15,7 +15,8 @@ branches:
   - vehicle-hil-bench:ext/deepseek-readme-audit
   - vehicle-linux-node:ext/deepseek-readme-audit
   - vehicle-mcp:ext/deepseek-readme-audit
-prs: []
+prs:
+  - https://github.com/vehicle-platform/vehicle-rt-core/pull/103
 zone: yellow
 review: pending
 ---
@@ -33,7 +34,8 @@ Fix only what is plainly wrong; no reformatting, no new sections.
 - vehicle-mobile: no README change (all named paths exist, submodule v0.31.0, `tool/l10n_merge.py` exits 0 with no diff).
 - vehicle-analyzer: no README change (all named paths exist, submodule v0.31.0, `npm test` 485 passed, build OK).
 - vehicle-ml: no README change (all named paths exist, submodule v0.33.0, 285 tests pass, ruff clean, CLI help exits 0).
-- (in progress: rt-core, connectivity-node, hil-bench, linux-node, mcp)
+- vehicle-rt-core: `README.md` fixed (stale "once the board is chosen" wording; CubeMX image exists in `cubemx/` but is not wired into the root build).
+- (in progress: connectivity-node, hil-bench, linux-node, mcp)
 
 ## Result
 
@@ -89,6 +91,21 @@ the submodule pin v0.33.0 matches `external/vehicle-defs`. Stale-term grep: no h
 - Not run: `dataset`/`evaluate` against real session data, model downloads and `verify` with real
   weights (no data dir / multi-GB downloads).
 
+### vehicle-rt-core
+Named paths exist (`src/hal/{can_port.h,hal_time.h,host/}`, `src/services/`, `src/features/uds/`,
+`src/app/host/`, `tests/host/`, `cmake/`, `external/vehicle-defs/gen/c/rt_core`); the submodule pin
+v0.35.0 matches `external/vehicle-defs`; presets `host-tests` and `target-m7-debug` exist and the
+`ARM_TOOLCHAIN_DIR` cache variable is honoured. Stale-term grep: no hits. Fixed: the layout said
+`stm32/ once the board is chosen` and the build section said the CubeMX project, startup code and
+linker script "are added once the board is chosen"; the board is chosen (NUCLEO-H743ZI2, D-118) and
+`cubemx/` holds the project image (startup, linker script, clock and MPU init), compiling standalone
+but not part of the root build (T13). README now says the image exists and is not wired in, and that
+`src/hal/stm32/` does not exist yet.
+- `cmake --preset host-tests && cmake --build --preset host-tests && ctest --preset host-tests`:
+  58/58 passed.
+- Not run: `target-m7-debug` (no `arm-none-eabi-gcc` on this host); cppcheck/`host-tsan` (README-only
+  change, no code touched).
+
 ## Checks
 - vehicle-server: `uv sync --locked --all-extras` OK; `uv run pytest` 2648 passed; `ruff check .` OK;
   `ruff format --check .` 198 files; CLI helps exit 0; `make_demo_session` exit 0.
@@ -96,6 +113,7 @@ the submodule pin v0.33.0 matches `external/vehicle-defs`. Stale-term grep: no h
 - vehicle-analyzer: `npm ci` OK; `npm test` 485 passed; `npm run build` OK.
 - vehicle-ml: `uv sync` OK; `uv run pytest` 285 passed; `uv run ruff check .` OK; CLI helps and
   `list-models` exit 0.
+- vehicle-rt-core: host-tests configure/build/ctest 58/58 passed.
 
 ## Unsure about
 - (in progress)
