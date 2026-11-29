@@ -38,7 +38,8 @@ Fix only what is plainly wrong; no reformatting, no new sections.
 - vehicle-rt-core: `README.md` fixed (stale "once the board is chosen" wording; CubeMX image exists in `cubemx/` but is not wired into the root build).
 - vehicle-connectivity-node: `README.md` fixed (tester handover wording; RX queue is 64 frames in every build since D-080).
 - vehicle-hil-bench: no README change (the repo is an explicit skeleton; the named `simulator/`, `host/`, `scenarios/`, `vehicles/cl250/` are the planned layout, and `ARCHITECTURE.md` §9 exists).
-- (in progress: linux-node, mcp)
+- vehicle-linux-node: no README change (all named paths and console scripts exist, submodule v0.35.0, the replay command reproduces the documented values).
+- (in progress: mcp)
 
 ## Result
 
@@ -130,6 +131,20 @@ files. The `simulator/`, `host/`, `scenarios/` and `vehicles/cl250/` bullets are
 not existing paths, and the status line makes that explicit; `vehicle-defs/docs/ARCHITECTURE.md` §9
 ("Repo setup order") exists. Stale-term grep: no hits. No change made, no PR.
 - No checks: no build system or tests exist yet.
+
+### vehicle-linux-node
+Every path, console script and extra named in `README.md` exists (`deploy/install.sh`,
+`deploy/README.md`, `deploy/systemd/`, `docker-compose.yml`, `docker-compose.replay.yml`,
+`vehicle-linux-node-replay`, `-ldw` (extra `ldw`), `-blackbox` (extra `kuksa`), `-nodehealth`
+(extra `kuksa`); submodule v0.35.0; `dbc/platform.dbc`, `gen/vss/vss_dbc.json`). Stale-term grep:
+no hits. No change made.
+- `uv sync --locked`: OK. `uv run vehicle-linux-node-replay /tmp/ln-replay`: writes
+  `platform_replay.log` and `expected.json`; `Vehicle.Speed` = 94.35 and
+  `Vehicle.Powertrain.CombustionEngine.Speed` = 6062, matching the README.
+- `uv run ruff check .`, `uv run ruff format --check .` (55 files), `uv run pytest` (173 passed,
+  3 skipped): pass.
+- Not run: the colima/Docker replay stack and the container read-back (no Docker/colima on this
+  host); `--extra kuksa` install (network, not needed for the replay command).
 
 ## Checks
 - vehicle-server: `uv sync --locked --all-extras` OK; `uv run pytest` 2648 passed; `ruff check .` OK;
