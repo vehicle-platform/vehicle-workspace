@@ -37,7 +37,8 @@ Fix only what is plainly wrong; no reformatting, no new sections.
 - vehicle-ml: no README change (all named paths exist, submodule v0.33.0, 285 tests pass, ruff clean, CLI help exits 0).
 - vehicle-rt-core: `README.md` fixed (stale "once the board is chosen" wording; CubeMX image exists in `cubemx/` but is not wired into the root build).
 - vehicle-connectivity-node: `README.md` fixed (tester handover wording; RX queue is 64 frames in every build since D-080).
-- (in progress: hil-bench, linux-node, mcp)
+- vehicle-hil-bench: no README change (the repo is an explicit skeleton; the named `simulator/`, `host/`, `scenarios/`, `vehicles/cl250/` are the planned layout, and `ARCHITECTURE.md` §9 exists).
+- (in progress: linux-node, mcp)
 
 ## Result
 
@@ -122,6 +123,13 @@ for the RX queue (D-080 made it 64 in every build; `src/hal/CanRxQueue.h` has no
 - cppcheck 2.22.0 with the README/CI flags: 21/21 files, no findings.
 - Not run: `pio run -e esp32-s3-devkitc-1-mock` and `pio test -e native` (PlatformIO not installed
   on this host); `pio run` for the other envs (same reason).
+
+### vehicle-hil-bench
+`README.md` says "skeleton, no code yet"; the repo holds only the docs, license and shared Claude
+files. The `simulator/`, `host/`, `scenarios/` and `vehicles/cl250/` bullets are the planned layout,
+not existing paths, and the status line makes that explicit; `vehicle-defs/docs/ARCHITECTURE.md` §9
+("Repo setup order") exists. Stale-term grep: no hits. No change made, no PR.
+- No checks: no build system or tests exist yet.
 
 ## Checks
 - vehicle-server: `uv sync --locked --all-extras` OK; `uv run pytest` 2648 passed; `ruff check .` OK;
