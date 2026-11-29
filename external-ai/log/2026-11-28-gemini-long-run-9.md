@@ -16,7 +16,8 @@ branches:
   - vehicle-defs:ext/gemini-tool-grammar-results
   - vehicle-server:ext/gemini-router-endpoint
   - vehicle-defs:ext/gemini-router-phraser
-  - vehicle-mcp:claude/eval-mcp
+  - vehicle-mcp:claude/rag-unconfirmed
+  - vehicle-defs:claude/req-links
   - vehicle-server:claude/no-reassurance
 prs:
   - https://github.com/vehicle-platform/vehicle-defs/pull/234
