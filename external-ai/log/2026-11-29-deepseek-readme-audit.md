@@ -30,7 +30,10 @@ Fix only what is plainly wrong; no reformatting, no new sections.
 ## Changes
 - vehicle-workspace: no README change (`README.md` is clean; `external-ai/README.md` is red, its findings are under *For Claude*).
 - vehicle-server: no README change (all named paths exist, all CLI help commands and the test suite pass).
-- (in progress)
+- vehicle-mobile: no README change (all named paths exist, submodule v0.31.0, `tool/l10n_merge.py` exits 0 with no diff).
+- vehicle-analyzer: no README change (all named paths exist, submodule v0.31.0, `npm test` 485 passed, build OK).
+- vehicle-ml: no README change (all named paths exist, submodule v0.33.0, 285 tests pass, ruff clean, CLI help exits 0).
+- (in progress: rt-core, connectivity-node, hil-bench, linux-node, mcp)
 
 ## Result
 
@@ -59,8 +62,40 @@ Stale-term grep: no hits. No change made.
 - Not run: `docker compose` commands, `serve`/`chat-eval` against a live server, `llama-server`,
   `pip install vehicle-mcp`, `uv sync --extra mdf4` (hardware/service/network).
 
+### vehicle-mobile
+Every file/directory named in `README.md` exists (all `lib/` paths, `tool/l10n_merge.py`, `test/`,
+`l10n.yaml`, `l10n/`, `docs/`, `.github/workflows/`); the submodule pin v0.31.0 matches
+`external/vehicle-defs`. Stale-term grep: no hits. No change made.
+- `git submodule update --init`: OK (v0.31.0).
+- `python3 tool/l10n_merge.py`: exit 0, no diff.
+- Not run: `flutter pub get`, `flutter analyze`, `flutter test`, `flutter build apk` — Flutter SDK
+  is not installed on this host.
+
+### vehicle-analyzer
+Every file/directory named in `README.md` exists; the submodule pin v0.31.0 matches
+`external/vehicle-defs`. Stale-term grep: no hits. No change made.
+- `git submodule update --init`, `npm ci`, `npm test` (67 files / 485 tests passed), `npm run build`:
+  pass (Vite chunk-size warning only).
+
+### vehicle-ml
+Every file/directory named in `README.md` exists (`configs/physics_cl250.toml`,
+`src/vehicle_ml/{physics/{cooling,charging,gearing,rls,config},baseline,defs,data/naming}.py`,
+`src/vehicle_ml/ride_llm/{bakeoff/{models.json,...},eval/heldout}`, `external/vehicle-defs/gen/python`);
+the submodule pin v0.33.0 matches `external/vehicle-defs`. Stale-term grep: no hits. No change made.
+- `uv sync`, `uv run pytest` (285 passed), `uv run ruff check .`: pass.
+- `uv run vehicle-ml --help`, `dataset --help`, `evaluate --help`, `marks --help` and
+  `uv run python -m vehicle_ml.ride_llm.bakeoff --help|verify --help|list-models`: exit 0
+  (`list-models` prints the registry without network).
+- Not run: `dataset`/`evaluate` against real session data, model downloads and `verify` with real
+  weights (no data dir / multi-GB downloads).
+
 ## Checks
-- (per repo, filled as each finishes)
+- vehicle-server: `uv sync --locked --all-extras` OK; `uv run pytest` 2648 passed; `ruff check .` OK;
+  `ruff format --check .` 198 files; CLI helps exit 0; `make_demo_session` exit 0.
+- vehicle-mobile: submodule v0.31.0; `tool/l10n_merge.py` exit 0; Flutter checks not run (SDK absent).
+- vehicle-analyzer: `npm ci` OK; `npm test` 485 passed; `npm run build` OK.
+- vehicle-ml: `uv sync` OK; `uv run pytest` 285 passed; `uv run ruff check .` OK; CLI helps and
+  `list-models` exit 0.
 
 ## Unsure about
 - (in progress)
