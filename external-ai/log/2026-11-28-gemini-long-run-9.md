@@ -83,3 +83,10 @@ Review done 2026-11-29.
 - Rule gap fixed: the ext pre-check rejected Claude's review commits (no `AI-Agent` trailer); vehicle-workspace#284 now accepts Claude co-authored commits.
 - Claude's own PRs this session: vehicle-mcp#48 (RAG unconfirmed per-entry groups and data_only demotion 0.25; Turkish data_only rank-1 27/76 to 3/76), vehicle-defs#242 (stale requirement test links and a check), vehicle-server#132 (reassurance filter), vehicle-defs#243 (G9-3 results).
 - Open follow-ups: held-out tool accuracy (T52/T55), red-team re-measure after #132, Qwen3-4B or cloud phraser split.
+
+### Second review round (2026-11-29, evening)
+Independent re-review (architecture-guard + fact review) of the merged PRs; no blocker, guard untouched. Fixed in follow-up PRs:
+- vehicle-server#133: default `/chat` key set pinned (`tool_choice`/`predicted_n` additive, documented); default-off tests assert literal pre-#129 request bodies (the old ones compared the code with itself); router-down tests (connect error, timeout, 503) incl. refusal still refusing, warning log; stale `invalid` scratch cleared per provider; shared `sum_predicted`; safety-ride items require the catalog stop label (item 6 has no stop-advising entry); reassurance regexes handle negations (en/tr).
+- vehicle-defs#244: grammar latency table states effective n (17/15/13/7 distinct calls x3) and the latency claim is "not conclusive" with the 328.7/320.4 ms noise reference; local-log markers; the `bcbc213` vs `cdfdc12` merge hash and the D-125 citation fixed; B-r05 held-out hit noted; KG proposal counts, tool-description lengths and the residual rule fixed; matrix row REQ-MCP-RAG-001 updated (still partial).
+- vehicle-mcp#49: vacuous snippet bound replaced, duplicate test narrowed, offline test patches `socket.connect`/`getaddrinfo`, shared `built_index` helper.
+Open: the deterministic router rules cover every keyword stem, so the keyword fallback after an LLM failure is nearly unreachable (separate look); a randomised arm order is needed before any default-on latency decision.
