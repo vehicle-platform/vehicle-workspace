@@ -23,7 +23,7 @@ Always start it at the workspace root (`vehicle-platform/`), like Claude Code, s
 
 Check your tool's own documentation if it does not pick the file up.
 
-**Pitfall:** the workspace `.gitignore` ignores the 11 repos (`/vehicle-*/`), and some tools hide gitignored files from their search and indexing. If the tool says it cannot find a repo's files, either turn off its gitignore filtering for this folder, or start it inside that repo (each repo carries a synced `AGENTS.md`) and write the log text into the PR description.
+**Pitfall:** the workspace `.gitignore` ignores the 12 platform repos (`/vehicle-*/`), and some tools hide gitignored files from their search and indexing. If the tool says it cannot find a repo's files, either turn off its gitignore filtering for this folder, or start it inside that repo (each repo carries a synced `AGENTS.md`) and write the log text into the PR description.
 
 First prompt that works with any tool:
 
@@ -35,7 +35,7 @@ Green/yellow work with tests: vehicle-mobile screens, vehicle-server ingestion/r
 
 ## Keep for Claude
 
-Everything red in `zones.json`: vehicle-defs (signals, codegen), `DECISIONS.md`, safety-node, io-node, rt-core cornering/UDS/heartbeat/E2E/watchdog, conn's vehicle-bus tester, releases and pins.
+Everything red in `zones.json`: vehicle-defs (signals, codegen), `DECISIONS.md`, safety-node, rt-core cornering/UDS/heartbeat/E2E/watchdog, conn's vehicle-bus tester, releases and pins.
 
 ## Afterwards, in Claude Code
 
