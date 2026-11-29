@@ -28,6 +28,9 @@ from pathlib import Path
 
 LABEL = "needs-claude-review"
 TRAILER_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]*/[A-Za-z0-9][A-Za-z0-9._:+-]*$")
+# A Claude review commit on top of an ext/ branch (external-review step 4) carries Claude's
+# Co-Authored-By trailer instead of an AI-Agent trailer.
+CLAUDE_COAUTHOR_RE = re.compile(r"^Claude\b.*<noreply@anthropic\.com>$")
 LOG_DIR = "external-ai/log"
 HERE = Path(__file__).resolve().parent
 
@@ -96,21 +99,33 @@ def check_zones(caller: Path, base: str, workspace: Path, event: dict | None) ->
 
 
 def check_trailer(caller: Path, base: str) -> tuple[bool, list[str]]:
-    out = git(caller, "log", "--no-merges", f"{base}..HEAD", "--format=%H%x1f%s%x1f%(trailers:key=AI-Agent,valueonly,separator=%x2C)%x1e")
+    out = git(
+        caller,
+        "log",
+        "--no-merges",
+        f"{base}..HEAD",
+        "--format=%H%x1f%s%x1f%(trailers:key=AI-Agent,valueonly,separator=%x2C)"
+        "%x1f%(trailers:key=Co-Authored-By,valueonly,separator=%x2C)%x1e",
+    )
     bad: list[str] = []
     n = 0
+    claude = 0
     for rec in out.split("\x1e"):
         rec = rec.strip("\n")
         if not rec:
             continue
         n += 1
-        sha, subject, value = (rec.split("\x1f") + ["", ""])[:3]
+        sha, subject, value, coauthors = (rec.split("\x1f") + ["", "", ""])[:4]
         value = value.strip()
+        if not value and any(CLAUDE_COAUTHOR_RE.match(c.strip()) for c in coauthors.split(",")):
+            claude += 1  # Claude's review commit on top of the external work
+            continue
         if not value or not all(TRAILER_RE.match(v.strip()) for v in value.split(",")):
             bad.append(f"{sha[:10]} {subject}  (trailer: {value or 'missing'})")
     if bad:
         return False, [f"::error::{len(bad)} of {n} commit(s) lack a valid `AI-Agent: <tool>/<model>` trailer:"] + [f"  {b}" for b in bad]
-    return True, [f"{n} commit(s), all carry an AI-Agent trailer"]
+    extra = f" ({claude} Claude review commit(s))" if claude else ""
+    return True, [f"{n} commit(s), all carry an AI-Agent trailer{extra}"]
 
 
 # ---- log ---------------------------------------------------------------------------------

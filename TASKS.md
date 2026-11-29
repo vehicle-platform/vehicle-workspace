@@ -24,11 +24,12 @@ Order (hardware critical path first; Gemini run 8 runs in parallel from `externa
 3. ~~STATUS refresh~~ **done** (with the v0.34.0 manifest pin).
 4. ~~**T71**~~ **done** (workspace#274 reusable workflow + 11 caller PRs pinned to a workspace commit). First real run: the next `ext/` push.
 5. ~~**T58 follow-ups**~~ **done** (server#119 stop-label scoring, defs#228 D-137 base model). the Turkish `labels.stop` vs dev `advice` forbidden-pattern clash; record the base-model choice as a PROVISIONAL decision from the bake-off numbers.
-6. **T57** explain mode, server side.
+6. ~~**T57**~~ **done** (server#122).
 7. ~~**T70**~~ **done** (already folded into `docs/ideas/cubemx-cli.md` §4 in the run 6 review).
-9. **Platform-bus bit-rate constant** — defs#229 merged (v0.34.0 prepared, `PLATFORM_BITRATE`); **v0.34.0 tagged 2026-11-28** (user approved). Repin of rt-core and safety-node with `PLATFORM_BITRATE` in the FDCAN boot checks: `claude/platform-bitrate` in both (safety review before merge).
-10. **T59** grammar-constrained (GBNF) tool choice in llama.cpp (after T57 merges; D-137 settled the base model).
-8. After Gemini run 8 lands: `/external-review`, then the guard patterns from G8-5 and the RAG default from G8-3 (Claude changes both).
+9. **Platform-bus bit-rate constant** — defs#229 merged (v0.34.0 prepared, `PLATFORM_BITRATE`); **v0.34.0 tagged 2026-11-28** (user approved). Repin **done** (rt-core#100, safety-node#34; safety-reviewer APPROVE WITH CHANGES applied; manifest pin workspace#277).
+10. ~~**T59**~~ **done** (server#125, grammar-constrained tool choice; live measurement is Gemini G9-1).
+11. ~~**D-138 software side**~~ **done** (defs v0.35.0 #239 + amendment #241, rt-core#102, linux-node#41; charging balance → proposal #240). Next on this list: T13 glue when the boards arrive (key-off glue + D-139 bus-off cap), Gemini run 9 review when the user says it is finished.
+8. Gemini run 8 reviewed and closed (workspace#279); still open for Claude: the guard patterns from G8-5 and the RAG default from G8-3 (Claude changes both). **G8-5 guard done** (server#131). Still open: G8-3 structural RAG fix, G8-7 re-measure.
 
 ## Cards
 
