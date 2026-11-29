@@ -18,6 +18,8 @@ branches:
 prs:
   - https://github.com/vehicle-platform/vehicle-rt-core/pull/103
   - https://github.com/vehicle-platform/vehicle-connectivity-node/pull/68
+  - https://github.com/vehicle-platform/vehicle-mcp/pull/50
+  - https://github.com/vehicle-platform/vehicle-server/pull/134
 zone: yellow
 review: pending
 ---
@@ -39,7 +41,8 @@ Fix only what is plainly wrong; no reformatting, no new sections.
 - vehicle-connectivity-node: `README.md` fixed (tester handover wording; RX queue is 64 frames in every build since D-080).
 - vehicle-hil-bench: no README change (the repo is an explicit skeleton; the named `simulator/`, `host/`, `scenarios/`, `vehicles/cl250/` are the planned layout, and `ARCHITECTURE.md` §9 exists).
 - vehicle-linux-node: no README change (all named paths and console scripts exist, submodule v0.35.0, the replay command reproduces the documented values).
-- (in progress: mcp)
+- vehicle-mcp: `README.md` fixed by Claude (the DeepSeek session ended before this repo): `get_ride_marks` row added, tool count 14 -> 15, spec budget numbers (about 4.2k, test budget 4342), `ride_marks()` in the HistorySource list. PR #50.
+- vehicle-server: Claude replaced the stale `dataset.py` line-number pointer with `session_windows()`. PR #134.
 
 ## Result
 
@@ -157,19 +160,32 @@ no hits. No change made.
 - vehicle-connectivity-node: `scripts/native_tests.sh` all suites pass; cppcheck 2.22.0 clean.
 
 ## Unsure about
-- (in progress)
+- `vehicle-mcp/README.md`: `VEHICLE_MCP_RAG_DATA_ONLY_WEIGHT` exists in `knowledge/settings.py` but is not in the env table; left as is.
 
 ## For Claude
 - `vehicle-workspace/external-ai/README.md:26` (red zone): "the workspace `.gitignore` ignores the 11
   repos (`/vehicle-*/`)" — the org has 12 platform repos and `/vehicle-*/` matches all 12; count is stale.
 - `vehicle-workspace/external-ai/README.md:38` (red zone): "Keep for Claude" lists `io-node`, which is
   retired by D-072 (still red in zones.json, so not plainly wrong; wording check only).
-- `vehicle-server/README.md:215`: "`vehicle-ml/src/vehicle_ml/dataset.py` (line 164: the kind with the
-  most rows ...)" — the kind selection is now at lines 174-175; line 164 is inside
-  `session_windows()`'s signature.
 - `vehicle-server/README.md:444`: "`vehicle-defs/docs/test-results/chat-eval/`" exists on defs main but
   not in the pinned v0.33.0 submodule (only `docs/test-results/README.md` and `llm-bench` at that tag);
   left as is because it names the defs repo, not the submodule copy.
 
 ## Claude review
-(Filled by Claude's /external-review: findings, fixes, PRs.)
+Audit continued and finished by a Claude subagent after DeepSeek's usage limit ended (2026-11-29).
+DeepSeek's rt-core (#103) and connectivity-node (#68) edits were reviewed against `cubemx/README.md`,
+`src/hal/CanRxQueue.h` and D-080: correct, unchanged. No-change results for mobile, analyzer, ml,
+hil-bench, linux-node and workspace `README.md` were accepted from DeepSeek's recorded checks.
+
+| Repo | PR | Fixes | Left for Claude |
+|---|---|---|---|
+| vehicle-workspace | clean | 0 | 2 (red `external-ai/README.md`: "11 repos" -> 12 at line 26; `io-node` wording at line 38) |
+| vehicle-server | #134 | 1 | 1 (`docs/test-results/chat-eval/` not in the pinned defs tag) |
+| vehicle-mobile | clean | 0 | 0 |
+| vehicle-analyzer | clean | 0 | 0 |
+| vehicle-ml | clean | 0 | 0 |
+| vehicle-rt-core | #103 | 1 | 0 |
+| vehicle-connectivity-node | #68 | 2 | 0 |
+| vehicle-hil-bench | clean | 0 | 0 |
+| vehicle-linux-node | clean | 0 | 0 |
+| vehicle-mcp | #50 | 4 | 1 (undocumented DATA_ONLY_WEIGHT env) |
