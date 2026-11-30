@@ -16,7 +16,7 @@ repos:
     url: https://github.com/vehicle-platform/vehicle-connectivity-node.git
     ref: v0.5.0           # commit b338831 (pins defs v0.27.0); v0.4.0 = ceac244 (E-21: an unlocked 0x19 run ignores NRC 0x78; pins defs v0.19.0); v0.3.0 = 68d78af (D-080 DTC freeze frames, conn#31 + round-2 safety fixes conn#33; pins defs v0.18.0); v0.2.0 = 55f5e2c (telemetry v4, IMU/GPS/vehicle-signal blocks, D-059 probe env, D-068 40 DIDs + stop rule, D-069 engine-start re-ask + conn#20 follow-ups; PROJECT_VER in the image; pins defs v0.12.0); v0.1.0 = 8be145a (D-036)
 
-  - name: vehicle-safety-node   # the Cortex-M4 image of the STM32H755 (D-072)
+  - name: vehicle-safety-node   # the firmware of the separate STM32G474RE safety MCU (D-118)
     url: https://github.com/vehicle-platform/vehicle-safety-node.git
     ref: main
 

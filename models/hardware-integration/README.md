@@ -26,8 +26,8 @@ Use these dimensions to calibrate Meshy.ai mesh exports (`Scale Mesh`) or orthog
 
 | Subsystem | Enclosure Target | Mounting Type | Placement |
 |---|---|---|---|
-| **Core Controller (H755)** | `170 × 120 × 55 mm` (IP65) | Silicone bobbin vibration dampers (M4/M5) | Left Subframe Carrier Plate (`M8 × 2` bosses) |
-| **Linux Node (Raspberry Pi 5)** | `170 × 120 × 55 mm` (IP65) | Silicone bobbin vibration dampers (M4/M5) | Beside H755 on Left Carrier Plate or Front Left Crash Bar |
+| **Core Controller (H743)** | `170 × 120 × 55 mm` (IP65) | Silicone bobbin vibration dampers (M4/M5) | Left Subframe Carrier Plate (`M8 × 2` bosses) |
+| **Linux Node (Raspberry Pi 5)** | `170 × 120 × 55 mm` (IP65) | Silicone bobbin vibration dampers (M4/M5) | Beside the H743 on Left Carrier Plate or Front Left Crash Bar |
 | **IMU boxes (Board C1 M4, Board C2 M7, D-082)** | box open, Q-034 (`DT-0505` is `126 × 136 × 48 mm`, no IP rating stated) | **Rigid 6 mm brass standoffs** (never damped) | Bolted to main steel frame spine near CG |
 | **Rear Radar & Sensor Hub** | `DT-0508` is `126 × 136 × 54 mm` (store page); size **CONFIRM** | Rigid bracket | Rear subframe / tail licence plate bracket |
 
