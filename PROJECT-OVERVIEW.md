@@ -13,8 +13,8 @@ This is not a demo: roughly half the repos contain working code with host tests 
 
 ## 2. Architecture in one page
 
-- **Two CAN buses.** A read-only *vehicle bus* (CL250 OBD port, classic CAN 500 kbps, polled UDS `0x22`) with exactly one tester — `moto-rt-core` (currently `moto-connectivity-node` until the H755 exists) — and a separate *platform bus* for our own nodes.
-- **One dual-core MCU for the vehicle side.** STM32H755: Cortex-M7 runs `moto-rt-core` (CAN gateway, UDS/ISO-TP, logging, EKF, derived signals, bootloader); Cortex-M4 runs the isolated safety partition `moto-safety-node` (cornering, blind spot, immobilizer, LEDs), linked only through an HSEM + E2E mailbox. The H755 board is not ordered yet.
+- **Two CAN buses.** A read-only *vehicle bus* (CL250 OBD port, classic CAN 500 kbps, polled UDS `0x22`) with exactly one tester — `moto-rt-core` (currently `moto-connectivity-node` until the H743 board exists) — and a separate *platform bus* for our own nodes.
+- **Two MCUs for the vehicle side (D-118).** STM32H743ZI (Cortex-M7) runs `vehicle-rt-core` (CAN gateway, UDS/ISO-TP, logging, EKF, derived signals, bootloader); a separate STM32G474RE (Cortex-M4F) runs the isolated safety MCU `vehicle-safety-node` (cornering, blind spot, immobilizer, LEDs), linked only through E2E-checked platform-bus frames.
 - **Edge.** ESP32-S3 bike unit (`moto-connectivity-node`: temporary tester, BLE/Wi-Fi, later helmet unit with HUD/voice) and a Raspberry Pi 5 (`moto-linux-node`, `moto-mcp`) for Kuksa/VSS, CV, MCP and OTA.
 - **Cloud/desktop.** `moto-server` (FastAPI, sessions, Parquet/MDF4, live stream), `moto-mobile` (Flutter companion), `moto-analyzer` (TypeScript/React CAN analyzer), `moto-hil-bench` (restbus HIL), `moto-ml` (offline training).
 - **Single source of truth.** `moto-vehicle-defs` holds DBC, VSS overlay, UDS YAML, BLE schema and Python codegen; consumers pin it as a submodule to release tags.
@@ -51,7 +51,7 @@ This is not a demo: roughly half the repos contain working code with host tests 
 3. **Safety rules are documented better than enforced.** connectivity-node allocates `std::string` and parses with `sscanf` after init in a BLE write path; its CAN transmit can block 5 ms in the tester loop; the analyzer advertises "listen-only" but never verifies the adapter's `L` acknowledgement. These are exactly the kind of findings the zone/safety process should catch.
 4. **Skeletons claim features.** HIL, linux-node, MCP and ML describe directories, submodules and build commands that do not exist. The same is true for safety-node's CLAUDE.md vs its README.
 5. **The project is motorcycle-shaped at the identity level.** Org renamed, but repos, Python/Dart packages (`moto_defs`), C macros (`MOTO_*`/`VEHICLE_CL250_*`), VSS (`Vehicle.Motorcycle.*`), mobile label ("Honda CL250 Telemetry") and analyzer header are all motorcycle/CL250-specific. A repo rename alone is cosmetic; real generalization means a vehicle-class profile beside the CL250 profile (the plan keeps CL250 as a model profile, which is the right call).
-6. **Bus factor 1 + no hardware.** The H755 board is not ordered, safety-node has no code, and the single tester still runs on the ESP32. The critical path is hardware, not more docs.
+6. **Bus factor 1 + no hardware.** The H743 and G474 boards are not ordered, safety-node has no code, and the single tester still runs on the ESP32. The critical path is hardware, not more docs.
 
 ## 6. Rename status (as of this session)
 
