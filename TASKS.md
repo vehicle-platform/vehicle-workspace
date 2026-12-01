@@ -40,14 +40,14 @@ Order (hardware critical path first; Gemini run 8 runs in parallel from `externa
 | T3 | rt-core dq-mask merge-up + W4 residuals + golden resync | **done 2026-11-20** (rt-core#79, #80; golden 0 mismatches; M7 +1.8 KB flash, +2.9 KB RAM) | vehicle-rt-core |
 | T4 | linux-node reads `Baudrate` from `platform.dbc` | **done 2026-11-19** (linux-node#20, `--platform-bitrate` removed) | vehicle-linux-node |
 | T5 | Hardware Integration Atlas follow-ups: KiCad S1–S5 sheets from the figures (D-117, `models/kicad-lib/SCHEMATIC-README.md`) | S-sheets: user in KiCad; first open of the generated libraries is the format check | workspace `models/kicad-lib` |
-| T6 | Pin plans → decision: Claude pre-checks the H743 and G474 plans against the CubeMX `.ioc` the user exports for **each** board (NUCLEO-H743ZI2, NUCLEO-G474RE); writes the D-xxx draft | blocked: user (boards + CubeMX exports); plans themselves: T21 | vehicle-defs |
+| T6 | Pin plans → decision: Claude pre-checks the H743 and G474 plans against the CubeMX `.ioc` the user exports for **each** board (NUCLEO-H743ZI2, NUCLEO-G474RE); writes the D-xxx draft | rt-core: NUCLEO-H743ZI2 on the desk since 2026-12-01 (CubeMX export + pin-plan check can start); safety-node: waiting for the NUCLEO-G474RE (ordered) | vehicle-defs |
 | T7 | Q-016 node-health (D-108) | **done 2026-11-19**: rt-core/safety-node regen with T1; linux-node#21 `vehicle-linux-node-nodehealth` panel. Open: Pi/databroker run confirms a fresh timestamp per 100 ms heartbeat | rt-core, safety-node, linux-node |
 | T8 | L3 live source Kuksa → vehicle-server over MQTT (D-109 provisional) | merged (server#70, linux-node#16); real-broker smoke test open (ISSUES E-31 (6)) | vehicle-linux-node, vehicle-server |
 | T9 | Fault catalog quality pass | J2012 part **done 2026-11-19** (defs#176: 12 leads confirmed, cited by section, confidence stays low). Honda numbers still need the CL250 service manual (user) | vehicle-defs `faults/` |
 | T10 | Analyzer A6 first run on a real SLCAN adapter; A7b real live source under D-077 | blocked: hardware | vehicle-analyzer |
 | T11 | hil-bench host (Q-009 schema) + the D-020 forbidden-request silence scenario (ISSUES C-9 (3)) | blocked: user (Q-009) | vehicle-hil-bench |
 | T12 | safety-node: own-IMU estimator (Q-022/Q-023 (5)-(6)) once the C1-IMU hardware exists; D-100 Layer 1 v2 | blocked: hardware | vehicle-safety-node |
-| T13 | rt-core on the H743 (D-118): CubeMX red-zone image, FDCAN port, Renode, on-target budgets, Q-036 burst ADC; Q-038 backoff cap first | blocked: hardware (board on the desk) + T6 | vehicle-rt-core |
+| T13 | rt-core on the H743 (D-118): CubeMX red-zone image, FDCAN port, Renode, on-target budgets, Q-036 burst ADC; Q-038 backoff cap first | rt-core: H743 board on the desk (2026-12-01), needs T6 first; safety-node: waits for the G474 board | vehicle-rt-core |
 | T14 | D-083 ML stage 3 with real ride data | blocked: hardware (G1 capture) | vehicle-ml |
 | T15 | Analyzer tests in CI | **done** (analyzer `ci(test)` T15 + ui-tests) | vehicle-analyzer |
 | T16 | Q-001 listen-only capture → `/signal-change` promotion of the verified DIDs, Q-031 | blocked: hardware (G1) | conn, vehicle-defs |

@@ -37,7 +37,7 @@ Roadmap agreed 2026-11-26: the software is ahead of the hardware and everything 
 
 ## Blockers / pending decisions
 
-- Q-041 (BLE pairing, on hold) blocks T28/T29. Q-036, Q-035, Q-032, Q-031/Q-001 wait for hardware; Q-022/Q-023 (5)-(6) stay open by D-100; Q-008 open. Q-042 (manufacturer-specific CL250 DIDs) is parked, blocks nothing (needs the G1 capture and D-059 scan first).
+- Q-041 (BLE pairing, on hold) blocks T28/T29. Q-036, Q-035, Q-032, Q-031/Q-001 wait for hardware; Q-022/Q-023 (5)-(6) stay open by D-100; Q-008 open. Hardware (2026-12-01): NUCLEO-H743ZI2 is on the desk (rt-core T6/T13 can start); NUCLEO-G474RE is ordered. Q-042 (manufacturer-specific CL250 DIDs) is parked, blocks nothing (needs the G1 capture and D-059 scan first).
 - Every alert rule and threshold is PROVISIONAL and validated only on synthetic data (circular): real rides needed before tuning claims.
 
 ## Recent sessions
