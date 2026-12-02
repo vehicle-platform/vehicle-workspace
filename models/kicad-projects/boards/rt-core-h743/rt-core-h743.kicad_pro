@@ -1,0 +1,13 @@
+{
+  "erc": {
+    "rule_severities": {
+      "lib_symbol_mismatch": "ignore"
+    }
+  },
+  "meta": {
+    "filename": "rt-core-h743.kicad_pro",
+    "version": 3
+  },
+  "sheets": [],
+  "text_variables": {}
+}

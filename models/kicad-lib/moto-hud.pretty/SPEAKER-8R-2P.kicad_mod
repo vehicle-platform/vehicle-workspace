@@ -1,19 +1,117 @@
 (footprint "SPEAKER-8R-2P"
-	(version 20240108)
-	(generator "vehicle_platform_gen")
-	(generator_version "8.0")
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
 	(layer "F.Cu")
-	(descr "8 ohm 1-2W ince hoparlor - 2-pin kablo girisi. | Kart: 6.0 x 4.0 mm | Guven: H")
+	(descr "8 ohm 1-2 W thin speaker, 2-pin wire inlet. | Board: 6.0 x 4.0 mm | Confidence: H")
 	(tags "module")
-	(property "Reference" "REF**" (at -3 -3.5 0) (layer "F.SilkS") (effects (font (size 1 1) (thickness 0.15)) (justify left)))
-	(property "Value" "SPEAKER-8R-2P" (at -3 3.5 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15)) (justify left)))
-	(property "Footprint" "" (at 0 0 0) (layer "F.Fab") hide (effects (font (size 1.27 1.27))))
-	(property "Datasheet" "" (at 0 0 0) (layer "F.Fab") hide (effects (font (size 1.27 1.27))))
+	(property "Reference" "REF**"
+		(at -3 -3.5 0)
+		(layer "F.SilkS")
+		(uuid "57609954-fb5a-4b4d-adaa-afe2325c158b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(property "Value" "SPEAKER-8R-2P"
+		(at -3 3.5 0)
+		(layer "F.Fab")
+		(uuid "5c574512-87e1-4c2c-9ed6-d4161834af31")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3d08e371-479f-4eb2-849d-127a0ea3289e")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "484a7d14-cfe8-4bc4-a0e8-9531ea43bc4c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
 	(attr through_hole)
-	(fp_rect (start -3 -2) (end 3 2) (stroke (width 0.1) (type default)) (layer "F.Fab") (fill none))
-	(fp_rect (start -3.25 -2.25) (end 3.25 2.25) (stroke (width 0.05) (type default)) (layer "F.CrtYd") (fill none))
-	(fp_text user "${REFERENCE}" (at 0 0 0) (layer "F.Fab") (effects (font (size 1 1) (thickness 0.15))))
-	(fp_text user "J1" (at -1.27 -1.6 0) (layer "F.Fab") (effects (font (size 0.8 0.8) (thickness 0.12))))
-	(pad "J1-1" thru_hole rect (at -1.27 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
-	(pad "J1-2" thru_hole circle (at 1.27 0) (size 1.7 1.7) (drill 1) (layers "*.Cu" "*.Mask"))
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -3.25 -2.25)
+		(end 3.25 2.25)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "18085096-3e66-4103-9869-d59d94dd9e4d")
+	)
+	(fp_rect
+		(start -3 -2)
+		(end 3 2)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "be27fbaf-f93f-4a07-b82b-0135417aeb92")
+	)
+	(fp_text user "J1"
+		(at -1.27 -1.6 0)
+		(layer "F.Fab")
+		(uuid "a5db666e-b9ab-4b53-8172-b97e20df35c0")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f8d3be5d-ed74-459a-a02b-a96d0ca070b3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "J1-1" thru_hole rect
+		(at -1.27 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b279d11e-cae6-4855-a6d3-512552a5c487")
+	)
+	(pad "J1-2" thru_hole circle
+		(at 1.27 0)
+		(size 1.7 1.7)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "394b20dd-ee44-408a-98e6-7f1e212312fd")
+	)
+	(embedded_fonts no)
 )

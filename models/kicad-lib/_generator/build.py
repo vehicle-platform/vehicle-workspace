@@ -22,11 +22,11 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(os.path.dirname(os.path
 GEN = "vehicle_platform_gen"
 
 LIBS = {
-    "core": ("moto-core", "Part 1 - Ana kontrolcu, guc zinciri, CAN, GPS/IMU, OBD2"),
-    "anomaly": ("moto-anomaly", "Part 2 - Anomali / usta-mekanik sensorleri"),
-    "safety": ("moto-safety", "Part 3 - Guvenlik: radar, viraj LED, NFC immobilizer, GSM, kamera"),
-    "hud": ("moto-hud", "Part 4 - Kask HUD ve ses birimi"),
-    "edge-hil": ("moto-edge-hil", "Part 5 - Raspberry Pi 5 kenar birimi ve HIL tezgahi"),
+    "core": ("moto-core", "Part 1 - Main controller, power chain, CAN, GPS/IMU, OBD2"),
+    "anomaly": ("moto-anomaly", "Part 2 - Anomaly / mechanic sensors"),
+    "safety": ("moto-safety", "Part 3 - Safety: radar, cornering LED, NFC immobilizer, GSM, camera"),
+    "hud": ("moto-hud", "Part 4 - Helmet HUD and audio unit"),
+    "edge-hil": ("moto-edge-hil", "Part 5 - Raspberry Pi 5 edge unit and HIL bench"),
 }
 
 SUPPLY = {"3V3", "+3V3", "5V", "+5V", "VCC", "VDD", "VIN", "VBAT", "VBS", "E5V", "U5V", "AVDD",
@@ -81,7 +81,7 @@ def units_of(m):
 def footprint(m):
     w, h = m["w"], m["h"]
     cx, cy = w / 2, h / 2
-    desc = f'{m["desc"]} | Kart: {w} x {h} mm | Guven: {m["conf"]}'
+    desc = f'{m["desc"]} | Board: {w} x {h} mm | Confidence: {m["conf"]}'
     pads = [pp for hd in m["hdrs"] for pp in pad_positions(hd)]
     all_smd = all(hd["drill"] == 0 for hd in m["hdrs"])
     S = lambda layer, wd: f'(stroke (width {wd}) (type default)) (layer "{layer}")'
@@ -173,9 +173,9 @@ def symbol(m, lib):
         bots.append(bo)
         hw.append(w_)
     top, bot, half = max(tops), min(bots), max(hw)
-    desc = f'{m["desc"]} | Kart: {m["w"]} x {m["h"]} mm | Guven: {m["conf"]}'
+    desc = f'{m["desc"]} | Board: {m["w"]} x {m["h"]} mm | Confidence: {m["conf"]}'
     if m["notes"]:
-        desc += f' | NOT: {m["notes"]}'
+        desc += f' | Note: {m["notes"]}'
     pr = [("Reference", m["prefix"], (-half, top + 1.5), False, "left"),
           ("Value", m["name"], (-half, bot - 1.5), False, "left"),
           ("Footprint", fp, (0, 0), True, None),
@@ -221,6 +221,20 @@ def build_all(out):
     return report
 
 
+def upgrade(out):
+    """Rewrite the generated libraries in the installed KiCad's format (no 'older version' prompt when they are opened)."""
+    import glob
+    import subprocess
+    k = "/Applications/KiCad/KiCad.app/Contents/MacOS/kicad-cli"
+    if not os.path.exists(k):
+        return
+    for f in glob.glob(os.path.join(out, "*.kicad_sym")):
+        subprocess.run([k, "sym", "upgrade", "--force", f], capture_output=True)
+    for d in glob.glob(os.path.join(out, "*.pretty")):
+        subprocess.run([k, "fp", "upgrade", "--force", d], capture_output=True)
+
+
 if __name__ == "__main__":
     for lib, n in build_all(OUT):
         print(lib, n, "modules")
+    upgrade(OUT)

@@ -1,0 +1,89 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "4bca38f3-c967-5044-b66a-29105a1a4662")
+	(paper "A3")
+	(title_block
+		(title "board-b-anomaly")
+		(date "2026-12-02")
+		(rev "0.1")
+		(comment 1 "Standalone board project (same sheet file as in moto-bike)")
+		(comment 2 "Pin-plan based MCU nets are PROPOSALS (h743-pin-plan, g474-pin-plan v0.1)")
+	)
+	(lib_symbols)
+	(text "board-b-anomaly: S3 Anomaly"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "2c12a107-6980-5356-b352-811b662deeef")
+	)
+	(text "Board B: sensors, taps, NTC, wheel, spark"
+		(exclude_from_sim no)
+		(at 25.4 90 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "d4a7c6d3-d602-50b9-ab7e-2494cebd27d5")
+	)
+	(sheet
+		(at 25.4 55.88)
+		(size 70 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "eaacb4f8-49b1-5fe6-b49d-3330101cd55d")
+		(property "Sheetname" "S3 Anomaly"
+			(at 25.4 55.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "s3-anomaly.kicad_sch"
+			(at 25.4 81.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "board-b-anomaly"
+				(path "/4bca38f3-c967-5044-b66a-29105a1a4662"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)
