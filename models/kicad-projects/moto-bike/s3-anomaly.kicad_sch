@@ -4017,7 +4017,7 @@
 				(pin passive line
 					(at -27.94 29.21 0)
 					(length 2.54)
-					(name "PB7_EGT_DRDY"
+					(name "PG0_EGT_DRDY"
 						(effects
 							(font
 								(size 1 1)
@@ -17170,40 +17170,40 @@
 			(uuid "568c9062-23b5-5b48-95b6-8efb603275d5")
 		)
 		(pin "1"
-			(uuid "260d1e0f-e8db-41b5-a614-a8ec2a42c200")
+			(uuid "a2e6d541-db66-49da-beba-74f58ebc420a")
 		)
 		(pin "2"
-			(uuid "b5236181-0485-4ff0-9566-744b1a2eca27")
+			(uuid "b0384bf6-7a31-41c0-bd33-8af41eef3665")
 		)
 		(pin "3"
-			(uuid "e25c29ae-63b7-4888-ab74-5657897bbd8e")
+			(uuid "1195edb3-7bd9-4ded-b737-77387b1643ab")
 		)
 		(pin "4"
-			(uuid "e3681b8e-9023-4f4b-b216-ce8a63b19382")
+			(uuid "8f132ea3-f278-40c0-947f-2facab8deae9")
 		)
 		(pin "5"
-			(uuid "d52f45f9-399f-43e9-9f09-3cd0b456441b")
+			(uuid "6431d0de-2547-477f-8793-750a2c248b60")
 		)
 		(pin "6"
-			(uuid "4351322e-06af-4204-b06d-39c982301e29")
+			(uuid "f735a924-53f9-4418-8157-bb039199222e")
 		)
 		(pin "8"
-			(uuid "ec567548-ea5f-408a-a1d3-0b89a96aeb18")
+			(uuid "62f28fe5-13da-4d45-8495-7294fac5df99")
 		)
 		(pin "9"
-			(uuid "c480a5a0-b1bd-44fc-aa57-baedb322f4c3")
+			(uuid "e3fc77f5-b18a-44fc-b854-534224b99f24")
 		)
 		(pin "10"
-			(uuid "e3e3e93a-8516-491c-a2f6-b23cc6145b02")
+			(uuid "94d3a41c-4663-4e37-b661-bdf8a12aad84")
 		)
 		(pin "11"
-			(uuid "fad278f2-8100-4981-85f3-67a12f1d6c41")
+			(uuid "31e9f1cc-c1f0-4fa3-b6cf-58481b5f07e6")
 		)
 		(pin "12"
-			(uuid "c63f72d6-2b4a-441d-b693-86923e1677ab")
+			(uuid "4bd797b9-0c63-437f-8616-db768795028e")
 		)
 		(pin "13"
-			(uuid "eaba45e6-4bbc-49f5-98e5-742477e36386")
+			(uuid "2945fab6-0acd-4ff5-8917-6d13b8ff2291")
 		)
 		(instances
 			(project "moto-bike"
@@ -18741,40 +18741,40 @@
 			(uuid "d8b8fa6c-3e7b-5af5-8e94-d554a490c0f9")
 		)
 		(pin "3"
-			(uuid "75972108-5f4d-4505-9b88-9274872033b2")
+			(uuid "e8bc6d84-9718-4fcb-9da1-397b13164dd3")
 		)
 		(pin "4"
-			(uuid "3513d573-3b31-4243-ba12-31a8b48c4623")
+			(uuid "1a83f9e3-61b4-4df4-b73a-71504375ab8f")
 		)
 		(pin "5"
-			(uuid "9842f1db-51fa-44da-becb-2ea437b9cd73")
+			(uuid "d1c0d6a3-5584-4304-aa24-6ab3df410883")
 		)
 		(pin "6"
-			(uuid "4a7ac6f8-6533-4c7c-9174-8566e2db589b")
+			(uuid "4ec19392-758b-47c9-837a-86131fc3ddf6")
 		)
 		(pin "8"
-			(uuid "81d063ea-e30a-43af-af1b-7cd3af541282")
+			(uuid "b3a85cd5-b68c-45cd-9611-8e73e99757da")
 		)
 		(pin "9"
-			(uuid "fc71f7e9-bd03-4d8c-b99a-51123b6f45c4")
+			(uuid "42ccde21-22dd-43ed-b66d-ee9ddc0fdafc")
 		)
 		(pin "10"
-			(uuid "00a0f21a-e99b-4230-9e8a-0ec0967fa7c1")
+			(uuid "494aa908-7def-45d6-bde5-6af9069bdb94")
 		)
 		(pin "11"
-			(uuid "353b5a4b-f15d-4017-9032-db706ffc2548")
+			(uuid "828d96f0-c9e0-41ea-9757-8c8ff1e5d8c4")
 		)
 		(pin "12"
-			(uuid "e51241fa-ff41-477d-8327-37bdea981b73")
+			(uuid "33e0c1f3-3f30-4673-b9e0-3e4fbc516142")
 		)
 		(pin "13"
-			(uuid "5ccbb853-a83b-4524-b94a-708eda953d30")
+			(uuid "e4ae40ad-715e-4eb4-888a-80c385ab5de5")
 		)
 		(pin "7"
-			(uuid "e802d5b4-fd71-487e-ad50-94e82ac9e0cc")
+			(uuid "919c8bac-2d7c-41ba-babe-5c22a3301e90")
 		)
 		(pin "14"
-			(uuid "b69d85a5-04ed-48b8-b00d-9b2813f010ef")
+			(uuid "4b9b47b2-8577-4ec7-a36c-3aff75764477")
 		)
 		(instances
 			(project "moto-bike"

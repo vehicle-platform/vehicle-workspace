@@ -81,14 +81,14 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "moto-3d:NUCLEO_H743ZI2"
+	(footprint "moto-3d:NUCLEO_H743ZI"
 		(layer "F.Cu")
 		(uuid "62a56f28-8f41-5503-b4b4-be3745d50687")
 		(at 66.67 35)
 		(property "Reference" "U1"
 			(at 0 -36.5 0)
 			(layer "F.SilkS")
-			(uuid "a535c0db-1d33-471d-8631-a7c6a7f8a553")
+			(uuid "449755f5-1955-4689-852d-2a2e4e6ecfa1")
 			(effects
 				(font
 					(size 1 1)
@@ -96,10 +96,10 @@
 				)
 			)
 		)
-		(property "Value" "NUCLEO_H743ZI2"
+		(property "Value" "NUCLEO_H743ZI"
 			(at 0 36.5 0)
 			(layer "F.Fab")
-			(uuid "1b81e100-c694-4e3d-abf8-f51635272318")
+			(uuid "bd30a98d-3861-4b67-a240-7233e8f3ee42")
 			(effects
 				(font
 					(size 1 1)
@@ -111,7 +111,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "d5208dea-3221-4db1-9299-b1c8b505b7ff")
+			(uuid "f3142de5-a6dc-4998-a03c-d079a052f083")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -122,7 +122,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "13fc2791-fbf7-4405-9a3f-f527c6b22da3")
+			(uuid "525ef6cf-f2c4-4e68-a34c-94bdb721a849")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -140,10 +140,10 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "39f200c4-ec02-47b6-9286-e362fac0cc80")
+			(uuid "3a8b6613-eb9a-4309-87b6-bdace262aea5")
 		)
 		(embedded_fonts no)
-		(model "${KIPRJMOD}/wrl/NUCLEO_H743ZI2.wrl"
+		(model "${KIPRJMOD}/wrl/NUCLEO_H743ZI.wrl"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -164,7 +164,7 @@
 		)
 		(fill no)
 		(layer "Edge.Cuts")
-		(uuid "eb589500-435f-5d25-9614-b73a9d13ee27")
+		(uuid "54be24e8-53cd-5355-9e3a-666e969ba5ea")
 	)
 	(embedded_fonts no)
 )

@@ -67,7 +67,7 @@ Notes:
 
 ## (c) PIN-MAP.md signals against the pin plans
 
-### NUCLEO-H743ZI2 (rt-core) vs `h743-pin-plan.md` (47 signals in PIN-MAP.md)
+### NUCLEO-H743ZI (rt-core) vs `h743-pin-plan.md` (47 signals in PIN-MAP.md)
 
 | Net | MCU pin | Result | Plan row / note |
 |---|---|---|---|
@@ -80,9 +80,7 @@ Notes:
 | `UART_GPS_TX` | PD5 | pin assigned in plan, net name not in plan | plan function: GPS NEO-M8N |
 | `UART_GPS_RX` | PD6 | pin assigned in plan, net name not in plan | plan function: GPS NEO-M8N |
 | `SPI_M7_MOSI` | PD7 | pin assigned in plan, net name not in plan | plan function: MAX31856 EGT, ADXL345 x2 (Board B) |
-| `KL15_SENSE` | PF2 | **plan lists the pin as FREE** | PROVISIONAL (pin plan v0.2): KL15 sense |
 | `VCAN_TX` | PD1 | pin assigned in plan, net name not in plan | plan function: Vehicle bus (D-021, listen + the one tester) |
-| `ADXL_ENG_INT1` | PF9 | **plan lists the pin as FREE** | PROVISIONAL: ADXL engine INT1 |
 | `VCAN_RX` | PD0 | pin assigned in plan, net name not in plan | plan function: Vehicle bus (D-021, listen + the one tester) |
 | `SD_D1` | PC9 | pin assigned in plan, net name not in plan | plan function: microSD logging (D-072 item 2, D-118 item 2) |
 | `SD_D0` | PC8 | pin assigned in plan, net name not in plan | plan function: microSD logging (D-072 item 2, D-118 item 2) |
@@ -93,17 +91,11 @@ Notes:
 | `PCAN_TX` | PB6 | pin assigned in plan, net name not in plan | plan function: Platform bus (D-009, D-021) |
 | `NTC_2` | PB1 | pin assigned in plan, net name not in plan | plan function: `NTC_1`..`NTC_5` |
 | `PCAN_RX` | PB5 | pin assigned in plan, net name not in plan | plan function: Platform bus (D-009, D-021) |
-| `UART_GSM_TX` | PE8 | **plan lists the pin as FREE** | PROVISIONAL (pin plan v0.2): UART7_TX for the GSM module, AF7 VERIFY in CubeMX |
-| `ADXL_ARM_INT1` | PF10 | **plan lists the pin as FREE** | PROVISIONAL: ADXL swingarm INT1 |
-| `UART_GSM_RX` | PE7 | **plan lists the pin as FREE** | PROVISIONAL (pin plan v0.2): UART7_RX for the GSM module, AF7 VERIFY in CubeMX |
-| `XSHUT_1` | PE12 | **plan lists the pin as FREE** | PROVISIONAL (pin plan v0.2): VL53L1X #1 XSHUT |
-| `GSM_RST` | PE14 | **plan lists the pin as FREE** | PROVISIONAL (pin plan v0.2): GSM reset |
-| `XSHUT_2` | PE13 | **plan lists the pin as FREE** | PROVISIONAL (pin plan v0.2): VL53L1X #2 XSHUT |
-| `HOLD` | PF3 | **plan lists the pin as FREE** | PROVISIONAL (pin plan v0.2): HOLD |
-| `C2_IMU_INT` | PF15 | **plan lists the pin as FREE** | PROVISIONAL: C2 IMU INT |
-| `INA226_ALERT` | PF11 | **plan lists the pin as FREE** | PROVISIONAL: INA226 alert |
+| `UART_GSM_TX` | PE8 | pin assigned in plan, net name not in plan | plan function: GSM SIM800L (later, park mode) |
+| `UART_GSM_RX` | PE7 | pin assigned in plan, net name not in plan | plan function: GSM SIM800L (later, park mode) |
+| `GSM_RST` | PE14 | pin assigned in plan, net name not in plan | plan function: GSM reset |
 
-Summary: 16 name+pin match, 20 pin match only (net name not in the plan, compare the function by eye), 0 name found on a different pin, 11 on the free list, 0 board-reserved, 0 absent.
+Summary: 24 name+pin match, 23 pin match only (net name not in the plan, compare the function by eye), 0 name found on a different pin, 0 on the free list, 0 board-reserved, 0 absent.
 
 ### NUCLEO-G474RE (safety MCU) vs `g474-pin-plan.md` (26 signals in PIN-MAP.md)
 
@@ -137,7 +129,7 @@ All currents are ESTIMATES (typical datasheet values, mA; 'max' = a realistic wo
 
 ### H743 Nucleo 3V3 rail (`+3V3`)
 
-Supply: on-board LDO of the NUCLEO-H743ZI2, ~500 mA (user figure; check UM2407); limit 500 mA.
+Supply: on-board LDO of the NUCLEO-H743ZI, 500 mA max (UM1974 7.4.3, regulator U6); limit 500 mA.
 
 | Ref | Part | Estimate basis | typ mA | max mA |
 |---|---|---|---|---|
@@ -145,7 +137,7 @@ Supply: on-board LDO of the NUCLEO-H743ZI2, ~500 mA (user figure; check UM2407);
 | M103 | NEO-M8N | NEO-M8N GPS (acquisition ~67 mA) | 45 | 67 |
 | M206 | MAX31856 (EGT) | MAX31856 | 2 | 3 |
 | M212 | PC817 4-ch | PC817 4-ch board (3.3 V side) | 2 | 5 |
-| U103 | NUCLEO-H743ZI2 | NUCLEO-H743ZI2 board + MCU + ST-LINK (3V3 side est. 200 / 300) | 200 | 300 |
+| U103 | NUCLEO-H743ZI | NUCLEO-H743ZI board + MCU + ST-LINK (3V3 side est. 200 / 300) | 200 | 300 |
 | U104 | SN65HVD230 #1 (vehicle) | SN65HVD230 #1 vehicle | 10 | 30 |
 | U105 | SN65HVD230 #2 (platform) | SN65HVD230 #2 platform | 10 | 30 |
 | U208 | 74HC14 | 74HC14 | 1 | 1 |
@@ -201,13 +193,13 @@ Supply: DevKit on-board LDO, ~500 mA (assumed; board dependent); limit 500 mA.
 Margin: typical 370 mA (74 % of the limit), worst case 120 mA (24 %). OK
 
 
-### Per-Nucleo 5 V input (`5V_EXT` of the H743, `E5V` of the G474)
+### Per-Nucleo 5 V input (`E5V` of the H743, `E5V` of the G474)
 
 The Nucleo 3V3 LDO is linear, so the board draws its whole 3V3 load from the 5 V input, plus ~30 mA (H743) / ~25 mA (G474) for the ST-LINK (estimate).
 
 | Board | typical | worst case | limit | verdict |
 |---|---|---|---|---|
-| NUCLEO-H743ZI2 `5V_EXT` (JP2 [5-6]) | 330 mA | 566 mA | 500 mA | **worst case exceeds** |
+| NUCLEO-H743ZI `E5V` (JP3 [1-2]) | 330 mA | 566 mA | 500 mA | **worst case exceeds** |
 | NUCLEO-G474RE `E5V` (JP5 [5-6]) | 166 mA | 277 mA | 500 mA | ok |
 
 ### 5 V rail (`+5V`, LM2596HVS buck)
@@ -216,7 +208,7 @@ Supply: LM2596HVS module, 3 A; limit 3000 mA.
 
 | Ref | Part | Estimate basis | typ mA | max mA |
 |---|---|---|---|---|
-| - | (added) | NUCLEO-H743ZI2 5V_EXT (3V3 load + ST-LINK) | 330 | 566 |
+| - | (added) | NUCLEO-H743ZI E5V (3V3 load + ST-LINK) | 330 | 566 |
 | - | (added) | NUCLEO-G474RE E5V (3V3 load + ST-LINK) | 166 | 277 |
 | - | (added) | ESP32-S3 DevKit 5 V (3V3_ESP load incl. U107) | 130 | 380 |
 | - | (added) | AMS1117 input = +3V3_EXT current + quiescent (U3) | 50.8 | 98.1 |
@@ -301,24 +293,13 @@ Also not drawn although named in the procurement text: MPXV7002DP (alternative b
 | WARN | I2C I2C_M7_SCL: effective pull-up ~987 ohm with assumed 10 k per module is at the 3 mA sink limit (967 ohm); measure the real module pull-ups |
 | WARN | I2C I2C_SAFETY_SCL: no explicit pull-up (PN532 module pull-ups unverified); add 2.2-4.7 k to +3V3_G or confirm the module has them |
 | WARN | M326 MPU-6500 NCS is open while used on I2C (needs nCS high; confirm the GY-6500 module pulls it up, or tie it to +3V3_C2) |
-| WARN | h743-pin-plan.md: KL15_SENSE (PF2) is assigned in the schematic but on the plan's free list: PROVISIONAL (pin plan v0.2): KL15 sense |
-| WARN | h743-pin-plan.md: ADXL_ENG_INT1 (PF9) is assigned in the schematic but on the plan's free list: PROVISIONAL: ADXL engine INT1 |
-| WARN | h743-pin-plan.md: UART_GSM_TX (PE8) is assigned in the schematic but on the plan's free list: PROVISIONAL (pin plan v0.2): UART7_TX for the GSM module, AF7 VERIFY i |
-| WARN | h743-pin-plan.md: ADXL_ARM_INT1 (PF10) is assigned in the schematic but on the plan's free list: PROVISIONAL: ADXL swingarm INT1 |
-| WARN | h743-pin-plan.md: UART_GSM_RX (PE7) is assigned in the schematic but on the plan's free list: PROVISIONAL (pin plan v0.2): UART7_RX for the GSM module, AF7 VERIFY i |
-| WARN | h743-pin-plan.md: XSHUT_1 (PE12) is assigned in the schematic but on the plan's free list: PROVISIONAL (pin plan v0.2): VL53L1X #1 XSHUT |
-| WARN | h743-pin-plan.md: GSM_RST (PE14) is assigned in the schematic but on the plan's free list: PROVISIONAL (pin plan v0.2): GSM reset |
-| WARN | h743-pin-plan.md: XSHUT_2 (PE13) is assigned in the schematic but on the plan's free list: PROVISIONAL (pin plan v0.2): VL53L1X #2 XSHUT |
-| WARN | h743-pin-plan.md: HOLD (PF3) is assigned in the schematic but on the plan's free list: PROVISIONAL (pin plan v0.2): HOLD |
-| WARN | h743-pin-plan.md: C2_IMU_INT (PF15) is assigned in the schematic but on the plan's free list: PROVISIONAL: C2 IMU INT |
-| WARN | h743-pin-plan.md: INA226_ALERT (PF11) is assigned in the schematic but on the plan's free list: PROVISIONAL: INA226 alert |
 | WARN | H743 Nucleo 3V3 rail (`+3V3`): worst case 536 mA exceeds the 500 mA limit (typical 300 mA) |
-| WARN | H743 5V_EXT: worst case 566 mA exceeds 500 mA |
+| WARN | H743 E5V: worst case 566 mA exceeds 500 mA |
 | WARN | 5 V rail (`+5V`, LM2596HVS buck): worst case 3057 mA exceeds the 3000 mA limit (typical 1249 mA) |
 | WARN | F1 (2 A): worst-case 12 V input current ~3743 mA exceeds the 75 % derated fuse rating (note 6 of S1 already says F1..F4 are unsized) |
 | WARN | MLX90614 IR thermometer (I2C, GY-906): 1 of 2 drawn (second part missing from the schematic) |
 | WARN | AS5600 12-bit contactless magnetic angle encoder: 1 of 2 drawn (second part missing from the schematic) |
 | INFO | I2C I2C_M7_SCL: VL53L1X M213, M214 share 0x29: XSHUT nets M213->XSHUT_1, M214->XSHUT_2 each on its own MCU pin (OK, but the firmware MUST hold one in reset and re-address the other at boot: not testable here). |
-| INFO | h743-pin-plan.md: 20 signals match by pin only (names such as SD_D0 or PCAN_TX are not spelled in the plan) |
+| INFO | h743-pin-plan.md: 23 signals match by pin only (names such as SD_D0 or PCAN_TX are not spelled in the plan) |
 | INFO | g474-pin-plan.md: 19 signals match by pin only (names such as SD_D0 or PCAN_TX are not spelled in the plan) |
 | INFO | 5 V buck: typical 1249 mA / worst case 3057 mA of 3000 mA (rings at full white are 1440 mA of the worst case) |

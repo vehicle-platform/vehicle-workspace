@@ -8,7 +8,7 @@ All files are generated: `python3 ../kicad-projects/_generator/gen_pcb.py` (boar
 | `board-b/` (7x9 cm) | Board B: PC817 4-ch, MAX31856, terminals, 74HC14, caps, resistors | same |
 | `c1-io/` (4x6 cm) | C1-IO: 74AHCT125, 74HC123, optos, MOSFETs, terminals | same |
 | `pi-mezzanine/` (6x8 cm) | Pi 5 mezzanine: HCW-P715, INA226 #2, MCP2515 | same |
-| `nucleo-h743zi2/`, `nucleo-g474re/`, `raspberry-pi5/` | vendor boards, own approximate models at the real board size | own VRML (positions of connectors approximate: verify with ST MB1364 / UM2505 and the Raspberry Pi 5 mechanical drawing) |
+| `nucleo-h743zi/`, `nucleo-g474re/`, `raspberry-pi5/` | vendor boards, own approximate models at the real board size | own VRML (positions of connectors approximate: verify with ST MB1137 / UM2505 and the Raspberry Pi 5 mechanical drawing) |
 | `assembly/main-box/` | 170x120x55 box: Nucleo-H743 + Board A + Board B on standoffs/columns, glands | assembly |
 | `assembly/safety-box/` | G474 Nucleo + C1-IO | assembly |
 | `assembly/pi-box/` | Pi 5 + mezzanine | assembly |

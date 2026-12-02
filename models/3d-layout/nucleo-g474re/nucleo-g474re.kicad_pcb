@@ -88,7 +88,7 @@
 		(property "Reference" "U1"
 			(at 0 -36.5 0)
 			(layer "F.SilkS")
-			(uuid "12bde200-9de8-4433-ae6c-50a843aa5e52")
+			(uuid "9fa0230f-d616-470a-9e05-01c82cc4843b")
 			(effects
 				(font
 					(size 1 1)
@@ -99,7 +99,7 @@
 		(property "Value" "NUCLEO_G474RE"
 			(at 0 36.5 0)
 			(layer "F.Fab")
-			(uuid "c64172ed-8e11-42c4-8247-9ea154ffdfe4")
+			(uuid "fbc96f07-0dc0-4e69-bfd6-31e61a68b31d")
 			(effects
 				(font
 					(size 1 1)
@@ -111,7 +111,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "ec2285e5-b3f6-4c15-9f88-342eec7c18ff")
+			(uuid "c2b39d09-33c4-4844-8050-2c76ce868ec6")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -122,7 +122,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "db7772ef-d126-484c-b581-23bc7940ced9")
+			(uuid "6e6b2e05-02ae-4bd7-a2b9-de68a00a6909")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -140,7 +140,7 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "e9e8ff47-ca6d-4280-83dd-49c47b6e63ba")
+			(uuid "b4001280-6e64-48bd-abdb-9c1615d04a33")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/wrl/NUCLEO_G474RE.wrl"

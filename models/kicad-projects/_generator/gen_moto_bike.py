@@ -177,7 +177,7 @@ s.glabel("INA226_ALERT", pt[0] - 5.08, pt[1], 180)
 
 # ====================================================================== 3. 5 V outputs
 J2 = s.add("Connector_Generic:Conn_01x02", "J2", "5 V > Nucleo-H743", 332.74, Y0, 0, ref_at=(332.74, Y0 - 5.0), val_at=(337.82, Y0 + 7.0),
-           extra={"Description": "5 V to the NUCLEO-H743ZI2 (E5V pin and jumper CONFIRM against UM2407)"})
+           extra={"Description": "5 V to the NUCLEO-H743ZI (E5V pin and jumper CONFIRM against UM1974)"})
 J3 = s.add("Connector_Generic:Conn_01x02", "J3", "5 V > C1-IO", 332.74, Y0 + 22.86, 0, ref_at=(332.74, Y0 + 17.8), val_at=(337.82, Y0 + 29.9),
            extra={"Description": "5 V for the LED buffer, radars and ring on C1-IO (D-082 item 2)"})
 for J in (J2, J3):
@@ -284,7 +284,7 @@ NOTES = [
     "5. U1: set OUT to 5.0 V with a meter BEFORE connecting any load. HW-788 (if bought instead) has another size and pinout. U2: I2C pull-ups live at the controller (S3).",
     "6. F1 2 A is the Phase 0 value; the D-138 worst case is ~25 W (~2 A) and F2-F4 are unsized (current budget TBD). Recompute F1..F4 together (CONFIRM).",
     "7. The Pi 5 buck (HCW-P715) is NOT on Board A: P1 carries fused +12V_PROT to the Pi box (S5). The Pi is never fed from the LM2596 (hardware-architecture 5b.8).",
-    "8. R4: single AGND-GND star point. Do not fit it if the Nucleo already ties AGND to GND (UM2407 CONFIRM). J2: E5V path and jumpers CONFIRM from UM2407 before first power-on.",
+    "8. R4: single AGND-GND star point. Do not fit it if the Nucleo already ties AGND to GND (UM1974 CONFIRM). J2: E5V path and jumpers CONFIRM from UM1974 before first power-on.",
     "9. Block 6 is option (b) of SCHEMATIC-README S1: a shorted sensor cable must not pull the MCU supply down. One PTC per cable that leaves the box. Delete it if option (a) is chosen.",
     "10. Ground goes to the battery negative on its own wire (star point, no chassis return). Gate B1: bench 12-14 V, fuse + TVS + buck only, 5 V stable, reverse the input once (must not conduct).",
     "11. D2: SM8S30A (6.6 kW, PROPOSAL) replaces the SMBJ30CA (600 W) as the load-dump class clamp; the old reasoning stays in note 3 (the SMBJ only covers short spikes, an unsuppressed 400 ms dump is ~180 J). Unidirectional: D1 blocks reverse battery. SM8S30CA is the bidirectional variant.",

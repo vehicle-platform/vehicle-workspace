@@ -95,7 +95,7 @@ def morpho(x, y, n):
     return p
 
 
-NUC_H743 = [  # 133.34 x 70, approximate positions: verify against ST MB1364 drawing
+NUC_H743 = [  # 133.34 x 70, approximate positions: verify against ST MB1137 drawing
     *morpho(8, -31.0, 35), *morpho(8, 31.0, 35),
     *socket_row(-17, -22.5, 10, h=8.5), *socket_row(-17, 22.5, 10, h=8.5), *socket_row(17, -22.5, 8, h=8.5), *socket_row(17, 22.5, 8, h=8.5),
     ("box", "alu", -63.5, -12, 1.5, 8.0, 6.0, 3.0), ("box", "alu", -63.5, 12, 1.5, 8.0, 6.0, 3.0),            # ST-LINK + USB OTG micro-B (left end)
@@ -119,7 +119,7 @@ PI5 = [  # 85 x 56, approximate
     ("box", "black", -22.0, 22.0, 1.4, 22, 2.5, 2.8), ("box", "black", -40.0, 6.0, 1.4, 3, 18, 2.8),             # CSI/DSI FPC connectors
     ("box", "black", 8.0, -3.0, 0.8, 15, 15, 1.6), ("box", "alu", 8.0, -3.0, 6.0, 30, 30, 10), ("cyl", "black", 8.0, -3.0, 12.0, 24, 2),                # SoC, active cooler (approx.)
 ]
-MODULES.update({"NUCLEO_H743ZI2": (133.34, 70, NUC_H743, "nuc"), "NUCLEO_G474RE": (82.5, 70, NUC_G474, "nuc"), "RASPBERRY_PI5": (85, 56, PI5, "pigreen")})
+MODULES.update({"NUCLEO_H743ZI": (133.34, 70, NUC_H743, "nuc"), "NUCLEO_G474RE": (82.5, 70, NUC_G474, "nuc"), "RASPBERRY_PI5": (85, 56, PI5, "pigreen")})
 
 # ---------------------------------------------------------------- footprints
 def load(lib, name):
@@ -241,7 +241,7 @@ def build():
           (TB, TB2, "J2", (16, 7), 0, "starter relay"), (PH, "PinHeader_1x08_P2.54mm_Vertical", "J3", (21, 1), 0, "G4 to C1-IMU")]
          + [(*RES[:1], RES[1], "R%d" % (k + 1), (16 + k * 2, 11), 90, "330") for k in range(2)])
     # vendor boards (modelled by us, approximate)
-    make("nucleo-h743zi2", 133.34, 70, [("NUCLEO_H743ZI2", "U1", 133.34 / 2, 35, 0)], [], plain=True)
+    make("nucleo-h743zi", 133.34, 70, [("NUCLEO_H743ZI", "U1", 133.34 / 2, 35, 0)], [], plain=True)
     make("nucleo-g474re", 82.5, 70, [("NUCLEO_G474RE", "U1", 82.5 / 2, 35, 0)], [], plain=True)
     make("raspberry-pi5", 85, 56, [("RASPBERRY_PI5", "U1", 42.5, 28, 0)], [], plain=True)
     # Pi mezzanine (80 x 60)

@@ -17,7 +17,7 @@ Scope: `models/kicad-lib`, `models/kicad-projects`, `models/simulation`. Everyth
 - MPU-6590 module (M326, C2 on the I2C bus): NCS is left open; in I2C mode nCS must be high (module pull-up unverified).
 - SPI: every device has its own chip select on an MCU/host pin (M7: PD4, PD3, PD11; G474: PB12 through a 47 ohm series resistor and the G4 cable; Pi: CE0).
 - Pin plans: 11 H743 signals (KL15_SENSE PF2, HOLD PF3, the two GSM UART pins PE7/PE8, GSM_RST PE14, XSHUT_1/2 PE12/PE13, ADXL INT1 PF9/PF10, INA226_ALERT PF11, C2_IMU_INT PF15) are marked PROVISIONAL in the schematic but sit on the **free list** of `h743-pin-plan.md` (the "v0.2" the PIN-MAP notes refer to is not in the docs). The plan must be updated before they are binding. 20 H743 and 19 G474 signals match by pin only (the plan does not spell the net names); no name/pin mismatch, no board-reserved pin used, no pin absent from the plans.
-- Rails (estimates): the NUCLEO-H743ZI2 `5V_EXT` worst case is ~566 mA against the 500 mA limit (typical ~330 mA), and its 3V3 worst case ~536 mA against ~500 mA. The 5 V buck is ~1.25 A typical and ~3.06 A worst case with both rings at full white (the rings are firmware-limited, so the worst case is pessimistic). The 12 V input is ~1.4 A typical and ~3.7 A worst case against F1 2 A (S1 note 6: F1..F4 are unsized). `+3V3_EXT` worst case ~93 mA against the lower bound of the PTC F5 (100 mA, TBD).
+- Rails (estimates): the NUCLEO-H743ZI `E5V` worst case is ~566 mA against the 500 mA limit (typical ~330 mA), and its 3V3 worst case ~536 mA against ~500 mA. The 5 V buck is ~1.25 A typical and ~3.06 A worst case with both rings at full white (the rings are firmware-limited, so the worst case is pessimistic). The 12 V input is ~1.4 A typical and ~3.7 A worst case against F1 2 A (S1 note 6: F1..F4 are unsized). `+3V3_EXT` worst case ~93 mA against the lower bound of the PTC F5 (100 mA, TBD).
 - Procurement vs schematic: no schematic part for the oil pressure/temperature sensor, the suspension linear potentiometers, the brake line pressure sensor, the shift-light WS2812B strip; the second MLX90614 and the second AS5600 (procurement 1-2) are not drawn; the alternative MPXV7002DP is not drawn.
 
 ### ERC
@@ -38,10 +38,29 @@ Zero errors in `moto-bike` and in each board project (`board-a-power`, `rt-core-
 - Sensors without a schematic part: oil pressure/temperature sensor, brake line pressure sensor, suspension linear potentiometers, WS2812B shift-light strip, MPXV7002DP, the second MLX90614 and the second AS5600.
 - PCA9615 differential I2C extenders on every long I2C run (the C2 cable G5 and the off-box sensor runs are drawn as plain I2C).
 - External watchdog decision (no part drawn).
-- Nucleo solder-bridge checks (UM2407 / UM2505) before first power-on: SB for PB6/PB7 (LPUART1 vs FDCAN2), PC1/PB9, PC0/PA15, the CN12 SDMMC pins, JP2 / JP5 power jumpers.
-- NTC_4 / NTC_5 use PC2_C / PC3_C in the plan (analog switch pins); the schematic uses PC2 / PC3 on the morpho header: CONFIRM in CubeMX and UM2407 before relying on them.
-- The H743 5V_EXT / 3V3 budget and the ring brightness limit need a measurement (and probably a decision to feed the Nucleo from a different source or reduce its 3V3 loads).
+- Nucleo solder-bridge checks (UM1974 / UM2505) before first power-on: SB139 / SB119 / SB180 (PB7 LED, PA5 LED, PA0 button), SB116 / SB117 (SDMMC D0/D1), JP3 / JP1 (power source), PC1/PB9, PC0/PA15 on the G474 (see the MB1137 section below).
+- NTC_4 / NTC_5 use PC2_C / PC3_C in the plan (analog switch pins); the schematic uses PC2 / PC3 on the morpho header: CONFIRM in CubeMX and UM1974 before relying on them.
+- The H743 E5V / 3V3 budget and the ring brightness limit need a measurement (and probably a decision to feed the Nucleo from a different source or reduce its 3V3 loads).
 - F1..F4 sizing (S1 note 6) against the 12 V budget above.
 - Pin plan update for the 11 PROVISIONAL free-list pins (defs repo, needs a decision entry); the PTT pin (ESP32 IO1) and wire group G7 need a decision and an entry in `hardware-integration.md`.
 - Mechanical simulation (box overlaps, wheel travel clearance) and system / software SIL (multi-node CAN, key-off sequence) are still TODO; the 3D layouts were not regenerated or re-fitted in this run.
 - The `.kicad_sch` files were regenerated but not reviewed in KiCad; nothing was committed.
+
+## 4. Board correction: NUCLEO-H743ZI (MB1137), 2026-12-02
+
+The user confirmed that the rt-core board on hand is the older NUCLEO-H743ZI (MB1137, ST-LINK/V2-1, UM1974 Rev 11), not the NUCLEO-H743ZI2 (MB1364, UM2407) that all models assumed (defs decision D-147). Same MCU (STM32H743ZIT6, silicon rev Y, 400 MHz max).
+
+- **Models:** generators switched to NUCLEO-H743ZI (symbol / footprint / 3D board / labels / power note). New morpho table from UM1974 Table 21 (`local/refs-st/h743_morpho_mb1137.json`, built next to the ZI2 json): every signal pin has the **same** connector pin number as on the ZI2; only power names differ (CN11-6 E5V, CN12-7 AVDD, CN12-8 U5V, CN11-14 RESET). Power: `+5V` -> CN11-6 (E5V), **JP3 on pins 1-2** (not JP2), JP1 OFF, 500 mA (UM1974 Table 7, um1974.txt:853-875); external 5 V first, USB cable second (um1974.txt:915-936).
+- **Conflicts found against the MB1137 defaults:**
+  1. **PB7 `EGT_DRDY` = LD2 (blue LED) through SB139** (um1974.txt:956, 1292). Moved to **PG0 (CN11-59, EXTI line 0, PROVISIONAL)**; alternative: keep PB7 and open SB139.
+  2. PA5 `SPI_M7_SCK`: LD1 only if SB119 ON (default PB0, um1974.txt:954-955, 1288): CONFIRM SB119 OFF on the board.
+  3. PA0 `NTC_1`: B1 only if SB180 ON (default PC13, um1974.txt:979-980, 1344): CONFIRM SB180 OFF.
+  4. PB6 / the old LPUART1-VCP warning is void (no LPUART1 wiring on MB1137; VCP is USART3 PD8/PD9, um1974.txt:1069-1075).
+  5. PA10 is not free (USB ID, SB125, um1974.txt:1123); PE1 is free (it is LD2 on the ZI2); PD10 free (the ZI2's USB power enable).
+  6. ST morpho headers CN11 / CN12 are **not fitted** by default (um1974.txt:3173): they must be soldered or wired through the Zio headers.
+  7. No net uses an Ethernet (PA1, PA2, PC1, PC4, PC5, PG11, PG13; PA7 JP6, PB13 JP7), USB (PA8-PA12, PG6, PG7), SWD / SWO or PD8 / PD9 pin: no conflict (um1974.txt:1121-1213, 1374-1380).
+  8. PC8 / PC9 SDMMC: SB116 / SB117 default ON, reach CN12 (um1974.txt:1282-1284).
+  9. HSE: ST-LINK MCO 8 MHz on PH0 by default (SB148 OFF, SB112 + SB149 ON, SB8 / SB9 OFF, um1974.txt:1007-1013); not a net of ours.
+  10. EXTI: if `TAP_CLUTCH` PB10 / `TAP_BRAKE` PB11 are EXTI inputs they collide with PF10 / PF11 (CONFIRM they are polled or timer inputs).
+- **CONFIRM on the board:** SB119, SB180, SB139 (state), JP3 position, AGND-GND tie (not described in UM1974), PC2 / PC3 vs PC2_C / PC3_C, PD8 / PD9 default (the text and Table 9 disagree).
+- **Static checks / ERC:** `static_checks.py` rerun against `h743-pin-plan.md` v0.3 (0 FAIL; the 11 PROVISIONAL pins are now in the plan); ERC 0 errors in all eight projects. The E5V worst case of 566 mA still exceeds the 500 mA limit (unchanged finding).

@@ -88,7 +88,7 @@
 		(property "Reference" "U1"
 			(at 0 -29.5 0)
 			(layer "F.SilkS")
-			(uuid "3d35966b-cbdf-4db8-9322-d721280da485")
+			(uuid "cbb723cd-c125-4b5e-a70f-0cc2fa3a6a72")
 			(effects
 				(font
 					(size 1 1)
@@ -99,7 +99,7 @@
 		(property "Value" "RASPBERRY_PI5"
 			(at 0 29.5 0)
 			(layer "F.Fab")
-			(uuid "4c971ec0-c0ca-492b-ae5c-aaad67bc89a8")
+			(uuid "d5924f24-098d-4a24-9aa1-953b556fdd5c")
 			(effects
 				(font
 					(size 1 1)
@@ -111,7 +111,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "6b645abd-dabd-4228-8fae-d2595a891cae")
+			(uuid "efc6844f-2387-4160-8ddc-1aa264cf61f8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -122,7 +122,7 @@
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "cef0d69f-39f1-4b24-bf3e-9ce33c10f359")
+			(uuid "da56afc6-bf06-4f71-85a6-b59825688a1a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -140,7 +140,7 @@
 			)
 			(fill no)
 			(layer "F.Fab")
-			(uuid "866fda6e-abca-4551-9209-6c8f98870755")
+			(uuid "012ad553-85e9-4c13-9ed5-3ca326d6f288")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/wrl/RASPBERRY_PI5.wrl"

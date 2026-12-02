@@ -156,7 +156,7 @@ M = Model("main-box-layout")
 M.box("main box 170x120x55 (floor)", "box", 0, 0, -2, 170, 120, 2, check=False)
 for (x, y, w, d, h, n) in ((0, 0, 170, 2, 55, "wall front"), (0, 118, 170, 2, 55, "wall back"), (0, 0, 2, 120, 55, "wall left"), (168, 0, 2, 120, 55, "wall right")):
     M.box(n, "box", x, y, 0, w, d, h, check=False)
-M.box("NUCLEO-H743ZI2", "nuc", 10, 8, 8, 133.34, 70, 14, check=False)
+M.box("NUCLEO-H743ZI", "nuc", 10, 8, 8, 133.34, 70, 14, check=False)
 for (x, y) in ((12, 10), (140, 10), (12, 74), (140, 74)):
     M.cyl("standoff M3x8", "standoff", x, y, 0, 6, 8)
 M.perfboard("Board A 70x70 (mezzanine)", 10, 8, 30, 70, 70)

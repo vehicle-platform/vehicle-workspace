@@ -12180,118 +12180,118 @@
 			(uuid "3c71ab7f-b1d6-58c8-a004-9041359a99ac")
 		)
 		(pin "CN7-1"
-			(uuid "e12c92e6-eae9-4cc9-99a5-296325ae59f0")
+			(uuid "2b6bd9ab-ae2a-4d8b-8140-c37621e1dd00")
 		)
 		(pin "CN7-2"
-			(uuid "6782217a-e3ed-4662-b3d5-fc8c58bf4fa0")
+			(uuid "6820d4dd-679f-4b94-b9f1-4e275d5cb32c")
 		)
 		(pin "CN7-3"
-			(uuid "a3af625b-cafb-47ae-b9ae-6a0c5ae76d75")
+			(uuid "e78132d0-faf0-4b63-8601-d393b674df49")
 		)
 		(pin "CN7-4"
-			(uuid "26e59122-6472-4080-8246-da54eb86d4b7")
+			(uuid "8e23a192-3c10-41a3-af85-537485c0a323")
 		)
 		(pin "CN7-5"
-			(uuid "db308e38-17f5-4d90-ba33-030ff4208ce5")
+			(uuid "b0bba46e-2d18-4f60-97d7-0b6bb036ae45")
 		)
 		(pin "CN7-6"
-			(uuid "449d3d7f-3f7f-4a2a-9997-835e2f2d6af5")
+			(uuid "c6a7d2f9-6de8-463b-83b7-1f48fa7411aa")
 		)
 		(pin "CN7-7"
-			(uuid "bb223a1c-03a9-4091-a812-0d6ec2413f08")
+			(uuid "5347c2d4-f5f7-4d04-a260-5f668433f0b9")
 		)
 		(pin "CN7-8"
-			(uuid "b357ce3f-30e2-46f4-9f61-df30a049f98b")
+			(uuid "3e13cf99-5b25-43a0-ab06-2157c7ffa656")
 		)
 		(pin "CN7-9"
-			(uuid "31489f3b-1063-416c-aac8-4195cb364a8b")
+			(uuid "52d53fe4-c95f-46f7-9429-a4c1ef40c1b9")
 		)
 		(pin "CN7-10"
-			(uuid "8b9a2780-b764-4985-9304-bd572d4e6bea")
+			(uuid "2fe50556-c4b5-490e-867a-296e2e86416d")
 		)
 		(pin "CN7-11"
-			(uuid "37f4ff07-ebc5-4dfe-a458-4c23b9a92839")
+			(uuid "7555a39a-6ac2-4b68-ba1a-5be4c153e25d")
 		)
 		(pin "CN7-12"
-			(uuid "e2ad7089-ee32-4ad9-aea6-be34b13c58c6")
+			(uuid "b37989a0-3744-4427-b3a0-8758e551d77f")
 		)
 		(pin "CN7-13"
-			(uuid "7b82804a-54b2-4631-8344-0fea9102126e")
+			(uuid "9580d372-ebe4-4d66-9d26-2d202980f5a1")
 		)
 		(pin "CN7-14"
-			(uuid "199d536b-e35b-4e9c-955e-06cd18f22d9a")
+			(uuid "2e9ec7b9-1ecf-4e59-bbaf-5e1e97041c27")
 		)
 		(pin "CN7-15"
-			(uuid "200ccec6-f760-4d13-8f51-4eece62be6d0")
+			(uuid "392135a8-db5a-47e9-862f-ea50e8dda78a")
 		)
 		(pin "CN7-16"
-			(uuid "4b106098-cb78-4474-8300-8de06d01d790")
+			(uuid "80e8653a-4669-4425-8f04-42c71aac6f0f")
 		)
 		(pin "CN7-17"
-			(uuid "30ac9410-2ead-4cfd-8f38-6a22c3c37ba7")
+			(uuid "2561b357-4938-4028-b5a5-a631296cb756")
 		)
 		(pin "CN7-18"
-			(uuid "5404167a-a7e4-412f-9ff6-060996f5e70b")
+			(uuid "e0f69047-a960-4b38-9e3c-4a50f15fb0a0")
 		)
 		(pin "CN7-19"
-			(uuid "a0b10b8e-5a36-4ca7-a486-61ad4e466e49")
+			(uuid "692d4424-490b-4ac5-9e9c-c9175b4ea4da")
 		)
 		(pin "CN7-20"
-			(uuid "56b032f5-7b30-4693-83f5-4c67776ec895")
+			(uuid "7ee22d15-b880-47df-853f-30ad423a7f57")
 		)
 		(pin "CN7-21"
-			(uuid "18f3bf75-bb96-4c37-a7b2-764922fe2699")
+			(uuid "4f00085f-1582-47f6-a8e3-5d9a1e4aff9e")
 		)
 		(pin "CN7-22"
-			(uuid "941cc4ad-b7c7-4155-acc4-23657bf52eea")
+			(uuid "36075e33-1d57-4e80-8f76-8c5c82b5d67f")
 		)
 		(pin "CN7-23"
-			(uuid "0204b522-5352-4d48-995b-f7d7fe54678d")
+			(uuid "4856831d-9fb8-491b-82e6-3b6e848cce9b")
 		)
 		(pin "CN7-24"
-			(uuid "dc6f4c4e-157b-46ea-96cd-e41cb659ed23")
+			(uuid "de530e0a-d6b6-475f-98ca-5e1787602dec")
 		)
 		(pin "CN7-25"
-			(uuid "44ef9887-477e-4d7b-b152-436c47c68f24")
+			(uuid "7aa725b7-5cbb-405e-8807-6b4a63ad8b3e")
 		)
 		(pin "CN7-26"
-			(uuid "dadb8080-9f18-4dce-8f71-8907d6b70afd")
+			(uuid "487bd85a-a28f-4aa1-a374-bccc3f06723e")
 		)
 		(pin "CN7-27"
-			(uuid "f69680a3-c27b-4ce0-a9ad-c66a179b32cc")
+			(uuid "1fe8a213-5220-4f0c-a632-9153b77a136f")
 		)
 		(pin "CN7-28"
-			(uuid "c2c4cec5-d380-481c-b428-1869b9cce55a")
+			(uuid "26a77a59-fb0f-4975-a0bf-179d04da40af")
 		)
 		(pin "CN7-29"
-			(uuid "90400335-ebaf-418f-b07a-6fddf845950b")
+			(uuid "2fed6847-8d1c-4ec5-85f3-84662d4be769")
 		)
 		(pin "CN7-30"
-			(uuid "1f25cef0-94eb-4b7d-9c92-44aaa421aa6c")
+			(uuid "67cb3dbf-5cc7-4b8b-a3c3-f09ce675a42d")
 		)
 		(pin "CN7-31"
-			(uuid "27f39b9b-2547-45ac-903d-863a2dd0d107")
+			(uuid "f6cefd2e-6f6e-4227-b752-6ad17414ca4b")
 		)
 		(pin "CN7-32"
-			(uuid "05218a9c-35aa-4f92-8cd4-1dc12b78d98a")
+			(uuid "6811c098-ee7f-43c5-8eb7-d4124e7f1a87")
 		)
 		(pin "CN7-33"
-			(uuid "9e3b7054-0e3f-428c-8a24-c45e8796c811")
+			(uuid "b1771cc6-fba5-43b4-8c99-969b22b707dc")
 		)
 		(pin "CN7-34"
-			(uuid "35a0ff0b-78ce-433e-b8a8-334a6cb5d8d2")
+			(uuid "88217dc6-62fc-4479-981a-0a78f3ff8a03")
 		)
 		(pin "CN7-35"
-			(uuid "b846f454-3375-411a-957a-5beee66a0022")
+			(uuid "035ef912-ebf7-4e8e-b53d-b345cf1ba3b8")
 		)
 		(pin "CN7-36"
-			(uuid "e46148d4-176d-4cb0-ab0a-f87539fcee35")
+			(uuid "75578c57-c191-4e3c-bc9b-8314ff9bb5ea")
 		)
 		(pin "CN7-37"
-			(uuid "5428a496-6e60-484c-92a0-9a461e78bef9")
+			(uuid "98474b8a-d33f-4f91-8c52-67c88e8e2613")
 		)
 		(pin "CN7-38"
-			(uuid "ee391ee3-fadf-4870-98ee-574b41a60ffe")
+			(uuid "16cab4fd-815b-4fed-9447-7ae430bf9318")
 		)
 		(instances
 			(project "moto-bike"
@@ -13658,118 +13658,118 @@
 			(uuid "e5ff38b9-bd9d-5fdf-a076-57a72297013b")
 		)
 		(pin "CN10-1"
-			(uuid "1dbbd931-8198-414d-af67-02ae82bfd233")
+			(uuid "40df6921-d113-42de-8a6e-9d6a3f2c90d8")
 		)
 		(pin "CN10-2"
-			(uuid "75ff9ccc-df43-4bd3-ad63-bd8bf2e4232e")
+			(uuid "cceca991-2ea3-4c63-8678-0fca74a18dec")
 		)
 		(pin "CN10-3"
-			(uuid "98ad239a-47cb-4978-8fce-d7e403da790b")
+			(uuid "00101583-1da1-442e-b04e-b6b87a72668d")
 		)
 		(pin "CN10-4"
-			(uuid "3a251e6b-127e-4306-9a2f-8d7de56e1992")
+			(uuid "810b74ec-af51-48a2-a42a-cf8d4bd4d8c1")
 		)
 		(pin "CN10-5"
-			(uuid "3cc1ccdd-cd85-425a-88ff-8454515dc428")
+			(uuid "9ef9b652-4b96-4703-9eca-b1275cf0e0a9")
 		)
 		(pin "CN10-6"
-			(uuid "9cbe1787-f146-4a3e-9b4e-a9c67c1fef83")
+			(uuid "078d704c-a5a5-464f-a425-4739d2f038bb")
 		)
 		(pin "CN10-7"
-			(uuid "14cd87bd-5798-4f0b-a30a-2d78ee4b17e9")
+			(uuid "93768ef4-9f40-4fd5-a13f-d1921caa5695")
 		)
 		(pin "CN10-8"
-			(uuid "399dba09-e200-4bea-9f1e-94837783bb0c")
+			(uuid "51e5ce67-5194-4a4c-a270-b5221d7cc96e")
 		)
 		(pin "CN10-9"
-			(uuid "7fdec4bb-0e7d-4ac2-b0c9-8b3a18fb3384")
+			(uuid "24d45867-fdcb-4fcf-aa1b-4bb66eecefae")
 		)
 		(pin "CN10-10"
-			(uuid "80d8ee4e-d3ce-4295-8143-8400b0a71e39")
+			(uuid "ad611d70-f9dc-4e51-abed-74c9c62ce909")
 		)
 		(pin "CN10-11"
-			(uuid "df50e6d1-ead8-4f2f-afad-f3ca08872a44")
+			(uuid "1294c97d-5a70-423b-8e75-491152a74475")
 		)
 		(pin "CN10-12"
-			(uuid "b924c761-c507-4708-a221-b9729385db33")
+			(uuid "9dc5d536-777b-43c8-a885-9491fc23077b")
 		)
 		(pin "CN10-13"
-			(uuid "137a3a74-2fbe-4866-801a-6155d8ecb6b0")
+			(uuid "da957cd1-ddba-4fd4-af2e-7dcc90757410")
 		)
 		(pin "CN10-14"
-			(uuid "e97071f3-ca7f-4682-889d-20652a81c6ed")
+			(uuid "3d8ab536-55df-4379-a333-ecba5265011b")
 		)
 		(pin "CN10-15"
-			(uuid "4412d462-ec7b-48f0-803f-908fae9b749c")
+			(uuid "6e6f170d-f6bb-43e1-bde4-b738a79e3341")
 		)
 		(pin "CN10-16"
-			(uuid "9dc4eaae-3c47-4a28-a3be-757239cd1642")
+			(uuid "a3f7e4ab-4bdc-4374-aac1-9289fa3429f1")
 		)
 		(pin "CN10-17"
-			(uuid "46ae0909-ad14-4d5f-88d3-034892c670f5")
+			(uuid "57d84d78-c3be-482b-a1a2-7c1e4fc104e2")
 		)
 		(pin "CN10-18"
-			(uuid "2ec1abe9-8a22-4f01-9bb2-ec7e0d84ab70")
+			(uuid "92baaba2-bf2c-408f-8912-44a4c45d6dc8")
 		)
 		(pin "CN10-19"
-			(uuid "d7ea25cf-240d-472e-be63-94c039bff659")
+			(uuid "f9464294-e404-49b2-9a1a-43a327f97745")
 		)
 		(pin "CN10-20"
-			(uuid "b2d74679-946e-4733-b726-43893e55307d")
+			(uuid "e2912d89-fb7d-42f3-90a0-65fa13dcf8df")
 		)
 		(pin "CN10-21"
-			(uuid "7ad60590-667d-48af-a893-29a81e28997e")
+			(uuid "e135fdf7-c18a-45ed-a7a1-a70bd5cfa310")
 		)
 		(pin "CN10-22"
-			(uuid "7d7d43af-4464-44c2-b1ad-d7ccda90edfc")
+			(uuid "8bf6e15a-a969-4dc7-bf33-810f29218b43")
 		)
 		(pin "CN10-23"
-			(uuid "a0487e60-8c64-4729-8217-68169571ead0")
+			(uuid "a0c0cc67-c730-4aa5-aa89-22a480b15c57")
 		)
 		(pin "CN10-24"
-			(uuid "2e7a399a-1023-4ff6-8710-0e76bf7f2f52")
+			(uuid "0d8ab3d3-91fe-460a-92f2-720fec1b931d")
 		)
 		(pin "CN10-25"
-			(uuid "ea362b27-78c4-4ce2-b5ea-acee2e0d4645")
+			(uuid "f1a52060-3b22-4318-8d72-a327378e3c6d")
 		)
 		(pin "CN10-26"
-			(uuid "7bcbc950-fe0b-4303-aa75-8cf076f2acbe")
+			(uuid "06f2a60f-2078-47c7-af9f-97590997af9e")
 		)
 		(pin "CN10-27"
-			(uuid "cad10ab8-2d2f-4a2c-91d2-ce8603ecf798")
+			(uuid "09c32f89-69fb-435b-b251-9b31e76537af")
 		)
 		(pin "CN10-28"
-			(uuid "8c2bd1ec-6652-4bd9-ade9-50f2360d68fd")
+			(uuid "4cbe7794-c8f7-4976-b7f3-b0e018fb5d20")
 		)
 		(pin "CN10-29"
-			(uuid "12927eeb-c5d2-4190-bb9d-1d20aa3f742d")
+			(uuid "03f57b53-28d0-4816-8ede-1ae8a08a1831")
 		)
 		(pin "CN10-30"
-			(uuid "1db83ae4-f7e6-40c9-bb02-7803707c6952")
+			(uuid "8f59d11f-e23a-46b3-9d1b-04b216efe445")
 		)
 		(pin "CN10-31"
-			(uuid "04ab8cf2-b406-46a9-97a4-c50960d0eeb7")
+			(uuid "e9562517-8740-4b3d-8f9a-2a8f96956bed")
 		)
 		(pin "CN10-32"
-			(uuid "12f5a9f5-b88d-4f91-94eb-6ba7040c783b")
+			(uuid "02f8c82e-12c0-4375-99e7-f40f790682ca")
 		)
 		(pin "CN10-33"
-			(uuid "9f0607f3-236a-402d-94a2-ddbf2d30c176")
+			(uuid "ca6b5b41-0d23-4dcd-aaa3-6d67a9862d0b")
 		)
 		(pin "CN10-34"
-			(uuid "09337469-67aa-40ab-8519-685b495aa4f3")
+			(uuid "b1918055-d02c-4785-9257-f7acac1fd715")
 		)
 		(pin "CN10-35"
-			(uuid "eef7df07-0389-4d3f-9ba0-63d38a39bd65")
+			(uuid "9b294e8e-29c2-4d1e-bc61-b6591f7cc2f4")
 		)
 		(pin "CN10-36"
-			(uuid "4f2e77d6-01c9-4119-ba14-7eaabdf4c695")
+			(uuid "8d205fe4-52fe-4936-bf2e-6361cdd66fa8")
 		)
 		(pin "CN10-37"
-			(uuid "bf40d4b6-e6a5-4f45-bf85-0882c2252cc4")
+			(uuid "02a19495-cf14-417d-b65a-e928b6ae608d")
 		)
 		(pin "CN10-38"
-			(uuid "476729d3-8c46-4696-a34e-cb5b4a08aeb4")
+			(uuid "0cc6ba0d-7f26-48d4-9b86-84a882118a8c")
 		)
 		(instances
 			(project "moto-bike"
@@ -15105,47 +15105,47 @@
 		(pin "8"
 			(uuid "676297cc-d5c0-5421-967b-7e9b163cdd8b")
 		)
-		(pin "6"
-			(uuid "a12b5dc5-c913-4a59-aa87-8df7aac11f9a")
-		)
-		(pin "5"
-			(uuid "d6341429-794c-44de-954a-eb7881e5d234")
-		)
 		(pin "15"
-			(uuid "870b27c9-ebe8-42f5-91d2-bc0b44875ce8")
+			(uuid "83f83e73-1faf-4ebd-82bb-1591fc50ab54")
 		)
 		(pin "14"
-			(uuid "7eb9ea33-55cf-4f35-8cc7-d0ff3428a82b")
+			(uuid "0d5f73bf-9c02-495f-8d5b-2dd4bdfbdeea")
 		)
 		(pin "13"
-			(uuid "12bd3baf-022e-4584-8410-2d4d6f9e2ec8")
+			(uuid "79779b5b-d042-4140-9e16-f51d8aba9ded")
 		)
 		(pin "4"
-			(uuid "101c3070-4add-404e-bfad-8ac69976c588")
+			(uuid "577a1dc8-5283-4671-8360-65a22aff91c6")
 		)
 		(pin "3"
-			(uuid "bfa0a016-eec6-4ebf-b6c0-e4477bbd4719")
+			(uuid "c6b93e1d-89af-4bd3-bb35-7b94dc30c60e")
 		)
 		(pin "2"
-			(uuid "10c17e9c-70a2-439a-ba98-9e181a039bd3")
+			(uuid "f2156f9b-ca32-4501-bdd2-b4d45ba4e1d4")
 		)
 		(pin "1"
-			(uuid "a6aeb4b6-ecd4-4278-94e8-e6b258f6c682")
+			(uuid "a33d483a-7598-426c-9836-f67328afdec6")
+		)
+		(pin "5"
+			(uuid "7997d902-488a-4d8f-b3f5-5da56a6fd158")
+		)
+		(pin "6"
+			(uuid "3f9f8baf-6737-49c1-9905-7d8f8397869a")
 		)
 		(pin "7"
-			(uuid "4b21a61f-6fc2-4fb7-916c-a8a14f320398")
+			(uuid "6e1e0eea-d398-4741-a2d4-d1856d1ebac8")
 		)
 		(pin "9"
-			(uuid "2c1cc007-5072-4ef9-b2e7-3972d052d687")
+			(uuid "c155b5be-45c0-4378-a16e-870989aa3c6c")
 		)
 		(pin "10"
-			(uuid "c91d1fd6-2f9b-4ba1-8b62-cd201eff9cf9")
+			(uuid "aaf36481-58cc-4234-ab33-0270f6dfee69")
 		)
 		(pin "11"
-			(uuid "1b976cfa-fa4c-43a7-9ff5-3c6cfe3a3a66")
+			(uuid "a919a35a-24ad-459f-866b-5f914e989ef6")
 		)
 		(pin "12"
-			(uuid "b705b024-c9fd-436f-adab-0b3ba5b0282b")
+			(uuid "b723fba8-6651-4cbc-ac9a-bcc5480d07bc")
 		)
 		(instances
 			(project "moto-bike"
@@ -15631,31 +15631,31 @@
 			(uuid "45a8d9ce-0664-5218-a073-b323605c7645")
 		)
 		(pin "5"
-			(uuid "5cc9ece4-eaf5-455a-9c9f-f62de00bc23e")
+			(uuid "e9467dbd-6a97-4d79-bb8b-13fc363db1b7")
 		)
 		(pin "6"
-			(uuid "5eab7fa3-3569-4581-996c-507396719272")
+			(uuid "53623bf2-46c6-4a3b-a01d-b4deab0ea7b5")
 		)
 		(pin "7"
-			(uuid "f40a0d4d-f312-4832-be52-930bc8db3a6b")
+			(uuid "b43cba8b-541d-479d-b061-908d2a8747cd")
 		)
 		(pin "9"
-			(uuid "808322dc-412e-46fb-bd6e-3ae5f8923bac")
+			(uuid "1ed906c7-0268-44dd-9c27-ac3df2ca47d0")
 		)
 		(pin "10"
-			(uuid "b3f1b4a8-86cf-4ccd-ac7f-7682415e0b94")
+			(uuid "035c031f-6112-4035-b06a-2f4f360d953d")
 		)
 		(pin "11"
-			(uuid "d73c882f-de54-4749-867c-4a021697aaa0")
+			(uuid "b8f01085-9957-4d25-acd0-71c946cc1008")
 		)
 		(pin "12"
-			(uuid "72b7d49e-b67a-480d-9473-aea8472f46c6")
+			(uuid "a4c85f40-32cb-46f0-bf70-d6bf5c17e84c")
 		)
 		(pin "8"
-			(uuid "83adbbed-d041-4285-8ea0-ebec6fe78f2b")
+			(uuid "f0d39e3a-5800-4abf-95e2-c4aa45b038cc")
 		)
 		(pin "16"
-			(uuid "e29d8416-ee18-4df9-ab02-228852bb54d4")
+			(uuid "b3dcf6b4-0817-4753-bc93-287cc1ec441f")
 		)
 		(instances
 			(project "moto-bike"
@@ -17881,40 +17881,40 @@
 			(uuid "befeb75f-0541-534e-afc6-6e89973f6e17")
 		)
 		(pin "1"
-			(uuid "33abdfff-41d0-4c5a-aadc-f265c4f70c99")
+			(uuid "cbecf22e-2ddf-4183-80c5-4ee6295d0a9c")
 		)
 		(pin "2"
-			(uuid "e2603910-b0ff-4c5e-acd9-bd54ce24faa5")
+			(uuid "105844d3-d76b-491e-a03e-3ee6e3b25f99")
 		)
 		(pin "3"
-			(uuid "cae573bc-86e6-433c-ae5a-4561ac942888")
+			(uuid "a11d66a5-72ff-446d-8808-9bfebb308092")
 		)
 		(pin "4"
-			(uuid "693fe0b3-ebcb-424d-92b3-08203348d19e")
+			(uuid "e716cb51-e0c0-4494-8351-3e5dee7463cf")
 		)
 		(pin "5"
-			(uuid "5873f147-052c-473f-939f-93fb3376c50d")
+			(uuid "a75b9119-828b-4b94-86bb-a8ffa677e587")
 		)
 		(pin "6"
-			(uuid "ae1aa000-88b3-4a31-8c19-1976a99a0063")
+			(uuid "24fe223e-502f-4660-9afa-95caa57ba9b9")
 		)
 		(pin "8"
-			(uuid "91c86459-79c1-4699-b953-4ec18105e10c")
+			(uuid "b6bd1f5d-15e0-493d-bffc-dc6bb4e34bb6")
 		)
 		(pin "9"
-			(uuid "0fc285ff-5698-4cf1-87fa-dcf60bfe5940")
+			(uuid "b3e0fbeb-c48f-4237-b95c-7bc1234e7b3c")
 		)
 		(pin "10"
-			(uuid "5427ad52-aa80-4b18-bebb-32b550112adf")
+			(uuid "0960b02c-02b2-444b-95b6-b25cd3e9a7dc")
 		)
 		(pin "11"
-			(uuid "6fcc477d-6c51-40c4-8ab0-1550fc78dee7")
+			(uuid "ee6f281e-983e-4b64-8301-c9c6d3ad585d")
 		)
 		(pin "12"
-			(uuid "19612d4a-2eb8-4aa9-b476-7d03fcb6bd2f")
+			(uuid "8e0092c9-45cd-45de-92f7-5f216e1b18ae")
 		)
 		(pin "13"
-			(uuid "2e6d59b3-aff0-409a-bef2-4a01453f5824")
+			(uuid "d59e2663-0e41-4873-9e3f-4d5acc901bec")
 		)
 		(instances
 			(project "moto-bike"
@@ -18947,37 +18947,37 @@
 			(uuid "43ca46d4-3bef-5724-917e-86bbc71bf23f")
 		)
 		(pin "4"
-			(uuid "04127194-60cc-46d7-adb0-2f69fc00f11d")
+			(uuid "9ba134ae-1339-428e-842b-50e0fd70ea6c")
 		)
 		(pin "5"
-			(uuid "f4d91068-d41a-4611-8a3a-f024d88bef85")
+			(uuid "d5e24032-db09-48cd-b348-b7b93e187fcb")
 		)
 		(pin "6"
-			(uuid "220ffa86-b5ff-4dea-9322-c54425b1d932")
+			(uuid "90c8f376-0ee6-4dd5-b585-71366e4a4297")
 		)
 		(pin "8"
-			(uuid "fafb70ee-2f06-4cf4-91b4-0be1491105b9")
+			(uuid "eb50539d-48db-422e-b8ce-6b1a0f40ed84")
 		)
 		(pin "9"
-			(uuid "21a99acd-a863-4560-ac5f-b4de5de1f51a")
+			(uuid "9644a76b-e2a4-4722-9d3a-a2a6df7f8e79")
 		)
 		(pin "10"
-			(uuid "570c2aa1-276a-49eb-aa11-15b215d8a1dc")
+			(uuid "f99a4992-1496-49c7-bca0-8380abde8444")
 		)
 		(pin "11"
-			(uuid "478afc6d-113e-4536-8b0c-338110be81b1")
+			(uuid "5fe4980e-9fd0-44db-8271-634d208c3a79")
 		)
 		(pin "12"
-			(uuid "f61af163-049c-4e5b-8ac3-fb03d529f50e")
+			(uuid "1be790e4-57bc-4922-8e33-e976b3330a44")
 		)
 		(pin "13"
-			(uuid "655e635d-370e-45d8-9f3b-d9feaf9dd63e")
+			(uuid "71008473-20a9-4fd3-bfc4-3b4a9ea5ccd8")
 		)
 		(pin "7"
-			(uuid "9f8bb262-d76a-4435-b95e-cfb6c2fc9837")
+			(uuid "a3b6d69f-b568-4764-ab87-ad25b95dd4ab")
 		)
 		(pin "14"
-			(uuid "b4a88923-5408-424c-ad3a-cc74d6e0b773")
+			(uuid "5d29eece-4338-4204-8903-959ad5b30a05")
 		)
 		(instances
 			(project "moto-bike"
@@ -20512,37 +20512,37 @@
 			(uuid "b7c4e5a2-d7be-544a-8fde-65e992fabf14")
 		)
 		(pin "1"
-			(uuid "f8cf2c48-e454-481a-889c-dd0181178636")
+			(uuid "dec16b5a-0202-467b-92a1-0a042f17cbf9")
 		)
 		(pin "2"
-			(uuid "21c29a4f-e42e-456f-b690-6ced317c2d61")
+			(uuid "2bf64969-122b-4fbe-8543-bee4cdbb7126")
 		)
 		(pin "3"
-			(uuid "d5c393ec-c78d-4650-8c40-fff2086f64a2")
+			(uuid "3f56904f-f223-4e4a-830d-1f150ead5d16")
 		)
 		(pin "8"
-			(uuid "f43462bd-f9ed-47fe-a156-a3081c95f312")
+			(uuid "e7c6ae1d-0c57-432a-94cd-5e9487e0ca95")
 		)
 		(pin "9"
-			(uuid "133647b2-5e4b-4237-856d-dfac60004cac")
+			(uuid "b854131e-0bd1-4b98-bad0-80665002da58")
 		)
 		(pin "10"
-			(uuid "994c11c9-5b7b-4470-bed3-6ac47963288e")
+			(uuid "4c4711de-38ea-4f9f-9871-4e9fb4246116")
 		)
 		(pin "11"
-			(uuid "52907e69-db1f-45e3-9c0d-3fc051ff09ef")
+			(uuid "8a34de17-4187-466c-a497-42d98399b6e7")
 		)
 		(pin "12"
-			(uuid "76883eac-2f81-4be3-9e94-96824a67accb")
+			(uuid "4d8a2a3e-4a5c-470e-a95a-f720059d4635")
 		)
 		(pin "13"
-			(uuid "183cdc9a-454d-457e-bc3c-7a1589a19013")
+			(uuid "a79a31b5-0f55-4b93-a59f-491ac27337b5")
 		)
 		(pin "7"
-			(uuid "8d457ba7-5cb4-458b-a3b1-07e6b9ab1b0e")
+			(uuid "0d49aa7a-eb19-4087-b814-aee6fa91e2d3")
 		)
 		(pin "14"
-			(uuid "8da90aa6-8ccc-4852-bf95-f6986bd775fe")
+			(uuid "10331e11-ee19-4169-a126-cfe73ed5ead8")
 		)
 		(instances
 			(project "moto-bike"

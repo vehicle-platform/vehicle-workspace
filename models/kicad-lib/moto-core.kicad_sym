@@ -2075,7 +2075,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "NUCLEO-H743ZI2"
+	(symbol "NUCLEO-H743ZI"
 		(pin_names
 			(offset 1.016)
 		)
@@ -2085,7 +2085,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at -17.78 45.95 0)
+			(at -12.7 45.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2095,8 +2095,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "NUCLEO-H743ZI2"
-			(at -17.78 -45.95 0)
+		(property "Value" "NUCLEO-H743ZI"
+			(at -12.7 -45.95 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2106,7 +2106,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "moto-core:NUCLEO-H743ZI2"
+		(property "Footprint" "moto-core:NUCLEO-H743ZI"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2128,7 +2128,7 @@
 				)
 			)
 		)
-		(property "Description" "STM32H743ZI Nucleo-144 (single Cortex-M7, rt-core, D-118). ST morpho CN11/CN12 + ZIO CN7..CN10. | Board: 70.0 x 133.34 mm | Confidence: L | Note: CN11/CN12 pin names from UM2407 Rev 6 Table 22 (ST morpho). TODO: ZIO CN7..CN10 names (Tables 18-21) are still connector-pin numbers. Header X/Y positions are approximate: verify against the ST mechanical drawing (MB1364). The board footprint was carried over from the earlier H755 module (same Nucleo-144 size, 70 x 133.34 mm)."
+		(property "Description" "STM32H743ZI Nucleo-144 (single Cortex-M7, rt-core, D-118). ST morpho CN11/CN12 + ZIO CN7..CN10. | Board: 70.0 x 133.34 mm | Confidence: L | Note: CN11/CN12 pin names from UM1974 Rev 11 Table 21 (ST morpho); Table 20 for the Zio names. TODO: ZIO CN7..CN10 names (Table 20) are still connector-pin numbers. Header X/Y positions are approximate: verify against the ST mechanical drawing (MB1137). The board footprint was carried over from the earlier H755 module (same Nucleo-144 size, 70 x 133.34 mm)."
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2161,7 +2161,7 @@
 				)
 			)
 		)
-		(property "STEP" "NUCLEO-H743ZI2 STEP (st.com > CAD resources) / GrabCAD 'Nucleo-144'"
+		(property "STEP" "NUCLEO-H743ZI STEP (st.com > CAD resources) / GrabCAD 'Nucleo-144'"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2172,11 +2172,11 @@
 				)
 			)
 		)
-		(symbol "NUCLEO-H743ZI2_1_1"
+		(symbol "NUCLEO-H743ZI_1_1"
 			(unit_name "CN11")
 			(rectangle
-				(start -12.7 44.45)
-				(end 12.7 -44.45)
+				(start -10.16 44.45)
+				(end 10.16 -44.45)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -2186,7 +2186,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 43.18 0)
+				(at -12.7 43.18 0)
 				(length 2.54)
 				(name "PC10"
 					(effects
@@ -2204,7 +2204,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 40.64 0)
+				(at -12.7 40.64 0)
 				(length 2.54)
 				(name "PC11"
 					(effects
@@ -2222,7 +2222,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 38.1 0)
+				(at -12.7 38.1 0)
 				(length 2.54)
 				(name "PC12"
 					(effects
@@ -2240,7 +2240,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 35.56 0)
+				(at -12.7 35.56 0)
 				(length 2.54)
 				(name "PD2"
 					(effects
@@ -2257,10 +2257,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -15.24 33.02 0)
+			(pin power_in line
+				(at -12.7 33.02 0)
 				(length 2.54)
-				(name "3V3_VDD"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2275,10 +2275,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -15.24 30.48 0)
+			(pin power_in line
+				(at -12.7 30.48 0)
 				(length 2.54)
-				(name "5V_EXT"
+				(name "E5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2294,7 +2294,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 27.94 0)
+				(at -12.7 27.94 0)
 				(length 2.54)
 				(name "BOOT0"
 					(effects
@@ -2312,7 +2312,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 25.4 0)
+				(at -12.7 25.4 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -2330,7 +2330,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 22.86 0)
+				(at -12.7 22.86 0)
 				(length 2.54)
 				(name "PF6"
 					(effects
@@ -2348,7 +2348,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -15.24 20.32 0)
+				(at -12.7 20.32 0)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -2366,7 +2366,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 17.78 0)
+				(at -12.7 17.78 0)
 				(length 2.54)
 				(name "PF7"
 					(effects
@@ -2384,7 +2384,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 15.24 0)
+				(at -12.7 15.24 0)
 				(length 2.54)
 				(name "IOREF"
 					(effects
@@ -2402,7 +2402,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 12.7 0)
+				(at -12.7 12.7 0)
 				(length 2.54)
 				(name "PA13"
 					(effects
@@ -2420,9 +2420,9 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 10.16 0)
+				(at -12.7 10.16 0)
 				(length 2.54)
-				(name "NRST"
+				(name "RESET"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -2438,7 +2438,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 7.62 0)
+				(at -12.7 7.62 0)
 				(length 2.54)
 				(name "PA14"
 					(effects
@@ -2456,7 +2456,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 5.08 0)
+				(at -12.7 5.08 0)
 				(length 2.54)
 				(name "3V3"
 					(effects
@@ -2474,7 +2474,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 2.54 0)
+				(at -12.7 2.54 0)
 				(length 2.54)
 				(name "PA15"
 					(effects
@@ -2492,7 +2492,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 0 0)
+				(at -12.7 0 0)
 				(length 2.54)
 				(name "5V"
 					(effects
@@ -2510,7 +2510,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -2.54 0)
+				(at -12.7 -2.54 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -2528,7 +2528,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -5.08 0)
+				(at -12.7 -5.08 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -2546,7 +2546,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -7.62 0)
+				(at -12.7 -7.62 0)
 				(length 2.54)
 				(name "PB7"
 					(effects
@@ -2564,7 +2564,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -10.16 0)
+				(at -12.7 -10.16 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -2582,7 +2582,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -12.7 0)
+				(at -12.7 -12.7 0)
 				(length 2.54)
 				(name "PC13"
 					(effects
@@ -2600,7 +2600,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -15.24 0)
+				(at -12.7 -15.24 0)
 				(length 2.54)
 				(name "VIN"
 					(effects
@@ -2618,7 +2618,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -17.78 0)
+				(at -12.7 -17.78 0)
 				(length 2.54)
 				(name "PC14"
 					(effects
@@ -2636,7 +2636,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -15.24 -20.32 0)
+				(at -12.7 -20.32 0)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -2654,7 +2654,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -22.86 0)
+				(at -12.7 -22.86 0)
 				(length 2.54)
 				(name "PC15"
 					(effects
@@ -2672,7 +2672,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -25.4 0)
+				(at -12.7 -25.4 0)
 				(length 2.54)
 				(name "PA0"
 					(effects
@@ -2690,7 +2690,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -27.94 0)
+				(at -12.7 -27.94 0)
 				(length 2.54)
 				(name "PH0"
 					(effects
@@ -2708,7 +2708,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -30.48 0)
+				(at -12.7 -30.48 0)
 				(length 2.54)
 				(name "PA1"
 					(effects
@@ -2726,7 +2726,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -33.02 0)
+				(at -12.7 -33.02 0)
 				(length 2.54)
 				(name "PH1"
 					(effects
@@ -2744,7 +2744,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -35.56 0)
+				(at -12.7 -35.56 0)
 				(length 2.54)
 				(name "PA4"
 					(effects
@@ -2762,7 +2762,7 @@
 				)
 			)
 			(pin power_in line
-				(at -15.24 -38.1 0)
+				(at -12.7 -38.1 0)
 				(length 2.54)
 				(name "VBAT"
 					(effects
@@ -2780,7 +2780,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -40.64 0)
+				(at -12.7 -40.64 0)
 				(length 2.54)
 				(name "PB0"
 					(effects
@@ -2798,7 +2798,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -15.24 -43.18 0)
+				(at -12.7 -43.18 0)
 				(length 2.54)
 				(name "PC2"
 					(effects
@@ -2816,7 +2816,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 43.18 180)
+				(at 12.7 43.18 180)
 				(length 2.54)
 				(name "PC1"
 					(effects
@@ -2834,7 +2834,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 40.64 180)
+				(at 12.7 40.64 180)
 				(length 2.54)
 				(name "PC3"
 					(effects
@@ -2852,7 +2852,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 38.1 180)
+				(at 12.7 38.1 180)
 				(length 2.54)
 				(name "PC0"
 					(effects
@@ -2870,7 +2870,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 35.56 180)
+				(at 12.7 35.56 180)
 				(length 2.54)
 				(name "PD4"
 					(effects
@@ -2888,7 +2888,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 33.02 180)
+				(at 12.7 33.02 180)
 				(length 2.54)
 				(name "PD3"
 					(effects
@@ -2906,7 +2906,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 30.48 180)
+				(at 12.7 30.48 180)
 				(length 2.54)
 				(name "PD5"
 					(effects
@@ -2924,7 +2924,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 27.94 180)
+				(at 12.7 27.94 180)
 				(length 2.54)
 				(name "PG2"
 					(effects
@@ -2942,7 +2942,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 25.4 180)
+				(at 12.7 25.4 180)
 				(length 2.54)
 				(name "PD6"
 					(effects
@@ -2960,7 +2960,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 22.86 180)
+				(at 12.7 22.86 180)
 				(length 2.54)
 				(name "PG3"
 					(effects
@@ -2978,7 +2978,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 20.32 180)
+				(at 12.7 20.32 180)
 				(length 2.54)
 				(name "PD7"
 					(effects
@@ -2996,7 +2996,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 17.78 180)
+				(at 12.7 17.78 180)
 				(length 2.54)
 				(name "PE2"
 					(effects
@@ -3014,7 +3014,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 15.24 180)
+				(at 12.7 15.24 180)
 				(length 2.54)
 				(name "PE3"
 					(effects
@@ -3032,7 +3032,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 12.7 180)
+				(at 12.7 12.7 180)
 				(length 2.54)
 				(name "PE4"
 					(effects
@@ -3050,7 +3050,7 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 10.16 180)
+				(at 12.7 10.16 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -3068,7 +3068,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 7.62 180)
+				(at 12.7 7.62 180)
 				(length 2.54)
 				(name "PE5"
 					(effects
@@ -3086,7 +3086,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 5.08 180)
+				(at 12.7 5.08 180)
 				(length 2.54)
 				(name "PF1"
 					(effects
@@ -3104,7 +3104,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 2.54 180)
+				(at 12.7 2.54 180)
 				(length 2.54)
 				(name "PF2"
 					(effects
@@ -3122,7 +3122,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 0 180)
+				(at 12.7 0 180)
 				(length 2.54)
 				(name "PF0"
 					(effects
@@ -3140,7 +3140,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -2.54 180)
+				(at 12.7 -2.54 180)
 				(length 2.54)
 				(name "PF8"
 					(effects
@@ -3158,7 +3158,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -5.08 180)
+				(at 12.7 -5.08 180)
 				(length 2.54)
 				(name "PD1"
 					(effects
@@ -3176,7 +3176,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -7.62 180)
+				(at 12.7 -7.62 180)
 				(length 2.54)
 				(name "PF9"
 					(effects
@@ -3194,7 +3194,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -10.16 180)
+				(at 12.7 -10.16 180)
 				(length 2.54)
 				(name "PD0"
 					(effects
@@ -3212,7 +3212,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -12.7 180)
+				(at 12.7 -12.7 180)
 				(length 2.54)
 				(name "PG1"
 					(effects
@@ -3230,7 +3230,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -15.24 180)
+				(at 12.7 -15.24 180)
 				(length 2.54)
 				(name "PG0"
 					(effects
@@ -3248,7 +3248,7 @@
 				)
 			)
 			(pin power_in line
-				(at 15.24 -17.78 180)
+				(at 12.7 -17.78 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -3266,7 +3266,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -20.32 180)
+				(at 12.7 -20.32 180)
 				(length 2.54)
 				(name "PE1"
 					(effects
@@ -3284,7 +3284,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -22.86 180)
+				(at 12.7 -22.86 180)
 				(length 2.54)
 				(name "PE6"
 					(effects
@@ -3302,7 +3302,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -25.4 180)
+				(at 12.7 -25.4 180)
 				(length 2.54)
 				(name "PG9"
 					(effects
@@ -3320,7 +3320,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -27.94 180)
+				(at 12.7 -27.94 180)
 				(length 2.54)
 				(name "PG15"
 					(effects
@@ -3338,7 +3338,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -30.48 180)
+				(at 12.7 -30.48 180)
 				(length 2.54)
 				(name "PG12"
 					(effects
@@ -3356,7 +3356,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -33.02 180)
+				(at 12.7 -33.02 180)
 				(length 2.54)
 				(name "PG10"
 					(effects
@@ -3374,7 +3374,7 @@
 				)
 			)
 			(pin no_connect line
-				(at 15.24 -35.56 180)
+				(at 12.7 -35.56 180)
 				(length 2.54)
 				(name "NC"
 					(effects
@@ -3392,7 +3392,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -38.1 180)
+				(at 12.7 -38.1 180)
 				(length 2.54)
 				(name "PG13"
 					(effects
@@ -3410,7 +3410,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -40.64 180)
+				(at 12.7 -40.64 180)
 				(length 2.54)
 				(name "PD9"
 					(effects
@@ -3428,7 +3428,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 15.24 -43.18 180)
+				(at 12.7 -43.18 180)
 				(length 2.54)
 				(name "PG11"
 					(effects
@@ -3446,11 +3446,11 @@
 				)
 			)
 		)
-		(symbol "NUCLEO-H743ZI2_2_1"
+		(symbol "NUCLEO-H743ZI_2_1"
 			(unit_name "CN12")
 			(rectangle
-				(start -17.78 44.45)
-				(end 17.78 -44.45)
+				(start -7.62 44.45)
+				(end 7.62 -44.45)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -3460,7 +3460,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 43.18 0)
+				(at -10.16 43.18 0)
 				(length 2.54)
 				(name "PC9"
 					(effects
@@ -3478,7 +3478,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 40.64 0)
+				(at -10.16 40.64 0)
 				(length 2.54)
 				(name "PC8"
 					(effects
@@ -3496,7 +3496,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 38.1 0)
+				(at -10.16 38.1 0)
 				(length 2.54)
 				(name "PB8"
 					(effects
@@ -3514,7 +3514,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 35.56 0)
+				(at -10.16 35.56 0)
 				(length 2.54)
 				(name "PC6"
 					(effects
@@ -3532,7 +3532,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 33.02 0)
+				(at -10.16 33.02 0)
 				(length 2.54)
 				(name "PB9"
 					(effects
@@ -3550,7 +3550,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 30.48 0)
+				(at -10.16 30.48 0)
 				(length 2.54)
 				(name "PC5"
 					(effects
@@ -3567,10 +3567,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -20.32 27.94 0)
+			(pin power_in line
+				(at -10.16 27.94 0)
 				(length 2.54)
-				(name "VREFP"
+				(name "AVDD"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3585,10 +3585,10 @@
 					)
 				)
 			)
-			(pin bidirectional line
-				(at -20.32 25.4 0)
+			(pin power_in line
+				(at -10.16 25.4 0)
 				(length 2.54)
-				(name "5V_USB_STLK"
+				(name "U5V"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -3604,7 +3604,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 22.86 0)
+				(at -10.16 22.86 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -3622,7 +3622,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 20.32 0)
+				(at -10.16 20.32 0)
 				(length 2.54)
 				(name "PD8"
 					(effects
@@ -3640,7 +3640,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 17.78 0)
+				(at -10.16 17.78 0)
 				(length 2.54)
 				(name "PA5"
 					(effects
@@ -3658,7 +3658,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 15.24 0)
+				(at -10.16 15.24 0)
 				(length 2.54)
 				(name "PA12"
 					(effects
@@ -3676,7 +3676,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 12.7 0)
+				(at -10.16 12.7 0)
 				(length 2.54)
 				(name "PA6"
 					(effects
@@ -3694,7 +3694,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 10.16 0)
+				(at -10.16 10.16 0)
 				(length 2.54)
 				(name "PA11"
 					(effects
@@ -3712,7 +3712,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 7.62 0)
+				(at -10.16 7.62 0)
 				(length 2.54)
 				(name "PA7"
 					(effects
@@ -3730,7 +3730,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 5.08 0)
+				(at -10.16 5.08 0)
 				(length 2.54)
 				(name "PB12"
 					(effects
@@ -3748,7 +3748,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 2.54 0)
+				(at -10.16 2.54 0)
 				(length 2.54)
 				(name "PB6"
 					(effects
@@ -3766,7 +3766,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 0 0)
+				(at -10.16 0 0)
 				(length 2.54)
 				(name "PB11"
 					(effects
@@ -3784,7 +3784,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -2.54 0)
+				(at -10.16 -2.54 0)
 				(length 2.54)
 				(name "PC7"
 					(effects
@@ -3802,7 +3802,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 -5.08 0)
+				(at -10.16 -5.08 0)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -3820,7 +3820,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -7.62 0)
+				(at -10.16 -7.62 0)
 				(length 2.54)
 				(name "PA9"
 					(effects
@@ -3838,7 +3838,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -10.16 0)
+				(at -10.16 -10.16 0)
 				(length 2.54)
 				(name "PB2"
 					(effects
@@ -3856,7 +3856,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -12.7 0)
+				(at -10.16 -12.7 0)
 				(length 2.54)
 				(name "PA8"
 					(effects
@@ -3874,7 +3874,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -15.24 0)
+				(at -10.16 -15.24 0)
 				(length 2.54)
 				(name "PB1"
 					(effects
@@ -3892,7 +3892,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -17.78 0)
+				(at -10.16 -17.78 0)
 				(length 2.54)
 				(name "PB10"
 					(effects
@@ -3910,7 +3910,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -20.32 0)
+				(at -10.16 -20.32 0)
 				(length 2.54)
 				(name "PB15"
 					(effects
@@ -3928,7 +3928,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -22.86 0)
+				(at -10.16 -22.86 0)
 				(length 2.54)
 				(name "PB4"
 					(effects
@@ -3946,7 +3946,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -25.4 0)
+				(at -10.16 -25.4 0)
 				(length 2.54)
 				(name "PB14"
 					(effects
@@ -3964,7 +3964,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -27.94 0)
+				(at -10.16 -27.94 0)
 				(length 2.54)
 				(name "PB5"
 					(effects
@@ -3982,7 +3982,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -30.48 0)
+				(at -10.16 -30.48 0)
 				(length 2.54)
 				(name "PB13"
 					(effects
@@ -4000,7 +4000,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -33.02 0)
+				(at -10.16 -33.02 0)
 				(length 2.54)
 				(name "PB3"
 					(effects
@@ -4018,7 +4018,7 @@
 				)
 			)
 			(pin power_in line
-				(at -20.32 -35.56 0)
+				(at -10.16 -35.56 0)
 				(length 2.54)
 				(name "AGND"
 					(effects
@@ -4036,7 +4036,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -38.1 0)
+				(at -10.16 -38.1 0)
 				(length 2.54)
 				(name "PA10"
 					(effects
@@ -4054,7 +4054,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -40.64 0)
+				(at -10.16 -40.64 0)
 				(length 2.54)
 				(name "PC4"
 					(effects
@@ -4072,7 +4072,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at -20.32 -43.18 0)
+				(at -10.16 -43.18 0)
 				(length 2.54)
 				(name "PA2"
 					(effects
@@ -4090,7 +4090,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 43.18 180)
+				(at 10.16 43.18 180)
 				(length 2.54)
 				(name "PF5"
 					(effects
@@ -4108,7 +4108,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 40.64 180)
+				(at 10.16 40.64 180)
 				(length 2.54)
 				(name "PA3"
 					(effects
@@ -4126,7 +4126,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 38.1 180)
+				(at 10.16 38.1 180)
 				(length 2.54)
 				(name "PF4"
 					(effects
@@ -4144,7 +4144,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 35.56 180)
+				(at 10.16 35.56 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -4162,7 +4162,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 33.02 180)
+				(at 10.16 33.02 180)
 				(length 2.54)
 				(name "PE8"
 					(effects
@@ -4180,7 +4180,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 30.48 180)
+				(at 10.16 30.48 180)
 				(length 2.54)
 				(name "PD13"
 					(effects
@@ -4198,7 +4198,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 27.94 180)
+				(at 10.16 27.94 180)
 				(length 2.54)
 				(name "PF10"
 					(effects
@@ -4216,7 +4216,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 25.4 180)
+				(at 10.16 25.4 180)
 				(length 2.54)
 				(name "PD12"
 					(effects
@@ -4234,7 +4234,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 22.86 180)
+				(at 10.16 22.86 180)
 				(length 2.54)
 				(name "PE7"
 					(effects
@@ -4252,7 +4252,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 20.32 180)
+				(at 10.16 20.32 180)
 				(length 2.54)
 				(name "PD11"
 					(effects
@@ -4270,7 +4270,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 17.78 180)
+				(at 10.16 17.78 180)
 				(length 2.54)
 				(name "PD14"
 					(effects
@@ -4288,7 +4288,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 15.24 180)
+				(at 10.16 15.24 180)
 				(length 2.54)
 				(name "PE10"
 					(effects
@@ -4306,7 +4306,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 12.7 180)
+				(at 10.16 12.7 180)
 				(length 2.54)
 				(name "PD15"
 					(effects
@@ -4324,7 +4324,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 10.16 180)
+				(at 10.16 10.16 180)
 				(length 2.54)
 				(name "PE12"
 					(effects
@@ -4342,7 +4342,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 7.62 180)
+				(at 10.16 7.62 180)
 				(length 2.54)
 				(name "PF14"
 					(effects
@@ -4360,7 +4360,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 5.08 180)
+				(at 10.16 5.08 180)
 				(length 2.54)
 				(name "PE14"
 					(effects
@@ -4378,7 +4378,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 2.54 180)
+				(at 10.16 2.54 180)
 				(length 2.54)
 				(name "PE9"
 					(effects
@@ -4396,7 +4396,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 0 180)
+				(at 10.16 0 180)
 				(length 2.54)
 				(name "PE15"
 					(effects
@@ -4414,7 +4414,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 -2.54 180)
+				(at 10.16 -2.54 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -4432,7 +4432,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -5.08 180)
+				(at 10.16 -5.08 180)
 				(length 2.54)
 				(name "PE13"
 					(effects
@@ -4450,7 +4450,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -7.62 180)
+				(at 10.16 -7.62 180)
 				(length 2.54)
 				(name "PE11"
 					(effects
@@ -4468,7 +4468,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -10.16 180)
+				(at 10.16 -10.16 180)
 				(length 2.54)
 				(name "PF13"
 					(effects
@@ -4486,7 +4486,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -12.7 180)
+				(at 10.16 -12.7 180)
 				(length 2.54)
 				(name "PF3"
 					(effects
@@ -4504,7 +4504,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -15.24 180)
+				(at 10.16 -15.24 180)
 				(length 2.54)
 				(name "PF12"
 					(effects
@@ -4522,7 +4522,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -17.78 180)
+				(at 10.16 -17.78 180)
 				(length 2.54)
 				(name "PF15"
 					(effects
@@ -4540,7 +4540,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -20.32 180)
+				(at 10.16 -20.32 180)
 				(length 2.54)
 				(name "PG14"
 					(effects
@@ -4558,7 +4558,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -22.86 180)
+				(at 10.16 -22.86 180)
 				(length 2.54)
 				(name "PF11"
 					(effects
@@ -4576,7 +4576,7 @@
 				)
 			)
 			(pin power_in line
-				(at 20.32 -25.4 180)
+				(at 10.16 -25.4 180)
 				(length 2.54)
 				(name "GND"
 					(effects
@@ -4594,7 +4594,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -27.94 180)
+				(at 10.16 -27.94 180)
 				(length 2.54)
 				(name "PE0"
 					(effects
@@ -4612,7 +4612,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -30.48 180)
+				(at 10.16 -30.48 180)
 				(length 2.54)
 				(name "PD10"
 					(effects
@@ -4630,7 +4630,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -33.02 180)
+				(at 10.16 -33.02 180)
 				(length 2.54)
 				(name "PG8"
 					(effects
@@ -4648,7 +4648,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -35.56 180)
+				(at 10.16 -35.56 180)
 				(length 2.54)
 				(name "PG7"
 					(effects
@@ -4666,7 +4666,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -38.1 180)
+				(at 10.16 -38.1 180)
 				(length 2.54)
 				(name "PG5"
 					(effects
@@ -4684,7 +4684,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -40.64 180)
+				(at 10.16 -40.64 180)
 				(length 2.54)
 				(name "PG4"
 					(effects
@@ -4702,7 +4702,7 @@
 				)
 			)
 			(pin bidirectional line
-				(at 20.32 -43.18 180)
+				(at 10.16 -43.18 180)
 				(length 2.54)
 				(name "PG6"
 					(effects
@@ -4720,7 +4720,7 @@
 				)
 			)
 		)
-		(symbol "NUCLEO-H743ZI2_3_1"
+		(symbol "NUCLEO-H743ZI_3_1"
 			(unit_name "CN7")
 			(rectangle
 				(start -10.16 13.97)
@@ -5094,7 +5094,7 @@
 				)
 			)
 		)
-		(symbol "NUCLEO-H743ZI2_4_1"
+		(symbol "NUCLEO-H743ZI_4_1"
 			(unit_name "CN10")
 			(rectangle
 				(start -12.7 21.59)
@@ -5720,7 +5720,7 @@
 				)
 			)
 		)
-		(symbol "NUCLEO-H743ZI2_5_1"
+		(symbol "NUCLEO-H743ZI_5_1"
 			(unit_name "CN8")
 			(rectangle
 				(start -10.16 11.43)
@@ -6022,7 +6022,7 @@
 				)
 			)
 		)
-		(symbol "NUCLEO-H743ZI2_6_1"
+		(symbol "NUCLEO-H743ZI_6_1"
 			(unit_name "CN9")
 			(rectangle
 				(start -10.16 19.05)

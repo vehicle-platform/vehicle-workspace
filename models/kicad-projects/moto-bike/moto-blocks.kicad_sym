@@ -802,7 +802,7 @@
 			(pin passive line
 				(at -27.94 29.21 0)
 				(length 2.54)
-				(name "PB7_EGT_DRDY"
+				(name "PG0_EGT_DRDY"
 					(effects
 						(font
 							(size 1 1)

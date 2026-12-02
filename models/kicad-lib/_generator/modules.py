@@ -75,9 +75,9 @@ PI_CSI15 = ["GND", "D0_N", "D0_P", "GND", "D1_N", "D1_P", "GND", "CLK_N", "CLK_P
             "IO0", "IO1", "SCL", "SDA", "3V3"]
 
 
-# STM32H7 Nucleo-144 (MB1364) ST morpho CN11/CN12, UM2407 Rev 6, Table 22 (pin number order 1..70).
-H743_CN11 = ['PC10', 'PC11', 'PC12', 'PD2', '3V3_VDD', '5V_EXT', 'BOOT0', 'GND', 'PF6', 'NC', 'PF7', 'IOREF', 'PA13', 'NRST', 'PA14', '3V3', 'PA15', '5V', 'GND', 'GND', 'PB7', 'GND', 'PC13', 'VIN', 'PC14', 'NC', 'PC15', 'PA0', 'PH0', 'PA1', 'PH1', 'PA4', 'VBAT', 'PB0', 'PC2', 'PC1', 'PC3', 'PC0', 'PD4', 'PD3', 'PD5', 'PG2', 'PD6', 'PG3', 'PD7', 'PE2', 'PE3', 'PE4', 'GND', 'PE5', 'PF1', 'PF2', 'PF0', 'PF8', 'PD1', 'PF9', 'PD0', 'PG1', 'PG0', 'GND', 'PE1', 'PE6', 'PG9', 'PG15', 'PG12', 'PG10', 'NC', 'PG13', 'PD9', 'PG11']
-H743_CN12 = ['PC9', 'PC8', 'PB8', 'PC6', 'PB9', 'PC5', 'VREFP', '5V_USB_STLK', 'GND', 'PD8', 'PA5', 'PA12', 'PA6', 'PA11', 'PA7', 'PB12', 'PB6', 'PB11', 'PC7', 'GND', 'PA9', 'PB2', 'PA8', 'PB1', 'PB10', 'PB15', 'PB4', 'PB14', 'PB5', 'PB13', 'PB3', 'AGND', 'PA10', 'PC4', 'PA2', 'PF5', 'PA3', 'PF4', 'GND', 'PE8', 'PD13', 'PF10', 'PD12', 'PE7', 'PD11', 'PD14', 'PE10', 'PD15', 'PE12', 'PF14', 'PE14', 'PE9', 'PE15', 'GND', 'PE13', 'PE11', 'PF13', 'PF3', 'PF12', 'PF15', 'PG14', 'PF11', 'GND', 'PE0', 'PD10', 'PG8', 'PG7', 'PG5', 'PG4', 'PG6']
+# STM32H7 Nucleo-144 (MB1137) ST morpho CN11/CN12, UM1974 Rev 11, Table 21 (pin number order 1..70).
+H743_CN11 = ['PC10', 'PC11', 'PC12', 'PD2', 'VDD', 'E5V', 'BOOT0', 'GND', 'PF6', 'NC', 'PF7', 'IOREF', 'PA13', 'RESET', 'PA14', '3V3', 'PA15', '5V', 'GND', 'GND', 'PB7', 'GND', 'PC13', 'VIN', 'PC14', 'NC', 'PC15', 'PA0', 'PH0', 'PA1', 'PH1', 'PA4', 'VBAT', 'PB0', 'PC2', 'PC1', 'PC3', 'PC0', 'PD4', 'PD3', 'PD5', 'PG2', 'PD6', 'PG3', 'PD7', 'PE2', 'PE3', 'PE4', 'GND', 'PE5', 'PF1', 'PF2', 'PF0', 'PF8', 'PD1', 'PF9', 'PD0', 'PG1', 'PG0', 'GND', 'PE1', 'PE6', 'PG9', 'PG15', 'PG12', 'PG10', 'NC', 'PG13', 'PD9', 'PG11']
+H743_CN12 = ['PC9', 'PC8', 'PB8', 'PC6', 'PB9', 'PC5', 'AVDD', 'U5V', 'GND', 'PD8', 'PA5', 'PA12', 'PA6', 'PA11', 'PA7', 'PB12', 'PB6', 'PB11', 'PC7', 'GND', 'PA9', 'PB2', 'PA8', 'PB1', 'PB10', 'PB15', 'PB4', 'PB14', 'PB5', 'PB13', 'PB3', 'AGND', 'PA10', 'PC4', 'PA2', 'PF5', 'PA3', 'PF4', 'GND', 'PE8', 'PD13', 'PF10', 'PD12', 'PE7', 'PD11', 'PD14', 'PE10', 'PD15', 'PE12', 'PF14', 'PE14', 'PE9', 'PE15', 'GND', 'PE13', 'PE11', 'PF13', 'PF3', 'PF12', 'PF15', 'PG14', 'PF11', 'GND', 'PE0', 'PD10', 'PG8', 'PG7', 'PG5', 'PG4', 'PG6']
 
 
 def nucleo144_pins(prefix, n):
@@ -99,10 +99,10 @@ def mod(**kw):
 
 
 # ============================ CORE (Part 1)
-mod(lib="core", name="NUCLEO-H743ZI2", prefix="U", w=70.0, h=133.34, conf="L",
+mod(lib="core", name="NUCLEO-H743ZI", prefix="U", w=70.0, h=133.34, conf="L",
     desc="STM32H743ZI Nucleo-144 (single Cortex-M7, rt-core, D-118). ST morpho CN11/CN12 + ZIO CN7..CN10.",
-    step="NUCLEO-H743ZI2 STEP (st.com > CAD resources) / GrabCAD 'Nucleo-144'",
-    notes="CN11/CN12 pin names from UM2407 Rev 6 Table 22 (ST morpho). TODO: ZIO CN7..CN10 names (Tables 18-21) are still connector-pin numbers. Header X/Y positions are approximate: verify against the ST mechanical drawing (MB1364). The board footprint was carried over from the earlier H755 module (same Nucleo-144 size, 70 x 133.34 mm).",
+    step="NUCLEO-H743ZI STEP (st.com > CAD resources) / GrabCAD 'Nucleo-144'",
+    notes="CN11/CN12 pin names from UM1974 Rev 11 Table 21 (ST morpho); Table 20 for the Zio names. TODO: ZIO CN7..CN10 names (Table 20) are still connector-pin numbers. Header X/Y positions are approximate: verify against the ST mechanical drawing (MB1137). The board footprint was carried over from the earlier H755 module (same Nucleo-144 size, 70 x 133.34 mm).",
     hdrs=[hdr("CN11", 3.81, 30.0, nucleo144_pins("CN11", 70), dir="v", rows=2, row_off=(P, 0)),
           hdr("CN12", 63.65, 30.0, nucleo144_pins("CN12", 70), dir="v", rows=2, row_off=(P, 0)),
           hdr("CN7", 17.0, 92.0, nucleo144_pins("CN7", 20), dir="v", rows=2, row_off=(P, 0)),

@@ -4096,7 +4096,7 @@
 		)
 		(uuid "34c4e8c6-1687-504d-9c43-ea3072bb6a83")
 	)
-	(text "8. R4: single AGND-GND star point. Do not fit it if the Nucleo already ties AGND to GND (UM2407 CONFIRM). J2: E5V path and jumpers CONFIRM from UM2407 before first power-on."
+	(text "8. R4: single AGND-GND star point. Do not fit it if the Nucleo already ties AGND to GND (UM1974 CONFIRM). J2: E5V path and jumpers CONFIRM from UM1974 before first power-on."
 		(exclude_from_sim no)
 		(at 12.7 271.42 0)
 		(effects
@@ -11218,7 +11218,7 @@
 				)
 			)
 		)
-		(property "Description" "5 V to the NUCLEO-H743ZI2 (E5V pin and jumper CONFIRM against UM2407)"
+		(property "Description" "5 V to the NUCLEO-H743ZI (E5V pin and jumper CONFIRM against UM1974)"
 			(at 332.74 78.74 0)
 			(hide yes)
 			(show_name no)

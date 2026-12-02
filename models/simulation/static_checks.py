@@ -312,7 +312,7 @@ for ln in pm:
         cells = [c.strip() for c in ln.strip().strip("|").split("|")]
         sections[cur].append((cells[0].strip("`"), cells[1], cells[2], cells[3] if len(cells) > 3 else ""))
 counts = {}
-for title, plan in (("NUCLEO-H743ZI2 (rt-core)", "h743-pin-plan.md"), ("NUCLEO-G474RE (safety MCU)", "g474-pin-plan.md")):
+for title, plan in (("NUCLEO-H743ZI (rt-core)", "h743-pin-plan.md"), ("NUCLEO-G474RE (safety MCU)", "g474-pin-plan.md")):
     P = plan_lines(plan)
     assigned = set().union(*[expand(l) for l in P["assigned"]]) if P["assigned"] else set()
     free = set().union(*[expand(l) for l in P["free"]]) if P["free"] else set()
@@ -360,7 +360,7 @@ md += ["## (d) Supply rails: estimated current against the supply limit", "",
        "A rail consumer that is not in the table is listed as UNKNOWN and not counted.", ""]
 # ref -> (description, typ mA, max mA)
 LOADS = {
-    "U103": ("NUCLEO-H743ZI2 board + MCU + ST-LINK (3V3 side est. 200 / 300)", 200, 300),
+    "U103": ("NUCLEO-H743ZI board + MCU + ST-LINK (3V3 side est. 200 / 300)", 200, 300),
     "U309": ("NUCLEO-G474RE board + MCU + ST-LINK (3V3 side est. 70 / 100)", 70, 100),
     "U106": ("ESP32-S3 DevKitC-1 (BLE only; WiFi bursts up to ~350 mA)", 120, 350),
     "J111": ("microSD (4-bit SDMMC write bursts)", 30, 100),
@@ -423,25 +423,25 @@ def rail(title, supply, limit, net_list, extra=(), note=""):
     return typ, mx
 
 
-h3t, h3m = rail("H743 Nucleo 3V3 rail (`+3V3`)", "on-board LDO of the NUCLEO-H743ZI2, ~500 mA (user figure; check UM2407)", 500, ["+3V3"],
+h3t, h3m = rail("H743 Nucleo 3V3 rail (`+3V3`)", "on-board LDO of the NUCLEO-H743ZI, 500 mA max (UM1974 7.4.3, regulator U6)", 500, ["+3V3"],
                 note="Includes the board itself (first row). The external consumers alone are listed below it.")
 g3t, g3m = rail("G474 Nucleo 3V3 rail (`+3V3_G`)", "on-board LDO of the NUCLEO-G474RE, ~500 mA (user figure; check UM2505)", 500, ["+3V3_G"])
 e3t, e3m = rail("Sensor rail `+3V3_EXT` (AMS1117, behind PTC F5)", "AMS1117-3.3 (1 A); the PTC F5 is `100-200 mA TBD`, so the PTC hold current is the real limit (lower bound 100 mA used)", 100, ["+3V3_EXT"])
 x3t, x3m = rail("ESP32 DevKit 3V3 (`+3V3_ESP`)", "DevKit on-board LDO, ~500 mA (assumed; board dependent)", 500, ["+3V3_ESP"])
-# 5 V rail: Nucleo boards draw their 3V3 loads + ST-LINK through E5V / 5V_EXT; AMS1117 draws the +3V3_EXT current
+# 5 V rail: Nucleo boards draw their 3V3 loads + ST-LINK through E5V / E5V; AMS1117 draws the +3V3_EXT current
 five_extra = [("AMS1117 input = +3V3_EXT current + quiescent (U3)", e3t + 5, e3m + 5)]
 refs5 = [r for r in rail_consumers("+5V") if r not in ("U3", "U103", "U309", "U106")]
 nuc_h_t, nuc_h_m = h3t + 30, h3m + 30
 nuc_g_t, nuc_g_m = g3t + 25, g3m + 25
-md += ["### Per-Nucleo 5 V input (`5V_EXT` of the H743, `E5V` of the G474)", "",
+md += ["### Per-Nucleo 5 V input (`E5V` of the H743, `E5V` of the G474)", "",
        "The Nucleo 3V3 LDO is linear, so the board draws its whole 3V3 load from the 5 V input, plus ~30 mA (H743) / ~25 mA (G474) for the ST-LINK (estimate).", "",
        "| Board | typical | worst case | limit | verdict |", "|---|---|---|---|---|",
-       "| NUCLEO-H743ZI2 `5V_EXT` (JP2 [5-6]) | %.0f mA | %.0f mA | 500 mA | %s |" % (nuc_h_t, nuc_h_m, "ok" if nuc_h_m <= 500 else "**worst case exceeds**"),
+       "| NUCLEO-H743ZI `E5V` (JP3 [1-2]) | %.0f mA | %.0f mA | 500 mA | %s |" % (nuc_h_t, nuc_h_m, "ok" if nuc_h_m <= 500 else "**worst case exceeds**"),
        "| NUCLEO-G474RE `E5V` (JP5 [5-6]) | %.0f mA | %.0f mA | 500 mA | %s |" % (nuc_g_t, nuc_g_m, "ok" if nuc_g_m <= 500 else "**worst case exceeds**"), ""]
-for nm, t, m in (("H743 5V_EXT", nuc_h_t, nuc_h_m), ("G474 E5V", nuc_g_t, nuc_g_m)):
+for nm, t, m in (("H743 E5V", nuc_h_t, nuc_h_m), ("G474 E5V", nuc_g_t, nuc_g_m)):
     if m > 500:
         finding("WARN", "%s: worst case %.0f mA exceeds 500 mA" % (nm, m))
-extra5 = [("NUCLEO-H743ZI2 5V_EXT (3V3 load + ST-LINK)", nuc_h_t, nuc_h_m), ("NUCLEO-G474RE E5V (3V3 load + ST-LINK)", nuc_g_t, nuc_g_m),
+extra5 = [("NUCLEO-H743ZI E5V (3V3 load + ST-LINK)", nuc_h_t, nuc_h_m), ("NUCLEO-G474RE E5V (3V3 load + ST-LINK)", nuc_g_t, nuc_g_m),
           ("ESP32-S3 DevKit 5 V (3V3_ESP load incl. U107)", x3t, x3m)] + five_extra
 rows5 = sum_rail([r for r in refs5 if r != "U2"] + ["U2"])
 for r, v, d, t, m in rows5[2]:

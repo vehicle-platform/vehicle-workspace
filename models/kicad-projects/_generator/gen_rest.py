@@ -16,7 +16,7 @@ H743 = [("PD0 FDCAN1_RX", "VCAN_RX"), ("PD1 FDCAN1_TX", "VCAN_TX"), ("PB5 FDCAN2
         ("PB8 I2C1_SCL", "I2C_M7_SCL"), ("PB9 I2C1_SDA", "I2C_M7_SDA"),
         ("PA5 SPI1_SCK", "SPI_M7_SCK"), ("PA6 SPI1_MISO", "SPI_M7_MISO"), ("PD7 SPI1_MOSI", "SPI_M7_MOSI"),
         ("PD11 CS_EGT", "CS_EGT"), ("PD4 CS_ADXL_ENG", "CS_ADXL_ENG"), ("PD3 CS_ADXL_ARM", "CS_ADXL_ARM"),
-        ("PB7 EGT_DRDY", "EGT_DRDY"), ("PB4 EGT_FLT", "EGT_FLT"),
+        ("PG0 EGT_DRDY", "EGT_DRDY"), ("PB4 EGT_FLT", "EGT_FLT"),
         ("PD5 USART2_TX", "UART_GPS_TX"), ("PD6 USART2_RX", "UART_GPS_RX"),
         ("PD12 TIM4_CH1 SPARK_IN", "SPARK_IN"), ("PD13 TIM4_CH2 WHEEL_F", "WHEEL_F"), ("PD14 TIM4_CH3 WHEEL_R", "WHEEL_R"),
         ("PD15 TIM4_CH4 GPS_PPS", "GPS_PPS"),
@@ -100,7 +100,7 @@ def flags(s, owned, external):
 
 
 def nucleo(col, libid, ref, value, signals, power, units=(1, 2)):
-    """Real NUCLEO symbol: every MCU pin of `signals` ({mcu pin: net}) goes to the connector pin that carries it (UM2407 / UM2505)."""
+    """Real NUCLEO symbol: every MCU pin of `signals` ({mcu pin: net}) goes to the connector pin that carries it (UM1974 / UM2505)."""
     sym = col.s.lib.get(libid)
     exact, alt = {}, {}
     for num, info in sym["pins"].items():
@@ -137,7 +137,7 @@ def sig(block):
     return out
 
 
-H743_POWER = {"GND": "GND", "3V3_VDD": "+3V3", "3V3": "+3V3", "5V_EXT": "+5V", "AGND": "AGND"}
+H743_POWER = {"GND": "GND", "VDD": "+3V3", "3V3": "+3V3", "E5V": "+5V", "AGND": "AGND"}
 G474_POWER = {"GND": "GND", "VDD": "+3V3_G", "3V3": "+3V3_G", "E5V": "+5V", "AGND": "GND"}
 
 
@@ -148,10 +148,10 @@ def banner(s, title, sub):
 
 # ================================================================== S2 rt-core H743
 def s2(lib, P):
-    s = mk(lib, *P, "S2 rt-core", "moto-bike S2 - rt-core H743 (Board A)", ["CAN, logging, GPS; MCU side = h743-pin-plan v0.1 PROPOSAL", "Header positions VERIFY in CubeMX (T6) / UM2407"])
+    s = mk(lib, *P, "S2 rt-core", "moto-bike S2 - rt-core H743 (Board A)", ["CAN, logging, GPS; MCU side = h743-pin-plan v0.1 PROPOSAL", "Header positions VERIFY in CubeMX (T6) / UM1974"])
     flags(s, ["+3V3", "+3V3_ESP", "+4V0_GSM"], ["+5V", "+12V_PROT", "GND", "AGND"])
     banner(s, "S2  RT-CORE H743  (Board A: dual CAN, microSD, GPS; connectivity node)",
-           "MCU block = pin plan v0.1 PROPOSAL (not a decision); the NUCLEO-H743ZI2 symbol replaces it after T6. Nets are global labels (S3 uses SPI/I2C/ADC/TAP).")
+           "MCU block = pin plan v0.1 PROPOSAL (not a decision); the NUCLEO-H743ZI symbol replaces it after T6. Nets are global labels (S3 uses SPI/I2C/ADC/TAP).")
     a = Col(s, 80, 30, 400, dx=125)
     a.head("VEHICLE BUS (read-only tester, D-021)", "G2: DLC Y-cable < 50 cm, NO termination (remove the module's 120 ohm)")
     a.put(CORE + "OBD2-J1962", "X1", "DLC Y-cable end (G2)", {"ROW1-4": "GND", "ROW1-5": "GND", "ROW1-6": "VCAN_H", "ROW2-6": "VCAN_L"},
@@ -187,8 +187,8 @@ def s2(lib, P):
           note="UART7 PE8/PE7 + reset PE14: PROVISIONAL pins (pin plan v0.2); UART level of RXD CONFIRM from the datasheet")
     b.text("BLE TPMS (2 tyre sensors, procurement 2A): received by the ESP32-S3 over BLE; no wiring, not drawn.", 1.0, 12.0)
     c = Col(s, 380, 30, 400)
-    c.text("NUCLEO-H743ZI2 (MB1364), ST morpho CN11 / CN12 (UM2407 Rev 6, Table 22). Signals = h743-pin-plan v0.1 PROPOSAL.\nPower: +5V -> CN11 pin 6 (5V_EXT), jumper JP2 on [5-6] EXT, 500 mA max (7.4.3). VIN accepts 7-12 V only: the 14.4 V rail cannot feed it.\nPD0/PD1 are also on CN9; PC2/PC3 are the digital pins (the plan's PC2_C/PC3_C: CONFIRM against the board); PA13/PA14/PB3 stay SWD.", 1.0, 20.0)
-    nucleo(c, CORE + "NUCLEO-H743ZI2", "U3", "NUCLEO-H743ZI2", sig(H743), H743_POWER)
+    c.text("NUCLEO-H743ZI (MB1137), ST morpho CN11 / CN12 (UM1974 Rev 11, Table 21). Signals = h743-pin-plan v0.1 PROPOSAL.\nPower: +5V -> CN11 pin 6 (E5V), jumper JP3 on [1-2] (E5V), 500 mA max (7.4.2 Table 7, 7.4.3). VIN accepts 7-12 V only: the 14.4 V rail cannot feed it.\nPD0/PD1 are also on CN9; PG0 (EGT_DRDY, PROVISIONAL) replaces PB7, which carries LD2 on this board (SB139); PC2/PC3 are the digital pins (the plan's PC2_C/PC3_C: CONFIRM against the board); PA13/PA14/PB3 stay SWD.", 1.0, 20.0)
+    nucleo(c, CORE + "NUCLEO-H743ZI", "U3", "NUCLEO-H743ZI", sig(H743), H743_POWER)
     s.text("Not drawn (TBD / later): SIM800L park mode (+4V0_GSM), WS2812B gear light, power-management pins (none assigned), HOLD (D-138).\n"
            "Net ownership: S3 = Board B sensors, S1 = I2C_M7 INA226, V_BAT_SENSE divider.", 12.7, 395.0, 1.27)
     fin(s)

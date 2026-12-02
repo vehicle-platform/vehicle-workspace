@@ -132,7 +132,7 @@ def build():
         G.OUT = ASM
         return G.wrl(model, spec[0], spec[1], spec[2], base)
 
-    nuc_h = vw("NUCLEO_H743ZI2", "nuc")
+    nuc_h = vw("NUCLEO_H743ZI", "nuc")
     nuc_g = vw("NUCLEO_G474RE", "nuc")
     pi = vw("RASPBERRY_PI5", "pigreen")
     mpu = vw("MPU6500", "pcb")
