@@ -1,0 +1,89 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ee3f1ddc-7182-50b3-9ee7-f6d68be72cf1")
+	(paper "A3")
+	(title_block
+		(title "system-overview")
+		(date "2026-12-02")
+		(rev "0.1")
+		(comment 1 "Standalone board project (same sheet file as in moto-bike)")
+		(comment 2 "Pin-plan based MCU nets are PROPOSALS (h743-pin-plan, g474-pin-plan v0.1)")
+	)
+	(lib_symbols)
+	(text "system-overview: S0 System"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "030c6221-2260-5286-b2ea-75f1023dc934")
+	)
+	(text "All boxes, cables and buses on one page"
+		(exclude_from_sim no)
+		(at 25.4 90 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "4b2be1ef-d730-5e90-810f-3f218e847fb1")
+	)
+	(sheet
+		(at 25.4 55.88)
+		(size 70 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0d8e66a3-70d3-5793-a35f-69ddad4ddfc5")
+		(property "Sheetname" "S0 System"
+			(at 25.4 55.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "s0-system.kicad_sch"
+			(at 25.4 81.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "system-overview"
+				(path "/ee3f1ddc-7182-50b3-9ee7-f6d68be72cf1"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

@@ -1,0 +1,13 @@
+{
+  "erc": {
+    "rule_severities": {
+      "lib_symbol_mismatch": "ignore"
+    }
+  },
+  "meta": {
+    "filename": "board-a-power.kicad_pro",
+    "version": 3
+  },
+  "sheets": [],
+  "text_variables": {}
+}

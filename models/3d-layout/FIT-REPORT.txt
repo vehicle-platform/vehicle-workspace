@@ -1,0 +1,13 @@
+Board A 7x7 cm: modules + main passives (fuse is the in-line G1 holder; C2/R pull-ups not counted): parts 10, part footprint 3303 mm2 of 4900 mm2 (67 %)
+  fits
+
+Board B (modules only; NTC/spark/wheel passives and 74HC14 not placed): parts 3, part footprint 2668 mm2 of 6300 mm2 (42 %)
+  fits
+
+Main box: Nucleo-H743 + Board A (70x70) + Board B (70x90) side by side = 160 mm of the 170 mm inner length; stack ~31 mm, ~24 mm free under the lid. NUCLEO-G474RE and C1-IO moved to their own box (safety-box-layout): the strip beside the Nucleo is only 50 mm deep, the G474 needs 70 mm.
+
+Safety box (G474 + C1-IO + transceiver #3): parts 3, part footprint 7272 mm2 of 19256 mm2 (38 %)
+  fits
+
+Pi box mezzanine: parts 3, part footprint 3084 mm2 of 4800 mm2 (64 %)
+  fits

@@ -1,0 +1,8128 @@
+(kicad_pcb
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A3")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+	)
+	(setup
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting
+			(front yes)
+			(back yes)
+		)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(capping no)
+		(filling no)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12)
+			(dashed_line_gap_ratio 3)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 1)
+			(scaleselection 1)
+			(outputdirectory "")
+		)
+	)
+	(footprint "moto-3d:PI_pi-mezzanine_MCP2515_M2"
+		(layer "F.Cu")
+		(uuid "024280cd-df5a-592c-856d-4b69cc799d5a")
+		(at 32.5 201)
+		(property "Reference" "PI_pi-mezzanine_MCP2515_M2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b014e166-c10b-4dcf-b457-bf36610392a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9de3b6b3-a63d-4673-bef0-b885245a2a35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19264816-e259-45aa-a8dd-7222c61331b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4932085a-defa-4a1b-b8d4-066c9d512a7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../pi-mezzanine/wrl/MCP2515.wrl"
+			(offset
+				(xyz 0 0 26)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU1_MPU"
+		(layer "F.Cu")
+		(uuid "03ebd2d4-7110-5ef4-a6e6-2d743d8a0900")
+		(at 235 180)
+		(property "Reference" "IMU1_MPU"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "74f4b149-8d32-438f-809d-b9186e7a252c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2cddd747-e739-4256-96a8-7fb67251d691")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "222bf0ca-a275-46aa-a890-a46c8cd7a091")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc803ac9-693c-49f3-aa51-790aa0e4d49d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/MPU6500.wrl"
+			(offset
+				(xyz 0 0 6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SC3"
+		(layer "F.Cu")
+		(uuid "05449e88-9fdb-5236-a33c-02f753974366")
+		(at 354.5 44.5)
+		(property "Reference" "SAF_SC3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a6a3221d-50dd-4502-8edf-8188de842b4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f4c332fb-12b0-4f13-8f5e-30bd0a7d1f90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7406a35-9a9a-44d7-ace2-13adaac3e443")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3308a45f-8bda-4b65-9944-855be3991368")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CB1"
+		(layer "F.Cu")
+		(uuid "05962627-a07f-5988-81fa-97e9ca69a9b6")
+		(at 162.5 11.5)
+		(property "Reference" "MAIN_CB1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c138c435-ba4b-4c78-ab8e-a13b7c2137ca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d24162af-7806-422b-ab43-be465d88e102")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "314e5b94-78d4-4903-85d3-a2ce25fc335b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b58b3ba-481b-4b49-b01b-68a29e84c423")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:DLC"
+		(layer "F.Cu")
+		(uuid "066f0f3e-c8e7-5330-9559-eec2ee9070e8")
+		(at -60 40)
+		(property "Reference" "DLC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "94ba3ff1-d78c-4b25-9d6d-1f407321838d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "43661929-7ba3-44a6-8188-82264eefbb6f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "862e307f-c4a6-4d3a-8919-71a79b35e453")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b8291ae-1340-439a-9f91-09f618326e97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_dlc.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_CO3"
+		(layer "F.Cu")
+		(uuid "083441c8-4c14-5b37-9901-1e66b2374285")
+		(at 69.5 210.5)
+		(property "Reference" "PI_CO3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6a69cfae-100c-4098-8527-66867581e302")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1b72d3ce-af69-4973-8fe4-19ee6cdca908")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b872b6db-b0d9-424e-947a-0528ae8f71e9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3634b081-9bc9-42e8-902c-a547c108e3d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 7.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_board-b_PC817_4CH_M1"
+		(layer "F.Cu")
+		(uuid "0ac0fea3-b4cd-5cba-b355-1551aea750f2")
+		(at 102 30.5)
+		(property "Reference" "MAIN_board-b_PC817_4CH_M1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "210b5b06-4e7d-464c-82aa-4190ef55c281")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "fd1be0a9-2d55-4da1-aa75-af221690badb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f12d1bb6-1f6e-405a-b5a8-220c5f0af4bd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "972becfc-3a85-4a29-a395-da99b94bd336")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-b/wrl/PC817_4CH.wrl"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_board-b_MAX31856_M2"
+		(layer "F.Cu")
+		(uuid "0e7f9c7d-d01f-5ca4-8282-11cffc8a15fe")
+		(at 140 22.5)
+		(property "Reference" "MAIN_board-b_MAX31856_M2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "70834dab-1fca-473d-9bf2-b7802181623e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0aa83f51-ab47-4b66-b663-55cead1e8c91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9b63f20-e02f-4148-a548-53497e56b0c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "349debd6-32fb-42de-9098-455b36cc014b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-b/wrl/MAX31856.wrl"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_SO1"
+		(layer "F.Cu")
+		(uuid "116ebdc4-58ba-58c4-9474-9418f7ce0bfd")
+		(at 133 12)
+		(property "Reference" "MAIN_SO1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "faf193ee-c485-437d-9c64-52e43dc74761")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e4b0be01-c2ae-44d8-b145-ee29a7acd626")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3c0237f-701d-4dbf-a044-45f2ec6e7895")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc60d492-49e5-4f59-a26a-90886ce28bbe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_GL0"
+		(layer "F.Cu")
+		(uuid "1244f146-f11f-53cd-8fea-e7382c106185")
+		(at 230 0)
+		(property "Reference" "SAF_GL0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "587a9968-d718-4fb0-a196-ff553a729621")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "aa66c4d6-2837-4afb-b8c6-085fc0ed209d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30f173bc-e12d-4646-a985-6a640b68160b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f26c9030-c7ab-4d57-93db-0837d9de008f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_SO3"
+		(layer "F.Cu")
+		(uuid "147da4f6-1504-5081-b1cc-bc339051e58b")
+		(at 69.5 210.5)
+		(property "Reference" "PI_SO3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "274d940f-e13d-4f84-91be-1f6f5dfd1408")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "34a20a1b-8ff5-401a-ab0e-c645a3ef16a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cce080cf-a2ed-47c7-89bd-5572ac7578ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4da1e383-c3d3-4ac0-85eb-c11ff4b254df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:P1"
+		(layer "F.Cu")
+		(uuid "1efa61e7-a37d-5927-b2d9-9c2cec4ae7ee")
+		(at 110 300)
+		(property "Reference" "P1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "91fc2b76-80af-4ebf-9eff-c5f5b3c29677")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4d1354d6-7cf5-493a-b9d0-d0c718b170b1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2abfb4bf-5f46-4c4d-9fae-a246e8dc970c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99ff6064-8bb6-4340-8706-e82bf7dbc4f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_mic.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_NUC"
+		(layer "F.Cu")
+		(uuid "21332bea-e6f7-522d-a4da-8973686ebb29")
+		(at 72.67 43)
+		(property "Reference" "MAIN_NUC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6361725f-97e5-45d1-a7f9-b706f533ab2a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "6945d55e-9f18-4608-943b-2aef46a9689f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75455956-4ec2-40fd-a5ff-f3d80763b5de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10309b08-6c9f-4fe0-8a03-846165547d2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/NUCLEO_H743ZI.wrl"
+			(offset
+				(xyz 0 0 8)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU1_BOX"
+		(layer "F.Cu")
+		(uuid "22885eb4-3076-5987-b899-5d900b057aba")
+		(at 235 180)
+		(property "Reference" "IMU1_BOX"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c2896917-70b8-4dd9-b066-ecf4896d10ae")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "328e2bc3-8281-4546-9924-98f5a6509ff7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d8d742d-4b5f-40c1-a173-57d5ae176bb8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3abf4c5-0cbe-4035-b61a-230cd8c03d89")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/shell70.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:P0"
+		(layer "F.Cu")
+		(uuid "265070df-cadc-518b-bb6a-a948560724dc")
+		(at 60 300)
+		(property "Reference" "P0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "85fdd542-cd09-4833-b090-7cf4a4422005")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "979afd4c-712a-43c9-a9ef-0059ce994609")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "308f9b9e-968c-4f3f-bbb0-14e1916372ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fd3ec3b-ce72-4d61-b89b-ffa7bb92b495")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_camera.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU2_SO0"
+		(layer "F.Cu")
+		(uuid "2704d8e7-774f-53bc-91af-dbac23bceb55")
+		(at 302 162)
+		(property "Reference" "IMU2_SO0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2221d3ff-18f3-4976-a9ee-eb70269dfdc9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "494add40-206a-4523-ab90-5e3a92a74ba5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dfa4f1b0-c214-4754-b385-925605d4b550")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c92900f8-7f0d-4236-bb2b-0297bd16fbd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O2"
+		(layer "F.Cu")
+		(uuid "27b852da-3dc8-5658-9fa4-eb5d6a8f6dbf")
+		(at 100 -190)
+		(property "Reference" "O2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9dca7156-2656-4d1e-a7e3-e880d475fee5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f1da23fb-26ce-48ce-8fa0-caf922e78d67")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c43e45ea-0c8e-4c8a-9803-0bfb2c33c54d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8aadcb00-67b7-441c-965a-8388e3d26842")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ferrite.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_NUC"
+		(layer "F.Cu")
+		(uuid "2db25a66-5124-59e4-b785-d010d93a2e4a")
+		(at 249.25 43)
+		(property "Reference" "SAF_NUC"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "72df691c-3db2-47aa-b4f7-74f6af8cc651")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "32b7a6de-c515-494f-861a-2516541d2a59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37ee55cd-1ebd-4170-9f76-fbb0498cad57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "26799a00-fc8d-4ebb-b17c-3ff79abc1740")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/NUCLEO_G474RE.wrl"
+			(offset
+				(xyz 0 0 8)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_pi-mezzanine_INA226_M1"
+		(layer "F.Cu")
+		(uuid "2ecacfa5-5889-5bbb-a453-f5c72d21fb2a")
+		(at 78.75 167.7)
+		(property "Reference" "PI_pi-mezzanine_INA226_M1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5d2b55a6-158e-45ee-93d3-389e4e867280")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "14cb3968-69a8-4673-9791-f8e7d730318f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3355e092-dd25-4149-844b-c1e66419cd6b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63c2c85a-bae8-42df-b46f-fcc6012d641f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../pi-mezzanine/wrl/INA226.wrl"
+			(offset
+				(xyz 0 0 26)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_SO2"
+		(layer "F.Cu")
+		(uuid "2edcfd47-3d0f-54f9-a84a-90673833eff4")
+		(at 11.5 210.5)
+		(property "Reference" "PI_SO2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3057dd4a-970a-4fd1-a8c4-583c25460c5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0d6cc761-20dd-4b86-a0c1-6fb968bbcd70")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6d40d01a-0fc3-4f8b-89e3-5d50a8681425")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "490c1848-b562-4a2c-af75-b5e35f06ee36")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU1_SO0"
+		(layer "F.Cu")
+		(uuid "330e14be-764b-5f28-aab0-b0f8c5693e50")
+		(at 212 162)
+		(property "Reference" "IMU1_SO0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1f5df2c9-023c-41e5-89dc-ff9901ae16eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "22b2a00f-68df-40a7-9941-ad98c9b4af86")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2bc59420-3bd7-4122-961a-2ad061327fee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48609d84-df6d-4064-bffc-7e64b51c7381")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R8"
+		(layer "F.Cu")
+		(uuid "381127e1-a5c8-5fc1-a16f-8b97b0abba67")
+		(at 440 160)
+		(property "Reference" "R8"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "06f91042-fff0-49ef-a670-4127aae62732")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e7d31c7b-9b4d-4f47-9c6b-e1ebe06322d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "88590c00-a811-4cce-8986-357ea0a520e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52f9cb7e-8b04-4614-8ffa-616c005bdada")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_pn532.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:CABLES"
+		(layer "F.Cu")
+		(uuid "38de1b65-4c19-50bd-ae6a-93a0cad577af")
+		(at 0 0)
+		(property "Reference" "CABLES"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1c102ff9-9cb1-45f5-9581-1a5d76d9aa89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "bdb8422d-0d17-4670-9c5e-71817defc591")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eb266ce1-785a-4422-b377-5421b228aa93")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c23b4b04-3c1a-4508-9e1f-df2abe6d3a7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/cables.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_SO0"
+		(layer "F.Cu")
+		(uuid "4151a39f-52cf-5ab1-9c73-3b6a97402ec5")
+		(at 10 12)
+		(property "Reference" "MAIN_SO0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f3d74082-7274-4ae1-b8d9-9679ed6d8f1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b8e20af7-e990-4cf0-ac12-d3f3a57e4c8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96dc211d-192c-4e22-9297-f8f950bfa81f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "158ba373-8fc8-4e9b-922f-7b2cf71dce84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_GL2"
+		(layer "F.Cu")
+		(uuid "426637ce-08ad-54f7-88f3-276cef168d08")
+		(at 80 150)
+		(property "Reference" "PI_GL2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f7c2d9a6-11aa-4b27-a128-632c7b8967ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "287be03e-288c-4adf-be0e-7654a9e2d8c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7d703e7-415c-4da6-84d4-593001136fda")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57dad0f1-40a1-4731-827c-75cd444c1420")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CA1"
+		(layer "F.Cu")
+		(uuid "42673c9e-d1fe-5eef-b02d-4344506b0f9b")
+		(at 72.5 11.5)
+		(property "Reference" "MAIN_CA1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9ff361f2-43b7-49d9-887b-08b9e14655b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "30081660-e995-49b3-9c2b-440b5db88d6c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff0def3a-f9f3-4119-a0cb-0ed9447499b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d186fa0b-f627-43a4-bfe2-5bbf1d5fa4e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S2"
+		(layer "F.Cu")
+		(uuid "44603d9d-1def-5c20-9a01-8a7ceb5961d2")
+		(at 80 -55)
+		(property "Reference" "S2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "66c67ac4-50f7-4cc6-88a7-398a9978a933")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "080a6f7c-bc16-426b-8b12-8a4696119841")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3079095f-a271-4c34-b584-d02e59085088")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "108243bf-c098-4909-b85f-6309f4114975")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_probe.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CB2"
+		(layer "F.Cu")
+		(uuid "4775fec2-1dfa-517d-988a-87df43ffc1de")
+		(at 79.5 74.5)
+		(property "Reference" "MAIN_CB2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "27136d07-b014-4a30-aa72-737dc5859ddf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "8d4b603a-1426-420f-977c-24c80cd96fa0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "568d9438-973b-4bba-9320-54d353a7a191")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4886d272-9edb-40c0-a35f-1a07262a2cad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU2_SO2"
+		(layer "F.Cu")
+		(uuid "4a260712-ed56-5ccf-849d-87e79f7d2cbd")
+		(at 302 198)
+		(property "Reference" "IMU2_SO2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "40b93e4b-39c5-4e71-8391-6e4c5ec823c5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4e82dbaf-5ab6-473f-bd1c-272b6a2666fb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afed0f88-9426-461f-b24d-519babfb743d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a026121-d47a-4059-80bc-3597753940ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_GL1"
+		(layer "F.Cu")
+		(uuid "4c510e89-547b-5b43-9d2d-c84780511115")
+		(at 55 150)
+		(property "Reference" "PI_GL1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "15582f7f-d340-427c-a0a5-72617c21264f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "cbac0ad8-7877-44b3-89ea-ca09fa14ef87")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "00bd6777-c39a-4217-8cc5-bfd3404098db")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "42031579-7c4a-495c-878c-6b050ae3fe2c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R1"
+		(layer "F.Cu")
+		(uuid "4fe53e38-7714-598b-84ef-f880967f24ef")
+		(at 400 45)
+		(property "Reference" "R1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e23ad3fa-de61-44c4-b0f8-bfd3a17a22c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1bc0684e-edad-48b1-bd7b-77f1ce4e5ce7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1980d791-2b9e-467f-932d-5c70dfbbc5dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6b02e2a-9378-4f00-9e31-4180efbf3a55")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_radar.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O4"
+		(layer "F.Cu")
+		(uuid "52ee7b6e-ef0c-5ba3-a1d0-7e4400343b43")
+		(at 205 -190)
+		(property "Reference" "O4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "358438a1-0451-4787-a3c6-fff5c6d95a9c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d6e3e7aa-0ab3-40cb-ae72-4832b009ff64")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de8dd84a-72c4-4c6c-99fd-1f5ef4c8c99c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "083b3311-9cee-4f59-844a-207cedc3d1bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_pot.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_GL2"
+		(layer "F.Cu")
+		(uuid "54698fae-d622-5d0d-8bf0-c96958de41bd")
+		(at 80 0)
+		(property "Reference" "MAIN_GL2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "455ad87c-4e8c-4eb0-893d-c445c4e30be8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "dacd78e4-ced0-4f92-8370-abaa83cf0be4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e7eee7ef-4e23-4519-84be-b815d02ba4e8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d178434e-536c-4e5a-a1f1-a57f4131f9c7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_BOARDB"
+		(layer "F.Cu")
+		(uuid "54de82ed-4de8-5843-986c-588549c1802e")
+		(at 76 8)
+		(property "Reference" "MAIN_BOARDB"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "eeb97163-4268-4813-bd91-babbf3528c3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1b16f8b9-d686-4ce4-9e9c-5fce51b8202f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ee18ce7-240e-4837-a1b7-e8d37985bf69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "28c500ee-855b-48fb-8d34-197582752174")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-b/board-b.step"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_GL1"
+		(layer "F.Cu")
+		(uuid "54e08711-4ef4-5aa6-9d43-a7b919645fd0")
+		(at 55 0)
+		(property "Reference" "MAIN_GL1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e071d4e9-502f-4ef0-ac74-a24acd533854")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "62abb842-9de9-4a7e-adaf-ddaa3564f9aa")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "260fe10a-b01c-4a8e-99e3-5f19f62aa2b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "856f030e-daea-411c-b340-c2bc3be176f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CA3"
+		(layer "F.Cu")
+		(uuid "552108ab-298a-595a-be08-a92c354c47c7")
+		(at 72.5 74.5)
+		(property "Reference" "MAIN_CA3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "345ca49d-0303-4632-a2f4-c111108db3ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "52580ae5-c0f4-4d71-af47-78ef17e66d83")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9eda9e44-c990-417f-9572-c5874bdbd581")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0665dabc-41ac-4493-8bc7-b95c68fdf64b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_BOX"
+		(layer "F.Cu")
+		(uuid "556797e6-0166-5e34-a39f-84ad86e34adb")
+		(at 85 60)
+		(property "Reference" "MAIN_BOX"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6e5d637e-778d-417a-9650-8a172259ff57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c152b9d5-a677-426f-9a6b-3e904c6d563a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "005848b8-cfc2-4b15-9b5e-b6ed73643aec")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f31e0308-4182-4dec-a717-645eb6a527b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/shell170.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU1_SO3"
+		(layer "F.Cu")
+		(uuid "58042c35-0c09-56be-981e-a292313ee05d")
+		(at 258 198)
+		(property "Reference" "IMU1_SO3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "421df5bf-a645-4529-9115-72bb71b48c23")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9d55d331-e2d3-433c-b72e-ad4779ab98ff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b79fa11f-43b6-4164-8c97-1c370a2833d7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3445e698-3769-404b-8956-f855ef200eed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SC0"
+		(layer "F.Cu")
+		(uuid "58c3413c-c9fb-50c8-9346-116edf6d6a84")
+		(at 301.5 11.5)
+		(property "Reference" "SAF_SC0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ec08ce71-213a-4163-8225-2a5925f5e3a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f42447e8-5183-406a-9cab-e3757c07d884")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "162ac955-7c9a-4503-9893-efc610fb5729")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "09fa2af7-ee63-4d71-80c0-2c19c9c8b2ae")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_BOARDA"
+		(layer "F.Cu")
+		(uuid "58ced9fc-d5e8-5b31-b513-2c5ab30b89fd")
+		(at 6 8)
+		(property "Reference" "MAIN_BOARDA"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "615ce986-0306-48ca-afac-e11d5aee64c7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1a9a882f-6efa-446a-a969-3ef93976b179")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "90470c95-2aba-4f68-b9fe-3b94b904c2d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bdd8149-4d78-4ca8-ab64-ad3cbbb5b5e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-a/board-a.step"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU2_SO1"
+		(layer "F.Cu")
+		(uuid "5a7ee0a8-12ae-5370-bf27-4030d5f31861")
+		(at 348 162)
+		(property "Reference" "IMU2_SO1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9b796925-85bc-4c22-9c97-2cb24da8541c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b44d334d-1eaf-4bae-8730-8e6d00ef26ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "06a94a0a-878e-43bd-a562-c64b91a2ef80")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "282645e1-7c05-476c-ab16-63f3227a2f65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_BOX"
+		(layer "F.Cu")
+		(uuid "5a950586-ae48-54c3-b497-e7029107597e")
+		(at 285 60)
+		(property "Reference" "SAF_BOX"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c575850e-6f23-4b93-b806-badb20f89d1b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0d93c33f-7264-411d-9c6b-3eca79494631")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7edd581b-76ec-4dc1-93a9-094ef25aa931")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1f9e2ec-cb61-46a5-ae8a-96ee394a060c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/shell170.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_board-a_MICROSD_M2"
+		(layer "F.Cu")
+		(uuid "5cb12e4b-0255-521d-8edc-16e4367b3df4")
+		(at 29 46)
+		(property "Reference" "MAIN_board-a_MICROSD_M2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1c778e52-64e5-4691-ab49-d085ceaaca33")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7b291947-db87-404e-b740-77eda91231fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff401c92-d786-4b13-85ee-1be6138be122")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1aec1422-252a-43d1-a654-d86ff3c2025e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-a/wrl/MICROSD.wrl"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_GL4"
+		(layer "F.Cu")
+		(uuid "5d8e611d-eda8-5549-b01a-2f674809ba0a")
+		(at 130 0)
+		(property "Reference" "MAIN_GL4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "3eb2b97f-d3e3-4a5b-87cb-6deee1173083")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d11f6c83-3a47-4d0f-abdf-b916af5a8963")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58ccfc6c-b274-4519-822e-c755a7f10e1a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "029837b8-98e4-4f32-89c1-05850fcfd723")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R4"
+		(layer "F.Cu")
+		(uuid "5f9c5c35-7ae2-51b7-8e37-deeaf94564c7")
+		(at 405 80)
+		(property "Reference" "R4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "30bdb5c6-fb07-49e7-8e53-1d044721d04f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "6c8c48fd-2bed-4e4a-be35-cbf6c1f0055e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48dfa4be-aa91-4e76-85eb-00f9e22197cd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10a91850-9c8e-4588-9d15-fe63a5eae2fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ledmirror.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_GL0"
+		(layer "F.Cu")
+		(uuid "61700d6b-85c4-59b9-bade-7df591c825f7")
+		(at 30 150)
+		(property "Reference" "PI_GL0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "58d1b3ed-6323-4a4d-9ac6-9ac13871bdef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2006a937-fbe1-462e-af53-2ffd9dbd1584")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b94d1d3e-407d-4053-95ba-afcc69a7da8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7a1ceb66-e324-4ddf-8fb5-89a30d16763d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_GL0"
+		(layer "F.Cu")
+		(uuid "61710b52-c14e-5550-b24a-fe1e681a11ad")
+		(at 30 0)
+		(property "Reference" "MAIN_GL0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b0b17e47-072b-4325-af4f-0ccd61632708")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "353f8e92-d4df-4183-a505-95e27a1372fc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a41fa08e-9ac2-410f-bba9-e13e9bbbb804")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82acb945-c7ae-4168-b49f-bb089e186b23")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R0"
+		(layer "F.Cu")
+		(uuid "63a4db7e-7197-55ee-b430-9b6d3a62945e")
+		(at 400 15)
+		(property "Reference" "R0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0bfad1d4-629a-469d-866b-de0feb250cd7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "15e0702b-00a7-40c7-ba98-2ee5b293d40a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5be5bb62-3f04-48c7-9d73-c9e31e9a1fef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30dd2895-ef3d-4d9b-b480-c9de1d5152e1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_radar.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_CO2"
+		(layer "F.Cu")
+		(uuid "6545966e-b78b-53f9-a7b5-287390fbc7a6")
+		(at 11.5 210.5)
+		(property "Reference" "PI_CO2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ef93893f-b461-4bba-bb16-940b2238a895")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "2df8431d-de2d-4516-9042-4041a0690ccc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db1a58ce-b7a4-45c7-ae99-fdc834e3a50e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db094c89-6ff2-424b-bd7d-3f7cf1458a31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 7.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O7"
+		(layer "F.Cu")
+		(uuid "70237d30-b394-5a01-9b6d-ac45a3f7898b")
+		(at 440 -190)
+		(property "Reference" "O7"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ae8b9bda-ac7b-46f2-9a71-3ae2d3440f55")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "58b6670b-8000-4543-bdb4-06d9f07bb742")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94b78baa-d70b-4f0f-b230-2b8c4794a755")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f9e007e-458f-47d7-b8ff-5984a28f3fea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_aihat.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_board-a_SN65HVD230_M3"
+		(layer "F.Cu")
+		(uuid "714c6514-e08e-5644-a918-444d7ba133f8")
+		(at 58.5 47.5 90)
+		(property "Reference" "MAIN_board-a_SN65HVD230_M3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c4a8a908-72f6-475a-8923-58862b3b8f0b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "1477950d-078f-45a2-ba78-283cc8de017b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a2bda98-d924-4012-bb95-44324d40ad57")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "188f096d-ee78-44ce-8758-18c78886a202")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-a/wrl/SN65HVD230.wrl"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_GL5"
+		(layer "F.Cu")
+		(uuid "71806d71-8b7c-5587-b19b-3368acc86840")
+		(at 155 0)
+		(property "Reference" "MAIN_GL5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "97eb5f0a-dd8a-495b-9ff3-095e204d52b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "52b4d327-3ca8-4a69-9034-43605a8fbccb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a9e6ad52-c128-491e-85d8-de3aef3ffd0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a873f16-2e6b-4bfd-92ce-c437b6362768")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_board-a_SN65HVD230_M4"
+		(layer "F.Cu")
+		(uuid "75f012f9-dd04-550b-b4c2-7f7261b895f9")
+		(at 70.5 47.5 90)
+		(property "Reference" "MAIN_board-a_SN65HVD230_M4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "5c51c376-d48e-4690-a28b-bacee800109b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "68a391eb-8f9b-4fc5-a65e-2daec91373e4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2cda3a1-f167-4295-94e6-3966584a5f75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f959fe59-7ab3-426b-983a-8e8fed07c83b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-a/wrl/SN65HVD230.wrl"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_GL3"
+		(layer "F.Cu")
+		(uuid "77d99277-b39d-508f-8c7e-aaf9f5512d53")
+		(at 105 150)
+		(property "Reference" "PI_GL3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c3a3c799-8f96-44e2-bf6d-4d118e1ceeda")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b75eb168-9f67-4ea3-b33b-f59e1a42c7d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69170646-bc53-4847-8b05-594bc52baf08")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c35daa7-a044-48c4-ba73-e168d3c1fef6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S8"
+		(layer "F.Cu")
+		(uuid "7ad1b6bf-1529-5df6-bb67-a83c464dc8a3")
+		(at 262 -55)
+		(property "Reference" "S8"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c64b1a3b-99d1-4957-8ecd-3a51617f9f2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "614d9482-167b-4e32-bd3f-9e007b825de4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74080ffe-6d5f-4d5d-9ba2-3a38ebe9fea3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b8d2898-75e5-4715-b46c-ed6f5290f82e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ntc.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_MEZZ"
+		(layer "F.Cu")
+		(uuid "7c2a45dd-7744-5924-9a6a-a850075193de")
+		(at 10.5 156)
+		(property "Reference" "PI_MEZZ"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "775d5e3d-6b7e-43bc-8e78-a934d02950a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "02b6fcc1-aa49-490f-b971-963407e0944a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14a739c3-9e0c-4bab-beb7-ff78182290d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "65c1e310-372a-4ffd-858b-f3ab65c5f3dc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../pi-mezzanine/pi-mezzanine.step"
+			(offset
+				(xyz 0 0 26)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R5"
+		(layer "F.Cu")
+		(uuid "81555c6e-4232-5365-a7dc-86f33fbcec60")
+		(at 405 100)
+		(property "Reference" "R5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "65cef8d4-2376-4ffd-a958-4f7fdc62a844")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e23183fd-bc04-435f-9089-ae1b21cefc96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aff45d78-414b-40ce-9bb2-bef89aad9ed5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fda1f4e3-5bc9-4025-8e04-7f8a82df578a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_tap.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_SO3"
+		(layer "F.Cu")
+		(uuid "81e3d2c8-1d7c-58ac-90a9-3663b01733ba")
+		(at 133 74)
+		(property "Reference" "MAIN_SO3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "99b0f6a4-c29c-4249-8fc6-5bc1a8216c0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "36933ae9-b007-4e8c-b897-761e7122093f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ea65c2d-4a5d-4606-8b5d-5647fa8a169a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b464495-5226-401e-b1f1-256c2e850fed")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:BUNG"
+		(layer "F.Cu")
+		(uuid "8291754c-7934-5db6-90c1-420c9e83aa39")
+		(at 200 -118)
+		(property "Reference" "BUNG"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "1b574017-5d72-4ff9-abbc-d0b315db4937")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "88a7e0bc-7db4-48c0-8c90-3cb1857504c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed763817-bd64-41a7-96ad-f7a21a7f6f3c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cedee389-35c3-447d-bdd3-b7346b9d5a2a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_bung.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SO3"
+		(layer "F.Cu")
+		(uuid "8b24cca7-cdb3-594d-b378-1da579693d5a")
+		(at 286 74)
+		(property "Reference" "SAF_SO3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a3fec9cd-06e8-4f64-b1ce-29dd0b5ef971")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1dd0d04f-5073-4998-9324-f50a89e991bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfa00df3-3582-47c6-a7d2-b22baa93dd75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0ebf139-532b-4de3-abf1-761c057fc047")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R6"
+		(layer "F.Cu")
+		(uuid "8eadef88-0171-5cbe-875b-3fc50cc42c59")
+		(at 405 118)
+		(property "Reference" "R6"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ea38c7a4-f08d-46c8-b95a-0937f2b2ed72")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "cabbf717-a857-4244-aecc-f6fcb8b3c490")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e230b0bd-463b-42d7-9e50-a0d9f075cb46")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f078c76c-d19d-4693-b8c0-47142d1df7f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_tap.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_BOX"
+		(layer "F.Cu")
+		(uuid "8ebc4285-4d71-5b11-a0af-629ea022e6c8")
+		(at 85 210)
+		(property "Reference" "PI_BOX"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "373903f2-6924-40d7-be0e-56038783af0e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "7e09519e-0f24-4882-b396-f912bc8b7fa5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7af2f55f-97d2-414b-b13f-87d78dccb521")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6bf079a5-e377-4157-952a-fb18c2e202ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/shell170.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU2_BOX"
+		(layer "F.Cu")
+		(uuid "93194b6e-4561-573d-bd06-263fb0fbe7d5")
+		(at 325 180)
+		(property "Reference" "IMU2_BOX"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "379f9e08-3670-4eea-bd9c-67b4963d1daf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5b7ad47d-f3e9-48fe-bf83-b57e0a95b6c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58960427-3171-447d-a479-f706cbf2f773")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "db84c11a-ecdf-40d6-bf0d-3d213ce75698")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/shell70.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CB3"
+		(layer "F.Cu")
+		(uuid "93fb5f2c-0723-5a53-8177-a5fb2511f8b1")
+		(at 162.5 74.5)
+		(property "Reference" "MAIN_CB3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "179716b1-4369-433c-acdf-ce6a8165867a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "22ecc7ce-d1ca-4f9d-9064-09502d787487")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "adb058f8-34a4-4293-a962-9352b16cafc6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6044048-c94f-4830-a709-4744367d5a96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_board-a_INA226_M1"
+		(layer "F.Cu")
+		(uuid "95ef85f0-4174-5cbb-b72a-18fa04f9463a")
+		(at 64.25 19.7)
+		(property "Reference" "MAIN_board-a_INA226_M1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "95c47100-aee9-41cc-83b2-e86e2b6d9399")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "00568eb2-7614-43e1-a845-35ab010d1763")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "15b74b07-5fb3-4ed6-bd9d-6fcdd3a684c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "934649a8-08fc-4947-b2f1-dcf5c81eef1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-a/wrl/INA226.wrl"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_GL3"
+		(layer "F.Cu")
+		(uuid "961393f8-fa75-5b33-8209-cf4f0600d82d")
+		(at 305 0)
+		(property "Reference" "SAF_GL3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d03fd78b-24fd-42e3-914b-5e0b4206dadf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d46a1773-af9e-4a2a-9937-8aaba0df571d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a13fedd-7ab9-48ed-94a6-c2b9647bd702")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d25790a6-aca1-44bd-96b4-e8dba3b48a1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R2"
+		(layer "F.Cu")
+		(uuid "9940b5ff-3464-53b1-aa16-c17d5e931425")
+		(at 450 20)
+		(property "Reference" "R2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "054229f9-962f-4c08-af53-9300f05e1e61")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0d9b6e20-5e1b-4a9e-b851-462d7f0ec8cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "162816c3-dd29-4d78-be06-8ba936192376")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20d57cb6-4e97-4af8-b075-3ec14742e0e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ring.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S4"
+		(layer "F.Cu")
+		(uuid "9aa31eef-dbdb-5665-b1d3-b611f5abaaa1")
+		(at 134 -55)
+		(property "Reference" "S4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "23204950-3862-48c7-9ddd-87b170c11864")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e2455ba0-fe8d-4d08-8b40-2b7676a0d3da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ae4bb93-f82e-4111-95fb-e07a7c4eeec5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5abffba3-2284-4322-a074-7264b2172200")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_bme280.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:X5"
+		(layer "F.Cu")
+		(uuid "9c5cfe44-9743-5e21-997e-ab5a6ccc199f")
+		(at 290 -118)
+		(property "Reference" "X5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e60e9ccc-e419-4182-a4dd-722154c5821c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b74ba10d-45da-405d-9b7d-9314afb00539")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ca519b5-b0f0-4db0-bf03-e39df1d0f650")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07e741b5-edba-4e82-81d2-28bb13f7fb42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ntc.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_PI"
+		(layer "F.Cu")
+		(uuid "a4afde44-3b04-5982-bb2b-42c3c0249245")
+		(at 50.5 186)
+		(property "Reference" "PI_PI"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "039bd897-65c1-4df1-ba38-2296579ca0ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5297de14-1daf-4c0b-b0a4-cf03f3b73c30")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4d36fee-d685-47bf-95b8-9906e18e6525")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "25e05bad-72fd-49b2-a001-cb548b07d11d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/RASPBERRY_PI5.wrl"
+			(offset
+				(xyz 0 0 6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S6"
+		(layer "F.Cu")
+		(uuid "a5374141-11f0-52cb-a3a9-aa328b6af695")
+		(at 196 -55)
+		(property "Reference" "S6"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "25ed0960-c9e8-4335-a353-1293ab30b249")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0788325a-5557-49de-b406-5f8fc2383fdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a3434cf5-5c52-4f70-8e67-b35b59e2bfdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a20a5e3e-68d6-4062-a6a4-a493cbb5ea6a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_lj12a3.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SO1"
+		(layer "F.Cu")
+		(uuid "a837c493-3219-5e44-937a-a388a08beac2")
+		(at 286 12)
+		(property "Reference" "SAF_SO1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "299e2ecd-ccb4-459a-8db1-363a616df33e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4df53002-66d1-4d9a-aedf-caab5b63c0a6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6352716-55fb-47a3-9c96-78d5055cd7cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d2ed09fc-9c75-4786-87cb-84e7a8612c6e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_C1IO"
+		(layer "F.Cu")
+		(uuid "a85440e7-a966-5295-8bdb-2a5c07658b66")
+		(at 298 8)
+		(property "Reference" "SAF_C1IO"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dbf983fa-4345-4b59-b3d5-48f37f7043a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "3742a85d-4532-4717-beea-80352fade2a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d6dda117-1a6a-4629-86ba-73891ef23472")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45e77a1f-54b6-4f60-b274-d6f7b155420b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../c1-io/c1-io.step"
+			(offset
+				(xyz 0 0 8)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CA0"
+		(layer "F.Cu")
+		(uuid "aa3778e1-6011-51f2-bb93-344d408af6f4")
+		(at 9.5 11.5)
+		(property "Reference" "MAIN_CA0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "599a0b6c-3b03-4840-acc4-b4f67f894ce6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f7da95f5-4704-40b3-8685-13d862c969d6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9b1c3ac-d5c6-46d7-bca1-37cef669f325")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f3307e5b-7fa9-4c83-8c7e-5a1bce354967")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O3"
+		(layer "F.Cu")
+		(uuid "aa655193-51db-55b7-85b4-8de80edaafb8")
+		(at 140 -190)
+		(property "Reference" "O3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7e3c239e-e7ba-4812-9702-e5138353e5f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "a01b22ad-806c-4a41-be1c-19066409326e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "78138221-1199-4793-af51-66deac669357")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ca0b22f-a4c1-4e59-a30e-7d88ac362c76")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_pressure.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O6"
+		(layer "F.Cu")
+		(uuid "ab9ec65b-3f1b-5d7d-b60c-3da5ef59601c")
+		(at 360 -190)
+		(property "Reference" "O6"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "08d63c0d-660b-473e-b830-7d1012a63c91")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d75e1d47-e2b0-4626-b167-45ca77080c8f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3554c11e-0c76-455b-a349-77772fdbe566")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ae907ed-cb95-42a0-853e-dc62cf1ef50e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_canhat.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CA2"
+		(layer "F.Cu")
+		(uuid "ae73217a-9a43-5fc6-bbe8-fc3dedf92416")
+		(at 9.5 74.5)
+		(property "Reference" "MAIN_CA2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b23444a0-8df1-4eea-be36-cd23d566f145")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "19725f9b-587d-425b-b958-0cdcf74fb248")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24585d43-2c85-4703-8f00-c228f055b0a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc2b4558-1794-4d35-86a0-d1323d7f39cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S0"
+		(layer "F.Cu")
+		(uuid "af6673d6-2a97-556e-92ef-1a5f3ff08bab")
+		(at 14 -55)
+		(property "Reference" "S0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9ba067f1-c56a-47d8-92bc-4fb1957b035a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "68de822d-b1c5-4949-b833-d9455c5259c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "798a7e55-e761-4235-8316-35c162552a9a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23b20565-388b-4a82-9f80-dcb002d8a8a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_adxl345.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU1_GL0"
+		(layer "F.Cu")
+		(uuid "b038ca38-918f-5038-badc-5cd81c68aa77")
+		(at 235 150)
+		(property "Reference" "IMU1_GL0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "afc0294f-22f1-4d8f-91c2-3ec5f43570b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5ac2e3ba-1d37-453b-b1dd-d1e1ea984d1b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b17da416-3955-4a52-a246-17bbfe46803e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14f1dd70-21c7-4ae5-be59-a773cbfaabad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:X4"
+		(layer "F.Cu")
+		(uuid "b3cb5a7e-9266-59ff-bd1b-640005e93770")
+		(at 250 -118)
+		(property "Reference" "X4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ed49d094-3aa0-48fd-b96d-91bd1977e0c3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "122e7850-4051-44b6-ba42-be805f3819cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c18f0cc-e65b-463d-a6e9-7da8b5a4c239")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14dd230e-b4b9-43ee-b310-c3ce0be9f27a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_sump.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S3"
+		(layer "F.Cu")
+		(uuid "b5385a65-7e8c-5425-a43b-5bc12eb49921")
+		(at 112 -55)
+		(property "Reference" "S3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "49eed984-5cfe-48ae-acd3-c7d2fbe9c6f3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b8514546-541b-478d-a67f-5a3b9ba76408")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f5f8d2f-3e8c-465b-b110-7c20399e075c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8fe3580f-a659-465c-bf6b-2826a38840ac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_mlx90614.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_CO0"
+		(layer "F.Cu")
+		(uuid "b63e7fcc-8d98-5dc8-9e3b-7b269b642299")
+		(at 11.5 161.5)
+		(property "Reference" "PI_CO0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e23252e5-0d68-43da-a590-c1bd7051a86b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9b5469cd-dabb-4ce3-b82b-337a9c29c961")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "031818c0-b485-4ebe-ab12-54109dc95638")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49388d79-aeef-43cd-b933-351674279ed7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 7.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:T0"
+		(layer "F.Cu")
+		(uuid "bb4a4a8a-9716-5a2c-acde-ffe13b10e982")
+		(at 330 -118)
+		(property "Reference" "T0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c8b99a8c-ce05-4efa-acf9-3e29e8a09f4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ec571734-0108-4932-886f-8a7d1e8056c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "01b4d7ca-7a6c-4eb2-a27b-3f8a7a1a8951")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b1870e30-8ce0-4bed-a0e3-dadc1844e794")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_tpms.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU2_MPU"
+		(layer "F.Cu")
+		(uuid "bdc250d5-db94-56a6-9030-05b7c531229f")
+		(at 325 180)
+		(property "Reference" "IMU2_MPU"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9125c445-4753-444f-afa5-e2a3b1d5346f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f77ae1bb-bd17-4f16-aeb7-93a5d1b21881")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b24a7020-cf74-4257-b4bd-e57c13f5cb90")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed13a184-cf3f-4db7-bdda-02242a39f12b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/MPU6500.wrl"
+			(offset
+				(xyz 0 0 6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SO2"
+		(layer "F.Cu")
+		(uuid "bdf1486e-206c-5ac2-a7ac-8b074cdc79bf")
+		(at 212 74)
+		(property "Reference" "SAF_SO2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "04f6dadd-c613-4007-8b5a-711dfce8f94d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "cd02e147-ac3b-44cc-9e9a-78a832b2da3e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d3c705e1-207a-4ad1-b02d-91c2361fd0fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1496c9fa-97f2-4da9-a4d2-503e7482547f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU2_GL0"
+		(layer "F.Cu")
+		(uuid "be50f6e7-4b9c-5e00-a0ea-ff31ccbb0615")
+		(at 325 150)
+		(property "Reference" "IMU2_GL0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "e2c9c5d6-5656-404c-9be7-e679fe5e3104")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d2fa2143-e656-42b4-9b23-e8af5c8409e6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0aae8b4-de0b-4f3c-bac9-fe749540906a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bc05af8-130d-40f8-82f1-3f9999e60cad")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SC2"
+		(layer "F.Cu")
+		(uuid "bed1a0a8-40ea-5a54-b55a-42fe9528ec7f")
+		(at 301.5 44.5)
+		(property "Reference" "SAF_SC2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a7563605-0c20-4540-980c-687998bbd78f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "87f888f1-1147-4c14-bf82-46e4af4fab2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "764cf560-8caa-4c04-a3ea-c0d65753f353")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "258cb925-fb72-4a4a-9ffb-54c05c92a195")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_GL2"
+		(layer "F.Cu")
+		(uuid "bf38d3a7-1bb4-5482-b72c-22416bf7e319")
+		(at 280 0)
+		(property "Reference" "SAF_GL2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2c0d35c9-7183-4d74-9dec-f800e7896e89")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "c2d7cd97-ec90-4838-a4b6-c7c4c0bb3a43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e83fe02-06cf-4b32-843b-a6010f8b7af2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dc20cc07-6429-4cc1-a35b-d09ecb52f3d9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S10"
+		(layer "F.Cu")
+		(uuid "c0e00510-f761-5847-8585-b83552b9b41d")
+		(at 290 -55)
+		(property "Reference" "S10"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "24d21ea8-048b-4ebf-8c37-dfaaf5333a05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "14c66830-b425-40c1-8af2-a52ef6a5dd00")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "042b9edb-ce83-4f57-8304-d94e4197ef91")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "846e725e-0f38-4d19-bed8-8e7a6fb44443")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ntc.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O0"
+		(layer "F.Cu")
+		(uuid "c12f1937-f242-5ae6-8ac1-1091afb1d53b")
+		(at 14 -190)
+		(property "Reference" "O0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d0fe976d-b32a-4f84-9dd9-1b2c1a79321a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "48a4e211-1eef-4409-8d73-1306b1df1951")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "179ef65c-c1f9-417b-b8a0-20e2becf4404")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef5e3afe-499f-4548-bd02-6548395853c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_dt2.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S1"
+		(layer "F.Cu")
+		(uuid "c1e5b138-d7d3-5833-84dd-d1e0feda5ffb")
+		(at 42 -55)
+		(property "Reference" "S1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "af6767bc-8f06-4a87-8417-00e2f9a04a06")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "843cbf7d-a1a2-43d5-8c56-717df3907a14")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98295ebe-7302-46e7-b946-ace71ec07517")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9c82d0c3-989f-4fc0-a200-8ff3e9928b19")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_adxl345.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:T1"
+		(layer "F.Cu")
+		(uuid "c394b93e-292d-5db7-a521-6b57d6be3c67")
+		(at 365 -118)
+		(property "Reference" "T1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ad13f81b-ccc0-4718-b0d2-f58c7e2354dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "d4d6710e-223f-4ffe-97d2-073f02a0f99c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab46c8e5-a9d9-4a50-858f-9e7f99809ed0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9f8e71a8-a9f6-441b-8bfa-5164ac0318b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_tpms.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O5"
+		(layer "F.Cu")
+		(uuid "c432e07e-5b87-5f63-95d9-55d08df0f79e")
+		(at 290 -190)
+		(property "Reference" "O5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "b85b131e-a840-4ab2-b324-0ffa4fd4874d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b7574f7e-b4d0-4880-a196-8c8135be0b7d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f12582c1-ec3f-45cc-a0b8-9aee046d90b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5073afe8-cf07-4dc2-8c16-a450d3b511c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ws2812strip.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:X1"
+		(layer "F.Cu")
+		(uuid "c47fc1d6-5684-5304-81fd-34a5f7940fb1")
+		(at 60 -118)
+		(property "Reference" "X1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "cc800fdf-4e0a-4319-bf13-8d2c4b6049f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e4f98323-1f77-414c-8fae-0e5b379264cf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a1d3156-ee1f-4eb6-b62f-47f16c5f0fc2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "306555c5-9218-46af-800b-a6fc19a71921")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_vl53l1x.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_CO1"
+		(layer "F.Cu")
+		(uuid "c580204e-e7c6-5c52-b526-afb6e7954986")
+		(at 69.5 161.5)
+		(property "Reference" "PI_CO1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "582827ee-ddd0-45f3-8757-e34a82a25655")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "a0297260-202f-404c-b66c-7a7f73e40e65")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "80344878-46bb-4f21-af4d-8f688a230931")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de5ade76-cff8-47d8-b0e6-685797141448")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 7.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_board-a_LM2596HVS_PS1"
+		(layer "F.Cu")
+		(uuid "c5a030df-05a5-519b-afbe-cff04fcb73b6")
+		(at 29.5 20.5)
+		(property "Reference" "MAIN_board-a_LM2596HVS_PS1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0282468f-c6db-433a-8fb1-71a9c1e64aa3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9ab65038-88bc-4d4e-9791-5f009cf1bf75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8cd6f3d-7f28-42a7-9ad4-fb984d4c6db7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eebda6ce-b1ab-43de-8eff-be1d711420a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../board-a/wrl/LM2596HVS.wrl"
+			(offset
+				(xyz 0 0 29.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_GL3"
+		(layer "F.Cu")
+		(uuid "c5ca27f1-4935-5b89-9b88-332b22181216")
+		(at 105 0)
+		(property "Reference" "MAIN_GL3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "76e4acf0-c24a-41c0-8faa-609113f54806")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f92e4b63-3341-48b2-9bd6-fcdd3c63197a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d55c396f-33e5-4921-bf79-2f2239aa01a5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95705988-2f86-4749-8fea-7f2178681f02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU1_SO2"
+		(layer "F.Cu")
+		(uuid "c5e2424f-7952-5a19-b27e-ebe3b6421d86")
+		(at 212 198)
+		(property "Reference" "IMU1_SO2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "982f77b9-2e27-421f-bbf4-d3ce7a10ded4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9eac1ecb-9877-4896-b7e4-4fc51954cd92")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6affa53d-d87c-4784-921f-256a0a73561d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "254e804d-b884-4702-956b-09ab7161e28d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU1_SO1"
+		(layer "F.Cu")
+		(uuid "cf501399-03b8-5876-aaa9-1c2b46ac238d")
+		(at 258 162)
+		(property "Reference" "IMU1_SO1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "84072f8a-549a-40cb-9192-a0d1fa7dc520")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ac352f62-21be-4ea3-bafb-91d1ade4c970")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ac139ddb-75d9-4053-846b-613463627e69")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e3bb22d5-8202-4c27-a654-ebee07301f48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:X3"
+		(layer "F.Cu")
+		(uuid "d0e624c7-0b5d-56ff-88a2-860347a026fd")
+		(at 130 -118)
+		(property "Reference" "X3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "6238c677-a915-46dd-bd3f-af5c3bb6e95c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "0c82f81b-29ca-4808-a23b-c7274f7490ea")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68ddad1a-f1b3-485c-9e8f-7747b2c8839a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8f34ea80-a636-47d6-b753-5e1fc52e8118")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_as5600.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_SO2"
+		(layer "F.Cu")
+		(uuid "d36be950-4729-550d-a38d-458e8e2cab2d")
+		(at 10 74)
+		(property "Reference" "MAIN_SO2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "88fdac58-a267-4396-802b-f66377406bd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "21b3098e-615e-451f-a2ea-b76cf7221cb6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d68efc56-7308-4ac5-9c4f-a93508cb1c8e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1aa2d77-99a7-4547-977f-b677fee4b93a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SO0"
+		(layer "F.Cu")
+		(uuid "d40444a2-f6ce-5d51-ab3d-26ae84dceecf")
+		(at 212 12)
+		(property "Reference" "SAF_SO0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "eddfb8d9-2d8d-4410-9aae-1e819b7a857d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "b20681ce-1d11-451b-80a4-279eb497de75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a2c7e86-2bd7-49e2-ac5e-23411e1f243b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68b90655-c224-43bf-985b-5ecfc8c2f964")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_SO1"
+		(layer "F.Cu")
+		(uuid "dc4144fb-4338-55d2-8fb5-d26627c9c68f")
+		(at 69.5 161.5)
+		(property "Reference" "PI_SO1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "f419913f-03e4-4042-a3d5-6c6f80d5a673")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5497f0f4-6683-47d3-8799-5d6d579ec421")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6c3f3189-88b7-400e-a0ff-d9302671758d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87f633dd-9da0-4a18-806b-57b91c766b73")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:MAIN_CB0"
+		(layer "F.Cu")
+		(uuid "e1786ce1-118c-5ba3-b37b-fcfa4d2bacc0")
+		(at 79.5 11.5)
+		(property "Reference" "MAIN_CB0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a028e3eb-f0c7-4150-909c-3069fa5186a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "1b147c5e-c5c3-4e64-85a5-7cc67acd4a41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5fd7538-5e1d-4cd1-b684-ef698752a016")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05825746-7792-4ded-a0fd-e6d5fa447e05")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff20.wrl"
+			(offset
+				(xyz 0 0 9.6)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_pi-mezzanine_HCW_P715_PS1"
+		(layer "F.Cu")
+		(uuid "e3ac9373-dac7-5595-bbb4-5c7355109a42")
+		(at 39.5 171.5)
+		(property "Reference" "PI_pi-mezzanine_HCW_P715_PS1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "edfac58e-a29e-4c37-b304-e07d18e9d05b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "557fc997-6ca3-47a7-b31a-e7cb8e667245")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d42dbfba-d69e-4996-8dff-b786a1325ce0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "749eaf83-a0fc-4047-82a0-c65e7463ba96")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../../pi-mezzanine/wrl/HCW_P715.wrl"
+			(offset
+				(xyz 0 0 26)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_GL1"
+		(layer "F.Cu")
+		(uuid "e7ac7869-166e-5f02-b104-48211b178b51")
+		(at 255 0)
+		(property "Reference" "SAF_GL1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "c4f0f7d7-f95f-4d71-9a00-b691237a9765")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "f2caf6a1-5ee8-4a8e-8c8f-8527ab234a48")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8836c12a-d3bf-430c-a2a0-2adbbdd62cb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b01f666b-fd8d-478c-b8e4-814857cc2d53")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_SC1"
+		(layer "F.Cu")
+		(uuid "ea5af780-47b1-59af-81a1-d49afe8372be")
+		(at 354.5 11.5)
+		(property "Reference" "SAF_SC1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "7ad06d36-aeb1-4256-96d6-3509139ca656")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "847b4d16-90e4-4133-816b-d7b6c375e9c4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "355c19d5-817c-4fd2-8e11-1c265b0e0e39")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20543fd2-1084-4053-9cab-a98aca25dfc5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:X2"
+		(layer "F.Cu")
+		(uuid "ebb4f894-cf29-557b-b09d-47402c7ed135")
+		(at 95 -118)
+		(property "Reference" "X2"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "da7f9cec-8445-4f88-ab12-cd7c8aef1d69")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ed823fac-c6d3-43ba-bad7-49a5fae76a9e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92c14084-4f2e-4782-91af-02b4392dd954")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "679b47dd-420b-4f54-8247-0364c8e880d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_vl53l1x.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:PI_SO0"
+		(layer "F.Cu")
+		(uuid "ec9aca36-e20c-5e88-8e0f-89ad8f3e638f")
+		(at 11.5 161.5)
+		(property "Reference" "PI_SO0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "bb4565c5-cba6-4300-90e5-acb7d9e8626b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "39d37484-70dc-4919-872a-9bde7ae95b41")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c470d01f-075e-46c4-b5d3-333f99cfb2a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "29057d77-5b19-48de-b789-8c0d20ae6bac")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:IMU2_SO3"
+		(layer "F.Cu")
+		(uuid "ecffbd4a-9e75-50a8-929b-59896e5bbf51")
+		(at 348 198)
+		(property "Reference" "IMU2_SO3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "67efd3e1-a355-49ba-9d01-0287bb42d9d6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "34fe30bb-0c63-4019-b43f-329841e31669")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1cf67d42-7c17-477d-bda4-0e047386664d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2be1705c-b068-4e66-a239-0c741793b1c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/standoff6.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_GL4"
+		(layer "F.Cu")
+		(uuid "edaa29ba-96fb-5e26-a8ff-83cfe2836ce1")
+		(at 330 0)
+		(property "Reference" "SAF_GL4"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "a7d6d066-833b-4e66-a7db-17fbc9c818d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5645c688-8966-4d67-9808-7c5cb6ec8d07")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02e507e4-c6c9-4b7b-bd41-39f9b45891ee")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "978d5a40-569c-4fe5-8b2c-99c8082534a1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S5"
+		(layer "F.Cu")
+		(uuid "ee5b5fd5-6c21-58b6-9e17-6f221a99f651")
+		(at 164 -55)
+		(property "Reference" "S5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "dd734f1c-6785-4dd5-90d2-658dd6e9d9b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "8959cfe0-4fd7-4f92-8eac-3f8ad18a4fb2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94afa20c-b28a-4fd7-993d-ef8e5820d982")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9af2dc77-077f-4ddc-bd20-38b7e2386765")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_acs758.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S9"
+		(layer "F.Cu")
+		(uuid "f0d2347c-c92a-51c4-bb1d-ecd6b3ffc4f4")
+		(at 276 -69)
+		(property "Reference" "S9"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "ea5c8646-0906-456f-b5da-5146fdd8dace")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ad01448a-37a8-4f84-b514-7d07e6ffa661")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10418226-ec98-4318-b05a-da82eac6e707")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89f90f6a-cc84-4d0e-99b0-96699007e2e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ntc.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R3"
+		(layer "F.Cu")
+		(uuid "f2178271-bd82-59cc-b65b-06a429401d49")
+		(at 450 65)
+		(property "Reference" "R3"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2718756b-f9ff-4403-8ece-5032294edfb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "102794e9-5ad4-4503-a8e4-170a752d65f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b303b41-6503-43d7-9c7f-c739884891f2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51eb8229-5447-4642-a7a3-b1ccd7867e75")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_ring.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:S7"
+		(layer "F.Cu")
+		(uuid "f346498e-7aa2-5b19-b0a8-edfb58edf1da")
+		(at 240 -69)
+		(property "Reference" "S7"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "0b980430-82af-4323-bac6-8f02daa61cfa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "acfd40bf-c2a9-49ed-89dd-c04d3362335c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "802cdca2-b977-4ce9-af37-8d0c730d000f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5857700-b2b0-4e2c-992f-0ca254878cc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_lj12a3.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:X0"
+		(layer "F.Cu")
+		(uuid "f7560818-07fc-57c5-b03a-1520ee33d48c")
+		(at 14 -118)
+		(property "Reference" "X0"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d0a46cc7-06a1-4c16-835a-1d6555afc03b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "5a2a30c2-ca96-4b93-8c01-7d647e812329")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8a36da3-498e-4e5a-bbcf-98242768449b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5cf9ecf8-0c49-47f6-a2af-6abecbd542c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_spark.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:SAF_GL5"
+		(layer "F.Cu")
+		(uuid "fbfcd854-bd9d-5df3-814e-e0148dae6184")
+		(at 355 0)
+		(property "Reference" "SAF_GL5"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "2284ea5c-13e1-4d0f-b229-cf9a8ba1a20c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "4642857d-5d36-4cb5-9ee2-63664d7c391d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d409e9f7-4068-4a05-9817-936cad20858f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89ca9acf-37a4-4391-bff6-57d1ef1064b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/gland.wrl"
+			(offset
+				(xyz 0 0 22)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:R7"
+		(layer "F.Cu")
+		(uuid "fc9969e9-5136-5314-aa43-92875e44f9c7")
+		(at 450 100)
+		(property "Reference" "R7"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "9636cf46-d8d3-4d9e-8e3c-84d122dc4d7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "301c42fe-8006-46a8-b3c8-6652d7ba5390")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "539e2407-ae12-445f-86b5-c98acbe23c9d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87141403-22c5-473d-b101-f8bc460b4cc0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_relay.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(footprint "moto-3d:O1"
+		(layer "F.Cu")
+		(uuid "ffb81b99-b909-58e3-9da3-9f713a077845")
+		(at 50 -190)
+		(property "Reference" "O1"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(hide yes)
+			(uuid "d415a1ef-7146-4c6f-a6e9-463c56b13349")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "99d16157-85cb-4d81-b94c-abc8c8c6f2b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c376f236-bff4-4bc1-9b93-0880b1e22cce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b865a40a-9358-4db2-9663-c98ec6e1f7a0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(attr board_only exclude_from_pos_files exclude_from_bom)
+		(duplicate_pad_numbers_are_jumpers no)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/../wrl/s_dt8.wrl"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 0.3937 0.3937 0.3937)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
+	(gr_rect
+		(start -110 -230)
+		(end 540 350)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "77f22b47-9e78-51bd-bc1f-523a9ffd5740")
+	)
+	(gr_text "DLC (J1962)"
+		(at -85 25 0)
+		(layer "F.SilkS")
+		(uuid "20582220-943b-5261-8f82-fa3f8ae3f37c")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Deutsch DT 2-pin (G1/G3/P1) [approx. model]"
+		(at 0 -212 0)
+		(layer "F.SilkS")
+		(uuid "4f56b68d-e850-5476-87fd-094b784bdc88")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Spark-lead pickup"
+		(at 4 -136 0)
+		(layer "F.SilkS")
+		(uuid "d305078d-24ee-5e28-a90c-619c248cb187")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "MAIN BOX: H743 + Board A + Board B"
+		(at 5 -4 0)
+		(layer "F.SilkS")
+		(uuid "f8746aa9-74a1-5bed-ad04-a98255e6a492")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Pi 5 BOX"
+		(at 5 146 0)
+		(layer "F.SilkS")
+		(uuid "5c56f92d-60fb-57ff-85e8-0a13b9f2e592")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "ADXL345 engine"
+		(at 8 -67 0)
+		(layer "F.SilkS")
+		(uuid "a747f1ab-9f26-520f-a4a5-a23ec708d013")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Deutsch DT 8-pin (G4) [approx. model]"
+		(at 36 -212 0)
+		(layer "F.SilkS")
+		(uuid "ab3dcdf9-f492-5475-a695-303e10962981")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "ADXL345 swingarm"
+		(at 36 -77 0)
+		(layer "F.SilkS")
+		(uuid "6962732a-2b21-5e29-b257-115fd94f615a")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Pi Camera 3"
+		(at 46 318 0)
+		(layer "F.SilkS")
+		(uuid "4bb1ffc2-6d08-5e8d-b533-32e2cca7b3ee")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "VL53L1X #1"
+		(at 50 -136 0)
+		(layer "F.SilkS")
+		(uuid "a71990d9-79b6-56cc-b884-7143328f6da1")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "K-type EGT probe"
+		(at 74 -67 0)
+		(layer "F.SilkS")
+		(uuid "faadee6a-f6f7-5eb0-9829-65003cb9f77b")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "VL53L1X #2"
+		(at 85 -136 0)
+		(layer "F.SilkS")
+		(uuid "ad9c1c11-093a-542e-9428-e5107bac8fce")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "snap-on ferrite (5-7 mm) [approx. model]"
+		(at 86 -212 0)
+		(layer "F.SilkS")
+		(uuid "6ee6d2d2-3f82-5f81-a347-cec333485c35")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "INMP441 engine mic"
+		(at 96 318 0)
+		(layer "F.SilkS")
+		(uuid "f22169e1-46c2-52fa-8b06-06ddb6fa4d63")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "MLX90614"
+		(at 106 -77 0)
+		(layer "F.SilkS")
+		(uuid "84c60c03-186e-5eed-8316-f81379c16b02")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "AS5600 + sprocket magnet"
+		(at 120 -136 0)
+		(layer "F.SilkS")
+		(uuid "4270e5c1-8ad7-5409-87d5-efaca8c10d32")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "oil / brake pressure (optional) [approx. model]"
+		(at 126 -212 0)
+		(layer "F.SilkS")
+		(uuid "e181d2ce-7273-5392-8f28-167a793f423a")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "BME280"
+		(at 128 -67 0)
+		(layer "F.SilkS")
+		(uuid "bf21a067-c22f-53a0-8382-aa498979009f")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "ACS758 battery current"
+		(at 158 -77 0)
+		(layer "F.SilkS")
+		(uuid "7a9d4031-831d-5b10-b964-58b0ff693e5d")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "EGT weld-in bung (M6)"
+		(at 188 -140 0)
+		(layer "F.SilkS")
+		(uuid "811dbff9-8f53-5cc0-ad93-a12ec13ade81")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "LJ12A3 front wheel"
+		(at 190 -67 0)
+		(layer "F.SilkS")
+		(uuid "c7c825b7-ce7c-5e90-9aef-6e976d4f0cac")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "suspension pot (Q-010, optional) [approx. model]"
+		(at 191 -212 0)
+		(layer "F.SilkS")
+		(uuid "9ec52785-9784-5938-9b7e-1952abd1bbe5")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "SAFETY BOX: G474 + C1-IO"
+		(at 205 -4 0)
+		(layer "F.SilkS")
+		(uuid "7fd9bc57-379b-53ad-a167-412e142b79db")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "C1-IMU BOX"
+		(at 205 146 0)
+		(layer "F.SilkS")
+		(uuid "64dd0eda-cdf7-5a53-b506-52903901bccd")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "LJ12A3 rear wheel"
+		(at 234 -91 0)
+		(layer "F.SilkS")
+		(uuid "0132236e-e176-5786-88d8-35a53028d01e")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Sump oil NTC (drain plug)"
+		(at 240 -136 0)
+		(layer "F.SilkS")
+		(uuid "5f4e9a66-d404-596c-8d60-3473165e0902")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "NTC 1"
+		(at 256 -67 0)
+		(layer "F.SilkS")
+		(uuid "9d0a3dcb-6bf1-5064-ac0e-ad4d32f0686e")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "NTC 2"
+		(at 270 -91 0)
+		(layer "F.SilkS")
+		(uuid "d435dbcb-e094-5bbb-ae43-e8d6195dc956")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "WS2812B strip (shift light, optional) [approx. model]"
+		(at 276 -212 0)
+		(layer "F.SilkS")
+		(uuid "1b60b661-08e1-592c-b6d1-3e27901d7499")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Radiator / hose NTC"
+		(at 280 -136 0)
+		(layer "F.SilkS")
+		(uuid "e5554fe7-7f00-5682-89fd-1dd53040d6b5")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "NTC 3"
+		(at 284 -67 0)
+		(layer "F.SilkS")
+		(uuid "a208b576-49ad-5fab-b1d0-7d223a80b3e0")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "C2 BOX"
+		(at 295 146 0)
+		(layer "F.SilkS")
+		(uuid "636833e5-9d8a-5649-ba96-959be476c860")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "TPMS front (BLE, no wire)"
+		(at 318 -140 0)
+		(layer "F.SilkS")
+		(uuid "94175887-df8e-5fa5-9de8-4674647d9c8c")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "CAN HAT (alternative to MCP2515) [approx. model]"
+		(at 346 -212 0)
+		(layer "F.SilkS")
+		(uuid "c7dc860c-91fc-58c8-a755-3207c0f7eeb0")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "TPMS rear (BLE, no wire)"
+		(at 353 -140 0)
+		(layer "F.SilkS")
+		(uuid "adf3a8d6-40b7-570b-9a07-79b4ce8423e4")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "radar L"
+		(at 386 29 0)
+		(layer "F.SilkS")
+		(uuid "9f7e9d4d-1a09-51b4-a577-bb4bea040d5e")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "radar R"
+		(at 386 59 0)
+		(layer "F.SilkS")
+		(uuid "fc68397f-8797-5bb1-83a3-0c8cf7119483")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "mirror LED"
+		(at 391 94 0)
+		(layer "F.SilkS")
+		(uuid "f340deb6-06fc-5b89-8786-3742804fd62d")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "indicator tap L"
+		(at 391 114 0)
+		(layer "F.SilkS")
+		(uuid "c3875e8e-651b-5f9f-a0b3-7cc895a95426")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "indicator tap R"
+		(at 391 132 0)
+		(layer "F.SilkS")
+		(uuid "d36dcc12-c2b4-5840-bd8d-b391252f3af7")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "Raspberry Pi AI HAT+ (optional) [approx. model]"
+		(at 426 -212 0)
+		(layer "F.SilkS")
+		(uuid "9af9def2-2b7b-511a-975c-06b57bd5219e")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "PN532 NFC"
+		(at 426 174 0)
+		(layer "F.SilkS")
+		(uuid "7bef7dc8-f7e6-5e1d-b496-2e143f71ce09")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "LED ring L"
+		(at 436 34 0)
+		(layer "F.SilkS")
+		(uuid "b99592db-4733-51e6-b5c2-562bc1bf42d1")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "LED ring R"
+		(at 436 79 0)
+		(layer "F.SilkS")
+		(uuid "c3c5fd83-7ddc-5a0a-a203-ad9e5bae0ddd")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "starter relay"
+		(at 436 114 0)
+		(layer "F.SilkS")
+		(uuid "183fb48f-dee1-531d-b986-b05ab44a7b02")
+		(effects
+			(font
+				(size 3.5 3.5)
+				(thickness 0.5)
+			)
+			(justify left)
+		)
+	)
+	(embedded_fonts no)
+)

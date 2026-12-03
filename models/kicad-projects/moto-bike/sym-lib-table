@@ -1,0 +1,9 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "moto-core")(type "KiCad")(uri "${KIPRJMOD}/../../kicad-lib/moto-core.kicad_sym")(options "")(descr ""))
+  (lib (name "moto-anomaly")(type "KiCad")(uri "${KIPRJMOD}/../../kicad-lib/moto-anomaly.kicad_sym")(options "")(descr ""))
+  (lib (name "moto-safety")(type "KiCad")(uri "${KIPRJMOD}/../../kicad-lib/moto-safety.kicad_sym")(options "")(descr ""))
+  (lib (name "moto-edge-hil")(type "KiCad")(uri "${KIPRJMOD}/../../kicad-lib/moto-edge-hil.kicad_sym")(options "")(descr ""))
+  (lib (name "moto-hud")(type "KiCad")(uri "${KIPRJMOD}/../../kicad-lib/moto-hud.kicad_sym")(options "")(descr ""))
+  (lib (name "moto-blocks")(type "KiCad")(uri "${KIPRJMOD}/moto-blocks.kicad_sym")(options "")(descr "signal-level blocks"))
+)
