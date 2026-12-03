@@ -1,0 +1,4085 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "0d8e66a3-70d3-5793-a35f-69ddad4ddfc5")
+	(paper "A2")
+	(title_block
+		(title "moto-bike S0 - System overview")
+		(date "2026-12-02")
+		(rev "0.1")
+		(comment 1 "Enclosures and cables of the whole platform (hardware-integration 3.4, G/P cable table)")
+		(comment 2 "Cable names G1..G6, P1, C1 as in hardware-integration.md (G7 = PTT, PROPOSAL); details on S1-S5")
+	)
+	(lib_symbols
+		(symbol "moto-blocks:SYS_BIKE_INPUTS"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BIKE"
+				(at 0 21.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SYS_BIKE_INPUTS"
+				(at 0 -21.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Signal-level block drawn from the pin plan proposal; not a physical part."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SYS_BIKE_INPUTS_0_1"
+				(rectangle
+					(start -28 19.05)
+					(end 28 -19.05)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYS_BIKE_INPUTS_1_1"
+				(pin passive line
+					(at 30.54 16.51 180)
+					(length 2.54)
+					(name "G1_+12V_IGN_(fused)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 13.97 180)
+					(length 2.54)
+					(name "G1_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 11.43 180)
+					(length 2.54)
+					(name "G2_DLC_VCAN_H"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 8.89 180)
+					(length 2.54)
+					(name "G2_DLC_VCAN_L"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 6.35 180)
+					(length 2.54)
+					(name "G2_DLC_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 3.81 180)
+					(length 2.54)
+					(name "G6f_ADXL_x2_SPI+CS"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 1.27 180)
+					(length 2.54)
+					(name "G6f_EGT_probe"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -1.27 180)
+					(length 2.54)
+					(name "G6f_NTC_x5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -3.81 180)
+					(length 2.54)
+					(name "G6f_ACS758_(starter_cable)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -6.35 180)
+					(length 2.54)
+					(name "G6f_LJ12A3_F+R"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -8.89 180)
+					(length 2.54)
+					(name "G6f_spark_clip"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -11.43 180)
+					(length 2.54)
+					(name "G6_12_V_taps_(not_before_Q-031)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -13.97 180)
+					(length 2.54)
+					(name "G7_PTT_button_(PROPOSAL)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "moto-blocks:SYS_BIKE_OUTPUTS"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BIKE"
+				(at 0 14.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SYS_BIKE_OUTPUTS"
+				(at 0 -14.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Signal-level block drawn from the pin plan proposal; not a physical part."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SYS_BIKE_OUTPUTS_0_1"
+				(rectangle
+					(start -28 12.7)
+					(end 28 -12.7)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYS_BIKE_OUTPUTS_1_1"
+				(pin passive line
+					(at -30.54 10.16 0)
+					(length 2.54)
+					(name "radar_L_UART+5V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 7.62 0)
+					(length 2.54)
+					(name "radar_R_UART+5V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 5.08 0)
+					(length 2.54)
+					(name "ring_L_DIN+5V_RING"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 2.54 0)
+					(length 2.54)
+					(name "ring_R_DIN+5V_RING"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 0 0)
+					(length 2.54)
+					(name "mirror_LED_L/R"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -2.54 0)
+					(length 2.54)
+					(name "IND_L_tap_(not_cut)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -5.08 0)
+					(length 2.54)
+					(name "IND_R_tap_(not_cut)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -7.62 0)
+					(length 2.54)
+					(name "starter_relay_coil_(+_hidden_bypass)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "moto-blocks:SYS_C1_IMU_BOX"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BOX3"
+				(at 0 8.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SYS_C1_IMU_BOX"
+				(at 0 -8.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Signal-level block drawn from the pin plan proposal; not a physical part."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SYS_C1_IMU_BOX_0_1"
+				(rectangle
+					(start -24 6.35)
+					(end 24 -6.35)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYS_C1_IMU_BOX_1_1"
+				(pin passive line
+					(at -26.54 3.81 0)
+					(length 2.54)
+					(name "G4_SPI_SAFETY_+_CS_+_INT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 1.27 0)
+					(length 2.54)
+					(name "G4_+12V_C1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 -1.27 0)
+					(length 2.54)
+					(name "G4_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "moto-blocks:SYS_C2_BOX"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BOX4"
+				(at 0 9.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SYS_C2_BOX"
+				(at 0 -9.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Signal-level block drawn from the pin plan proposal; not a physical part."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SYS_C2_BOX_0_1"
+				(rectangle
+					(start -24 7.62)
+					(end 24 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYS_C2_BOX_1_1"
+				(pin passive line
+					(at -26.54 5.08 0)
+					(length 2.54)
+					(name "G5_+12V_C2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 2.54 0)
+					(length 2.54)
+					(name "G5_I2C_M7_SDA"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 0 0)
+					(length 2.54)
+					(name "G5_I2C_M7_SCL"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 -2.54 0)
+					(length 2.54)
+					(name "G5_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "moto-blocks:SYS_MAIN_BOX"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BOX1"
+				(at 0 21.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SYS_MAIN_BOX"
+				(at 0 -21.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Signal-level block drawn from the pin plan proposal; not a physical part."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SYS_MAIN_BOX_0_1"
+				(rectangle
+					(start -28 19.05)
+					(end 28 -19.05)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYS_MAIN_BOX_1_1"
+				(pin passive line
+					(at -30.54 16.51 0)
+					(length 2.54)
+					(name "G1_+12V_IGN"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 13.97 0)
+					(length 2.54)
+					(name "G1_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 11.43 0)
+					(length 2.54)
+					(name "G2_VCAN_H"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 8.89 0)
+					(length 2.54)
+					(name "G2_VCAN_L"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 6.35 0)
+					(length 2.54)
+					(name "G2_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 3.81 0)
+					(length 2.54)
+					(name "G6f_ADXL"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 1.27 0)
+					(length 2.54)
+					(name "G6f_EGT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -1.27 0)
+					(length 2.54)
+					(name "G6f_NTC"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -3.81 0)
+					(length 2.54)
+					(name "G6f_ACS758"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -6.35 0)
+					(length 2.54)
+					(name "G6f_WHEEL"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -8.89 0)
+					(length 2.54)
+					(name "G6f_SPARK"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -11.43 0)
+					(length 2.54)
+					(name "G6_TAP"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 -13.97 0)
+					(length 2.54)
+					(name "G7_PTT_button_(PROPOSAL)"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 16.51 180)
+					(length 2.54)
+					(name "G3_PCAN_H"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 13.97 180)
+					(length 2.54)
+					(name "G3_PCAN_L"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 11.43 180)
+					(length 2.54)
+					(name "C1_+12V_C1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 8.89 180)
+					(length 2.54)
+					(name "C1_+5V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "17"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 6.35 180)
+					(length 2.54)
+					(name "C1_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "18"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 3.81 180)
+					(length 2.54)
+					(name "G5_+12V_C2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "19"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 1.27 180)
+					(length 2.54)
+					(name "G5_I2C_M7_SDA"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "20"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -1.27 180)
+					(length 2.54)
+					(name "G5_I2C_M7_SCL"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "21"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -3.81 180)
+					(length 2.54)
+					(name "G5_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "22"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -6.35 180)
+					(length 2.54)
+					(name "P1_+12V_PI"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "23"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -8.89 180)
+					(length 2.54)
+					(name "P1_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "24"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "moto-blocks:SYS_PI_BOX"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BOX5"
+				(at 0 9.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SYS_PI_BOX"
+				(at 0 -9.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Signal-level block drawn from the pin plan proposal; not a physical part."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SYS_PI_BOX_0_1"
+				(rectangle
+					(start -24 7.62)
+					(end 24 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYS_PI_BOX_1_1"
+				(pin passive line
+					(at -26.54 5.08 0)
+					(length 2.54)
+					(name "P1_+12V_PI"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 2.54 0)
+					(length 2.54)
+					(name "P1_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 0 0)
+					(length 2.54)
+					(name "G3_PCAN_H"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -26.54 -2.54 0)
+					(length 2.54)
+					(name "G3_PCAN_L"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "moto-blocks:SYS_SAFETY_BOX"
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BOX2"
+				(at 0 18.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "SYS_SAFETY_BOX"
+				(at 0 -18.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Signal-level block drawn from the pin plan proposal; not a physical part."
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "SYS_SAFETY_BOX_0_1"
+				(rectangle
+					(start -28 16.51)
+					(end 28 -16.51)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "SYS_SAFETY_BOX_1_1"
+				(pin passive line
+					(at -30.54 13.97 0)
+					(length 2.54)
+					(name "G3_PCAN_H"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 11.43 0)
+					(length 2.54)
+					(name "G3_PCAN_L"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 8.89 0)
+					(length 2.54)
+					(name "C1_+12V_C1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 6.35 0)
+					(length 2.54)
+					(name "C1_+5V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -30.54 3.81 0)
+					(length 2.54)
+					(name "C1_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 13.97 180)
+					(length 2.54)
+					(name "G4_SPI_SAFETY_+_CS_+_INT"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 11.43 180)
+					(length 2.54)
+					(name "G4_+12V_C1"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 8.89 180)
+					(length 2.54)
+					(name "G4_GND"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 6.35 180)
+					(length 2.54)
+					(name "radar_L_UART+5V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 3.81 180)
+					(length 2.54)
+					(name "radar_R_UART+5V"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 1.27 180)
+					(length 2.54)
+					(name "ring_L_DIN+5V_RING"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "11"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -1.27 180)
+					(length 2.54)
+					(name "ring_R_DIN+5V_RING"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "12"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -3.81 180)
+					(length 2.54)
+					(name "mirror_LED_L/R"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "13"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -6.35 180)
+					(length 2.54)
+					(name "IND_L_tap"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "14"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -8.89 180)
+					(length 2.54)
+					(name "IND_R_tap"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "15"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 30.54 -11.43 180)
+					(length 2.54)
+					(name "starter_relay_coil_circuit"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+					(number "16"
+						(effects
+							(font
+								(size 1 1)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "P1   Board A > Pi 5 box                 2: +12V_PI (own fuse), GND                                   22 AWG twisted                     Deutsch DT 2-pin                                     HCW-P715 inside the Pi box"
+		(exclude_from_sim no)
+		(at 12.7 348 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "48980f9a-375f-5b82-b4c3-7e8c64780a48")
+	)
+	(text "G7   handlebar PTT button > ESP32-S3 (conn node) 2: PTT_SW, GND (PROPOSAL)                                    22 AWG twisted pair                waterproof 2-pin (PROPOSAL)                          PROPOSAL: not in hardware-integration 3.4; NO contact to GND"
+		(exclude_from_sim no)
+		(at 12.7 343 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "566420cd-280f-566c-8107-6275eeeeea12")
+	)
+	(text "G1   bike harness > Board A             2: +12V_IGN, GND                                             22 AWG silicone, twisted           in-line blade fuse holder (<= ~15 cm from the tap); 5.0 mm screw terminal ground to the battery negative, never the chassis"
+		(exclude_from_sim no)
+		(at 12.7 308 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "5a99a63b-435a-5e86-9105-163c120d9850")
+	)
+	(text "One line = one cable group. Box contents: BOX1 = Nucleo-H743 + Board A + Board B (S1-S3), BOX2 = NUCLEO-G474RE + C1-IO (S4), BOX3 = C1-IMU, BOX4 = C2, BOX5 = Raspberry Pi 5 (S5)."
+		(exclude_from_sim no)
+		(at 12.7 17 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "68ff5b46-2384-5fe0-ac45-e55e8d37ff59")
+	)
+	(text "CABLE SCHEDULE (hardware-integration.md 3.4)"
+		(exclude_from_sim no)
+		(at 12.7 300 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "70955ea7-b047-5dbb-b6f9-61df83c6b9f6")
+	)
+	(text "G5   Board A > C2 box                   4-6: I2C_M7_SDA, SCL, +12V_C2 (or +3V3_C2), GND              LiYCY 4/6x0.22 shielded            Deutsch DT 4/6-pin                                   <= ~30 cm; longer: PCA9615"
+		(exclude_from_sim no)
+		(at 12.7 328 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "7a3de23d-5abf-5725-9835-eab68ffe4b56")
+	)
+	(text "G6f  Board B > chassis sensors          ADXL x2 (6 core each), EGT probe (2), NTC x3-5 (2 each), ACS758 (3), LJ12A3 x2 (3 each), spark clip (2) LiYCY 4/6x0.22 digital, twisted pairs analog Deutsch DT per sensor box                            >= 15 cm from coil / HT lead; ferrite before the gland"
+		(exclude_from_sim no)
+		(at 12.7 338 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "7d94bc53-56f9-59a7-86fe-d1e7b54e056c")
+	)
+	(text "G4   C1-IO > C1-IMU box                 8: SPI_SAFETY_SCK/MOSI/MISO, CS_IMU_SAFETY, IMU_INT_SAFETY, +12V_C1, GND, spare LiYCY 8x0.22 shielded              Deutsch DT 8-pin                                     <= ~30 cm; shield to GND at the main box only"
+		(exclude_from_sim no)
+		(at 12.7 323 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "b83973a2-c515-5c6c-aaeb-1deeda75531a")
+	)
+	(text "S0  SYSTEM OVERVIEW  (all boxes, cables and buses)"
+		(exclude_from_sim no)
+		(at 12.7 10.16 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ba5f05e8-c044-549e-b9e3-97f7ec261487")
+	)
+	(text "G2   DLC Y-cable > Board A (SN65 #1)    3: VCAN_H, VCAN_L, GND                                       FLRY-B twisted pair + GND          Honda DLC adapter > 3.81 mm pluggable                < 50 cm total stub, never terminated"
+		(exclude_from_sim no)
+		(at 12.7 313 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "d3c1a9a2-8945-529e-a2ab-b15174efd3e0")
+	)
+	(text "Not a wiring list: it only shows which cable group joins which enclosure. The connector types (Deutsch DT proposed), pin counts and core counts are in hardware-integration.md section 3.4."
+		(exclude_from_sim no)
+		(at 12.7 395 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "efa41372-0571-5a91-9549-76190fc6c4af")
+	)
+	(text "G6d  rear indicator feeds > C1-IO       2 each: IND_L / IND_R 12 V, return                           22 AWG                             harness tap connector (not a cut)                    PC817 input, R for >= 16 V, reverse diode"
+		(exclude_from_sim no)
+		(at 12.7 333 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "f1723122-45d6-5f89-a6ac-04390b1d48d0")
+	)
+	(text "G3   Board A (SN65 #2) > platform bus   2 (+GND): PCAN_H, PCAN_L                                     FLRY-B twisted pair                3.81 mm pluggable; Deutsch DT 2-pin at the wall      120 ohm only at both bus ends"
+		(exclude_from_sim no)
+		(at 12.7 318 0)
+		(effects
+			(font
+				(size 1.1 1.1)
+			)
+			(justify left top)
+		)
+		(uuid "fe3e883a-4a4f-5604-b37c-7daf0135d160")
+	)
+	(junction
+		(at 219.77 45.72)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4e4e9802-2650-5ea2-9b01-cb502429e0c6")
+	)
+	(junction
+		(at 219.77 43.18)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c2df6200-b3be-570f-bc81-b03585f466dd")
+	)
+	(wire
+		(pts
+			(xy 90.23 71.12) (xy 101.66 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "091bc590-35f9-5c3b-8b02-12975dde6d71")
+	)
+	(wire
+		(pts
+			(xy 219.77 63.5) (xy 233.74 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c4e9892-e5b0-5675-ad59-edece7bdec1c")
+	)
+	(wire
+		(pts
+			(xy 368.36 190.5) (xy 302.39 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0c609e12-b22a-59ab-83e0-c443e4403891")
+	)
+	(wire
+		(pts
+			(xy 90.23 55.88) (xy 109.28 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ed5d025-2650-55af-9ef7-62f81cf2123f")
+	)
+	(wire
+		(pts
+			(xy 365.82 67.31) (xy 448.25 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10b12c85-ed79-52ce-b858-0df8fe93716d")
+	)
+	(wire
+		(pts
+			(xy 375.98 58.42) (xy 375.98 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11dbd7db-3ba5-5ae1-940c-fd6837c8c390")
+	)
+	(wire
+		(pts
+			(xy 365.82 48.26) (xy 365.82 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12137a48-8b98-5dca-bb36-7c543eaf9e41")
+	)
+	(wire
+		(pts
+			(xy 359.47 45.72) (xy 386.14 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12286330-22e6-5b08-b644-a3fac44ace59")
+	)
+	(wire
+		(pts
+			(xy 104.2 73.66) (xy 158.69 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1296b7e0-24df-551b-9ffd-cd406749cf1f")
+	)
+	(wire
+		(pts
+			(xy 241.36 43.18) (xy 241.36 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12c707a8-443d-551d-8699-129e133fc8f2")
+	)
+	(wire
+		(pts
+			(xy 246.44 55.88) (xy 298.39 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1705801e-f250-5ae9-a02b-ba0784bb819f")
+	)
+	(wire
+		(pts
+			(xy 219.77 55.88) (xy 226.12 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1833afdc-941c-580e-8ded-aad68806a3d5")
+	)
+	(wire
+		(pts
+			(xy 90.23 43.18) (xy 96.58 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19039c8b-7242-59b2-8871-696b5c34c9f2")
+	)
+	(wire
+		(pts
+			(xy 243.9 53.34) (xy 298.39 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1907a2b7-4831-50d7-84da-2b1c6a4b4396")
+	)
+	(wire
+		(pts
+			(xy 236.28 45.72) (xy 298.39 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1988d3af-1910-5150-9bc5-0cd7d147d38d")
+	)
+	(wire
+		(pts
+			(xy 104.2 50.8) (xy 158.69 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "19d44baa-3c18-5a00-826f-f38d7c48ac14")
+	)
+	(wire
+		(pts
+			(xy 365.82 71.12) (xy 365.82 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1b9b2d57-04d9-58d9-846f-fae151521f83")
+	)
+	(wire
+		(pts
+			(xy 99.12 68.58) (xy 158.69 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "20d24aa7-53ea-55de-87cf-c746a6606155")
+	)
+	(wire
+		(pts
+			(xy 378.52 60.96) (xy 378.52 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f6663f2-d49a-528d-b03d-ee297f2e4f53")
+	)
+	(wire
+		(pts
+			(xy 383.6 62.23) (xy 448.25 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3216447e-ade8-5d54-9101-75f615ac96f3")
+	)
+	(wire
+		(pts
+			(xy 238.82 48.26) (xy 298.39 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32668d09-4e9f-5d36-a51a-b583ca9a191b")
+	)
+	(wire
+		(pts
+			(xy 359.47 55.88) (xy 373.44 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "34c3a19f-ed5e-57c0-8b59-151a5f8e1ad4")
+	)
+	(wire
+		(pts
+			(xy 373.44 52.07) (xy 448.25 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "45ebdedf-8d67-5290-a8e2-d8980ba194a0")
+	)
+	(wire
+		(pts
+			(xy 90.23 53.34) (xy 106.74 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4ae53e48-13d6-55f8-922b-d30221023b25")
+	)
+	(wire
+		(pts
+			(xy 90.23 63.5) (xy 116.9 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b43f5d5-7b78-5dfd-aad6-ce33a5dbd83c")
+	)
+	(wire
+		(pts
+			(xy 219.77 43.18) (xy 241.36 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c9d038f-a598-55d2-8a9c-e291ac6b6b16")
+	)
+	(wire
+		(pts
+			(xy 373.44 55.88) (xy 373.44 52.07)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "509a9684-5b93-52c7-8388-cdb4ce3ddd9c")
+	)
+	(wire
+		(pts
+			(xy 219.77 66.04) (xy 236.28 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5a7291cd-ee62-5253-bdcc-1f2c64b2057b")
+	)
+	(wire
+		(pts
+			(xy 219.77 60.96) (xy 231.2 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b0f0651-30b4-542e-bb6f-04bed74c2c9d")
+	)
+	(wire
+		(pts
+			(xy 219.77 68.58) (xy 238.82 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5bec84ce-1d2b-544e-a8ba-bd11427c2063")
+	)
+	(wire
+		(pts
+			(xy 228.66 186.69) (xy 162.69 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d7d6bd5-51b8-5766-b4b6-6f1bcf700651")
+	)
+	(wire
+		(pts
+			(xy 90.23 68.58) (xy 99.12 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e3a5b35-e507-5434-af01-88594e53b23d")
+	)
+	(wire
+		(pts
+			(xy 219.77 50.8) (xy 243.9 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f4fecf0-92a1-5a36-9c46-4cd43511bee1")
+	)
+	(wire
+		(pts
+			(xy 243.9 50.8) (xy 243.9 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f6df58b-2aa1-5a4f-b49f-75302a353507")
+	)
+	(wire
+		(pts
+			(xy 370.9 53.34) (xy 370.9 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60dbed3d-36b9-5b56-840e-a306c98bd450")
+	)
+	(wire
+		(pts
+			(xy 359.47 58.42) (xy 375.98 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "667d788c-3104-528b-987b-2615c4b89008")
+	)
+	(wire
+		(pts
+			(xy 90.23 66.04) (xy 96.58 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "68289fc6-aef6-59cc-89fd-d1dfb5380be5")
+	)
+	(wire
+		(pts
+			(xy 359.47 71.12) (xy 365.82 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6df18564-033c-5949-8d78-d5be27e4892f")
+	)
+	(wire
+		(pts
+			(xy 219.77 45.72) (xy 238.82 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "729ca541-7769-5070-b29e-e0e2fb2403d5")
+	)
+	(wire
+		(pts
+			(xy 359.47 66.04) (xy 383.6 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7572dd71-50ba-53f6-ba72-b3ba8147afd3")
+	)
+	(wire
+		(pts
+			(xy 375.98 54.61) (xy 448.25 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75ca1fcb-7882-5738-9746-b93d65edaf94")
+	)
+	(wire
+		(pts
+			(xy 101.66 48.26) (xy 158.69 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75cb2a8d-a733-5e51-94f9-f3571133e43b")
+	)
+	(wire
+		(pts
+			(xy 219.77 45.72) (xy 243.9 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75ef576d-cd98-5dee-a24e-6c218cd4ab99")
+	)
+	(wire
+		(pts
+			(xy 96.58 66.04) (xy 158.69 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77edbb67-a051-51aa-8464-9c233221d061")
+	)
+	(wire
+		(pts
+			(xy 381.06 59.69) (xy 448.25 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "77f6f682-ca39-555a-a57f-f10e79c6f1b6")
+	)
+	(wire
+		(pts
+			(xy 90.23 58.42) (xy 111.82 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7883abbf-8a71-57ad-9a48-c70cbccf8885")
+	)
+	(wire
+		(pts
+			(xy 238.82 45.72) (xy 238.82 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7a0d2d80-daa9-5753-ac48-e227536448ae")
+	)
+	(wire
+		(pts
+			(xy 243.9 261.62) (xy 162.69 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7b0f4f6e-80f1-5206-86ed-94ca4e42e99c")
+	)
+	(wire
+		(pts
+			(xy 116.9 63.5) (xy 158.69 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d3cfc11-008e-5175-a74d-be7916e4299d")
+	)
+	(wire
+		(pts
+			(xy 246.44 53.34) (xy 246.44 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "856e1d7d-a14d-51a9-850a-8b5793ac8d44")
+	)
+	(wire
+		(pts
+			(xy 109.28 55.88) (xy 158.69 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8695379d-a1f6-5ba6-8d26-d3c04a5181f5")
+	)
+	(wire
+		(pts
+			(xy 236.28 254) (xy 162.69 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8a49c735-7976-56cb-80a4-024eb5758244")
+	)
+	(wire
+		(pts
+			(xy 241.36 50.8) (xy 298.39 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91bdce94-bd5d-53c4-b581-13a26ac2af54")
+	)
+	(wire
+		(pts
+			(xy 231.2 60.96) (xy 231.2 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91da41bf-5aa2-533e-a500-6a7cd4e786a6")
+	)
+	(wire
+		(pts
+			(xy 359.47 60.96) (xy 378.52 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97553a3a-8a13-5044-b8db-47466e62ccb5")
+	)
+	(wire
+		(pts
+			(xy 236.28 43.18) (xy 236.28 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "98798040-25fa-5153-a50a-eafd2e3389bf")
+	)
+	(wire
+		(pts
+			(xy 111.82 58.42) (xy 158.69 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99edbea5-a24c-596e-92c7-58c245bf3f4b")
+	)
+	(wire
+		(pts
+			(xy 219.77 58.42) (xy 228.66 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dc8a7b9-0d11-52f7-b964-42c8f4529c7a")
+	)
+	(wire
+		(pts
+			(xy 386.14 64.77) (xy 448.25 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e449527-fb2c-5150-b9fb-8bc7cfaa03c4")
+	)
+	(wire
+		(pts
+			(xy 226.12 184.15) (xy 162.69 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a66d1065-1f18-5602-8031-2bb886cee667")
+	)
+	(wire
+		(pts
+			(xy 238.82 68.58) (xy 238.82 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a86dc42d-a0c0-5e01-933f-e4254e33e74e")
+	)
+	(wire
+		(pts
+			(xy 90.23 60.96) (xy 114.36 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a98096b3-bb29-5f15-b114-32d1a97dd948")
+	)
+	(wire
+		(pts
+			(xy 233.74 191.77) (xy 162.69 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b08ca00c-7088-5a78-b9a6-d98f0323f7e8")
+	)
+	(wire
+		(pts
+			(xy 228.66 58.42) (xy 228.66 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1105ca3-00b7-5f73-89e5-6ebbd353a835")
+	)
+	(wire
+		(pts
+			(xy 359.47 50.8) (xy 368.36 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b24f522f-7178-5896-a9c8-e6f3d7086ff6")
+	)
+	(wire
+		(pts
+			(xy 368.36 50.8) (xy 368.36 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b43d844f-61c9-5cde-9d50-f9148bb4609b")
+	)
+	(wire
+		(pts
+			(xy 370.9 49.53) (xy 448.25 49.53)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b8228baa-4a15-58a3-ae43-489f8497906b")
+	)
+	(wire
+		(pts
+			(xy 106.74 53.34) (xy 158.69 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbb86e5d-eee1-52e2-a1fe-034e55d34d24")
+	)
+	(wire
+		(pts
+			(xy 241.36 48.26) (xy 241.36 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcb919fb-1fff-5462-8577-375ecfeae507")
+	)
+	(wire
+		(pts
+			(xy 219.77 53.34) (xy 246.44 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "be8c8237-433d-5614-9b96-d0648d2fabb3")
+	)
+	(wire
+		(pts
+			(xy 381.06 63.5) (xy 381.06 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c1533be1-ae29-51b8-8a60-66a87cad5bf1")
+	)
+	(wire
+		(pts
+			(xy 241.36 259.08) (xy 162.69 259.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2c9fc3b-64e7-5574-8d0b-d88c534cdc5c")
+	)
+	(wire
+		(pts
+			(xy 233.74 63.5) (xy 233.74 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c57395e6-332b-5176-b133-12251c075b36")
+	)
+	(wire
+		(pts
+			(xy 378.52 57.15) (xy 448.25 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca0891fa-ad88-5d14-82ca-ff54570baea3")
+	)
+	(wire
+		(pts
+			(xy 365.82 187.96) (xy 302.39 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cffe0699-b184-5d8d-aea4-7369b5bfa1bc")
+	)
+	(wire
+		(pts
+			(xy 386.14 45.72) (xy 386.14 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d94a1684-275a-5f9f-9780-84387bafa6e3")
+	)
+	(wire
+		(pts
+			(xy 219.77 43.18) (xy 236.28 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dae2c5ad-de2d-5bf3-aad1-862004ec54a1")
+	)
+	(wire
+		(pts
+			(xy 90.23 50.8) (xy 104.2 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dc664d76-c0e8-5bfd-8c74-5baa860a413e")
+	)
+	(wire
+		(pts
+			(xy 383.6 66.04) (xy 383.6 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd0f1692-fb24-5eda-8f21-159b7380d11b")
+	)
+	(wire
+		(pts
+			(xy 386.14 68.58) (xy 386.14 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df2c18ad-1b93-5e8b-93b3-d437baede0d5")
+	)
+	(wire
+		(pts
+			(xy 114.36 60.96) (xy 158.69 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e3f3280f-d0a2-5dd4-be48-3fadb7f38828")
+	)
+	(wire
+		(pts
+			(xy 231.2 189.23) (xy 162.69 189.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e486c0ef-7989-5358-b7bc-9e07748f57ad")
+	)
+	(wire
+		(pts
+			(xy 359.47 48.26) (xy 365.82 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6048e97-c2ff-5daf-8278-d5eb96f11927")
+	)
+	(wire
+		(pts
+			(xy 236.28 66.04) (xy 236.28 254)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e626fc55-655b-5463-a706-d8e41af99b00")
+	)
+	(wire
+		(pts
+			(xy 238.82 256.54) (xy 162.69 256.54)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e99974f1-f113-52dd-b281-c66c5781376c")
+	)
+	(wire
+		(pts
+			(xy 90.23 73.66) (xy 104.2 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec373c24-3d53-5fb9-aff9-96bc54eee0b4")
+	)
+	(wire
+		(pts
+			(xy 101.66 71.12) (xy 158.69 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecbd8bb2-62dc-5a27-8943-7a8929c6740c")
+	)
+	(wire
+		(pts
+			(xy 226.12 55.88) (xy 226.12 184.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed0d2288-2303-5be2-8ed5-b87146a32e62")
+	)
+	(wire
+		(pts
+			(xy 386.14 185.42) (xy 302.39 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ed858ea0-00f2-5031-8165-7daa2345bd11")
+	)
+	(wire
+		(pts
+			(xy 359.47 63.5) (xy 381.06 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef18d557-5d29-59b0-8bec-8864286e0df0")
+	)
+	(wire
+		(pts
+			(xy 99.12 45.72) (xy 158.69 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0371de3-3356-5353-9522-25effa1ec9de")
+	)
+	(wire
+		(pts
+			(xy 359.47 53.34) (xy 370.9 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f23eb08f-b109-5893-a287-8e086d2c6c6c")
+	)
+	(wire
+		(pts
+			(xy 359.47 68.58) (xy 386.14 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f36ef755-d921-5e54-b1ca-0b2e04f3564d")
+	)
+	(wire
+		(pts
+			(xy 90.23 45.72) (xy 99.12 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7e2eb95-1f75-56a2-82dc-3321fb91a0f3")
+	)
+	(wire
+		(pts
+			(xy 90.23 48.26) (xy 101.66 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f84b6693-6da6-565f-9075-359530a8c9df")
+	)
+	(wire
+		(pts
+			(xy 243.9 45.72) (xy 243.9 261.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f984026c-6dfc-5c89-8520-def81f315d00")
+	)
+	(wire
+		(pts
+			(xy 96.58 43.18) (xy 158.69 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f9a7da91-7fbb-5f04-a20c-92e9666531ea")
+	)
+	(wire
+		(pts
+			(xy 219.77 48.26) (xy 241.36 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff00719f-3b19-50dd-8720-46e10e8ef9ab")
+	)
+	(label "DLC VCAN_H"
+		(at 91.23 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "0342e88c-1564-5272-974c-28abd0a46713")
+	)
+	(label "+5V"
+		(at 220.77 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "11548b38-c9b1-51e4-bf53-2f6c1b3d1154")
+	)
+	(label "IND_R tap"
+		(at 360.47 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "13784135-8183-5417-bd09-dc05f75a8986")
+	)
+	(label "PCAN_H"
+		(at 220.77 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16b80937-351b-5518-aa71-7169feffeafe")
+	)
+	(label "PCAN_H"
+		(at 220.77 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "16b80937-351b-5518-aa71-7169feffeaff")
+	)
+	(label "IND_L tap"
+		(at 360.47 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20da52e7-088a-50a2-bf35-c89960505567")
+	)
+	(label "DLC VCAN_L"
+		(at 91.23 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "2c41bfb3-2eb2-5721-af4c-408089700fb6")
+	)
+	(label "+12V_IGN (fused)"
+		(at 91.23 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "33c6e038-6e0d-5c59-a53e-9bf81f9381cc")
+	)
+	(label "+12V_C1"
+		(at 220.77 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3469750f-d2c1-539b-95e0-a7c7cb777ab0")
+	)
+	(label "EGT probe"
+		(at 91.23 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "38225406-eb0b-53d6-8eaf-777c12570381")
+	)
+	(label "radar L UART+5V"
+		(at 360.47 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d97abb3-c388-5e06-83ef-a44e85dbf46f")
+	)
+	(label "ring R DIN+5V_RING"
+		(at 360.47 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "40c7847b-74d6-5b15-8311-5635f49a3057")
+	)
+	(label "12 V taps (not before Q-031)"
+		(at 91.23 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4a851c45-6f60-5391-97ef-dae62483822e")
+	)
+	(label "ring L DIN+5V_RING"
+		(at 360.47 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4b81aecf-4fbd-582d-9ab1-3ee94e297028")
+	)
+	(label "starter relay coil circuit"
+		(at 360.47 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "53ac5b58-0116-5ee7-b8fc-3afe2a4602ac")
+	)
+	(label "mirror LED L/R"
+		(at 360.47 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5d36c95a-efd5-5f59-8f16-5e6aa6be0e0a")
+	)
+	(label "GND"
+		(at 220.77 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "636bc3cd-c88b-5e2b-ae5a-d98fcf0a7d07")
+	)
+	(label "GND"
+		(at 220.77 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "651f9797-a283-5d35-8f9d-cc8f8e840c2b")
+	)
+	(label "spark clip"
+		(at 91.23 68.58 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66baa517-c8ea-5812-a74b-721de91bb4c8")
+	)
+	(label "+12V_PI"
+		(at 220.77 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6853a8a0-4841-556b-88c9-4ba941939a2b")
+	)
+	(label "PTT button (PROPOSAL)"
+		(at 91.23 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6b8f5975-a854-5419-898c-4f07f26b4984")
+	)
+	(label "I2C_M7_SDA"
+		(at 220.77 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6dabeb81-58a6-5984-af7a-c1e35360e588")
+	)
+	(label "LJ12A3 F+R"
+		(at 91.23 66.04 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7ea3ca38-b872-5862-9897-2e50bed2ed57")
+	)
+	(label "SPI_SAFETY + CS + INT"
+		(at 360.47 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8cd8f38d-3c59-5db7-a523-2f8961037a8c")
+	)
+	(label "radar R UART+5V"
+		(at 360.47 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "90697b09-0626-5f63-973f-296c76540233")
+	)
+	(label "DLC GND"
+		(at 91.23 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "911ea251-f19a-504d-8ddb-54f6017329ca")
+	)
+	(label "GND"
+		(at 220.77 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9198767e-9502-5d6c-9f4e-bf1c23b193b6")
+	)
+	(label "+12V_C2"
+		(at 220.77 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "986dc78c-544c-5aa6-99d8-b5f7f120b0b7")
+	)
+	(label "GND"
+		(at 360.47 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "b37a5a1a-ff54-587f-8487-0c39426dad1b")
+	)
+	(label "PCAN_L"
+		(at 220.77 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba705b9a-c9b0-5501-8907-2c31705adf38")
+	)
+	(label "PCAN_L"
+		(at 220.77 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ba705b9a-c9b0-5501-8907-2c31705adf39")
+	)
+	(label "+12V_C1"
+		(at 360.47 48.26 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c108d9df-9bc8-5bd8-ae79-1544eed63153")
+	)
+	(label "GND"
+		(at 91.23 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c89781c6-da1f-5b5f-bd8b-c44ce24fff89")
+	)
+	(label "NTC x5"
+		(at 91.23 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ccd9c6d3-4b78-501d-baa3-903292fc5dee")
+	)
+	(label "I2C_M7_SCL"
+		(at 220.77 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e0f1dbab-b0bc-53aa-9bae-662633c237d7")
+	)
+	(label "ACS758 (starter cable)"
+		(at 91.23 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "ef9366fa-e3d4-5c80-b624-83d323cc37fb")
+	)
+	(label "ADXL x2 SPI+CS"
+		(at 91.23 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8c5c8b1-1368-5cc8-8aeb-9cbfc02c5fec")
+	)
+	(symbol
+		(lib_id "moto-blocks:SYS_SAFETY_BOX")
+		(at 328.93 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "34c7791d-fb3b-5b78-bce2-6415bfeed08c")
+		(property "Reference" "BOX2"
+			(at 331.53 58.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SAFETY BOX (G474 + C1-IO)"
+			(at 331.53 61.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 328.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 328.93 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 328.93 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a73be66-a124-54c3-9fbb-2ca66078205f")
+		)
+		(pin "10"
+			(uuid "839ff107-147e-5f5c-af93-38fa3c5c23ce")
+		)
+		(pin "11"
+			(uuid "da29543e-d690-59f7-909c-33f73b690e13")
+		)
+		(pin "12"
+			(uuid "a7e24eca-493a-5247-861f-c4fbaa405df7")
+		)
+		(pin "13"
+			(uuid "38398293-9074-5aac-aa52-acb9577f9e8b")
+		)
+		(pin "14"
+			(uuid "b7cdfc69-00d6-5ffa-90d7-34721d71dcfc")
+		)
+		(pin "15"
+			(uuid "edd5dbf7-be6d-5576-b4ad-d22ea7e50c72")
+		)
+		(pin "16"
+			(uuid "676f132c-4974-5b2d-a3e5-4328bf9aafed")
+		)
+		(pin "2"
+			(uuid "b8d15b52-c30f-53b2-9055-0bb1fecd540c")
+		)
+		(pin "3"
+			(uuid "998ea8a1-d452-5b8a-b7b6-145b5cfe2433")
+		)
+		(pin "4"
+			(uuid "4e26682b-f77b-55a7-95f4-d139dc349e91")
+		)
+		(pin "5"
+			(uuid "7d6942fa-a792-5b61-8230-dd73ebb702cc")
+		)
+		(pin "6"
+			(uuid "4ea3847e-fe69-518f-a581-d84f7941f2b9")
+		)
+		(pin "7"
+			(uuid "2606ccdd-58c6-5624-b4f0-09a5d0f773eb")
+		)
+		(pin "8"
+			(uuid "a45ee644-a20c-52a5-86b6-1a53ddc2c0a2")
+		)
+		(pin "9"
+			(uuid "443a1172-5f90-5577-b576-14cf873714ab")
+		)
+		(instances
+			(project "moto-bike"
+				(path "/d1ecf1c5-b472-58d1-85f3-f37a22695706/0d8e66a3-70d3-5793-a35f-69ddad4ddfc5"
+					(reference "BOX2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "moto-blocks:SYS_MAIN_BOX")
+		(at 189.23 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3d5ebd32-15f2-564d-9ff2-103d76f4194e")
+		(property "Reference" "BOX1"
+			(at 191.83 58.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "MAIN BOX (H743 + Board A + Board B)"
+			(at 191.83 61.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "270ccd48-ece7-5c73-8dad-4cfe06e6ee90")
+		)
+		(pin "10"
+			(uuid "010cd1d7-3116-51a3-b138-b4c43c597fa7")
+		)
+		(pin "11"
+			(uuid "ecb77cae-af16-5d12-8597-9c4af284d18a")
+		)
+		(pin "12"
+			(uuid "6ec9cc04-cce1-58de-b2a0-a2c22c4a9757")
+		)
+		(pin "13"
+			(uuid "a49adf7c-47f0-503d-98df-70f23b0059bd")
+		)
+		(pin "14"
+			(uuid "24b9d249-29b4-5802-b792-0ca41b2fbab9")
+		)
+		(pin "15"
+			(uuid "9b81ad91-12c4-5385-9597-4f487eababfe")
+		)
+		(pin "16"
+			(uuid "268b1a26-fd31-510b-9e78-fc87c481261b")
+		)
+		(pin "17"
+			(uuid "9dc43e26-1148-5044-b229-d064ebdcb052")
+		)
+		(pin "18"
+			(uuid "9bc6f7c7-c2c4-54a5-b725-e1b162430372")
+		)
+		(pin "19"
+			(uuid "6dd968c4-6413-5aec-9057-d378b53c27a6")
+		)
+		(pin "2"
+			(uuid "f49b6119-f48c-5554-8215-bd039a7d14e8")
+		)
+		(pin "20"
+			(uuid "aab05eb6-8b85-591d-b306-6090b4720135")
+		)
+		(pin "21"
+			(uuid "b61ae079-1330-5a64-921b-994e1ddf8430")
+		)
+		(pin "22"
+			(uuid "7ce5c7ac-cdb7-5182-a917-515ce91c75dc")
+		)
+		(pin "23"
+			(uuid "02616864-8ec7-55e1-9b4f-705b86fffae3")
+		)
+		(pin "24"
+			(uuid "4dae18c6-6f9b-5690-9642-56025d613408")
+		)
+		(pin "3"
+			(uuid "4f67e75e-d3c8-58a6-8227-1a7bddfd32d5")
+		)
+		(pin "4"
+			(uuid "69530e62-4d38-5315-bebc-47da46699b18")
+		)
+		(pin "5"
+			(uuid "6be90f75-586e-5b8a-ac3f-a93b8b1b3d6a")
+		)
+		(pin "6"
+			(uuid "8e61d577-fada-58dd-bb1a-a15f051ae8ee")
+		)
+		(pin "7"
+			(uuid "83f7a86b-cf9b-572c-bcac-7258e62e41ca")
+		)
+		(pin "8"
+			(uuid "2404246a-f26b-5ed3-a0a6-27b9e2964c71")
+		)
+		(pin "9"
+			(uuid "cbc9ff4d-ca75-5044-8eee-208cd2f210ca")
+		)
+		(instances
+			(project "moto-bike"
+				(path "/d1ecf1c5-b472-58d1-85f3-f37a22695706/0d8e66a3-70d3-5793-a35f-69ddad4ddfc5"
+					(reference "BOX1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "moto-blocks:SYS_BIKE_INPUTS")
+		(at 59.69 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "90e868af-76a1-5060-90cf-0fdfa6fdba5c")
+		(property "Reference" "BIKE1"
+			(at 62.29 58.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BIKE: sensors, DLC, battery/ignition"
+			(at 62.29 61.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 59.69 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 59.69 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 59.69 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "baa40178-3a8e-5b5c-9d7d-c874c85f92f3")
+		)
+		(pin "10"
+			(uuid "6a0c39de-3989-5c02-bb50-3d02eba504b2")
+		)
+		(pin "11"
+			(uuid "f53c505a-9787-5ab5-b8c6-ebe20007fe63")
+		)
+		(pin "12"
+			(uuid "1c5d45f3-983e-5102-a66c-6dc4c2c5a6f9")
+		)
+		(pin "13"
+			(uuid "ba4647b2-5405-5f27-ad64-c6d33a5feb86")
+		)
+		(pin "2"
+			(uuid "9957084a-0245-57b4-beb7-4cd995def341")
+		)
+		(pin "3"
+			(uuid "34bf18ab-a479-53bc-a7d3-0ce3bd3b83a6")
+		)
+		(pin "4"
+			(uuid "14747ff1-cae2-52c6-9395-f9bb8f133a1a")
+		)
+		(pin "5"
+			(uuid "8fdf4129-edf0-551c-85fd-8738f7163e2b")
+		)
+		(pin "6"
+			(uuid "bb073478-a85d-52ed-897c-3a9d2cbeb280")
+		)
+		(pin "7"
+			(uuid "17127a7f-425e-5b7b-a174-c954207e4f8f")
+		)
+		(pin "8"
+			(uuid "a3e7684c-6864-5745-99e9-9993ac82c9ab")
+		)
+		(pin "9"
+			(uuid "54dab146-4984-59a3-ac0a-67edc33574ea")
+		)
+		(instances
+			(project "moto-bike"
+				(path "/d1ecf1c5-b472-58d1-85f3-f37a22695706/0d8e66a3-70d3-5793-a35f-69ddad4ddfc5"
+					(reference "BIKE1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "moto-blocks:SYS_C2_BOX")
+		(at 189.23 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "98375b6b-4019-5983-b43f-ca426fa6fab8")
+		(property "Reference" "BOX4"
+			(at 191.83 187.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C2 BOX (frame, near centre of mass)"
+			(at 191.83 190.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "81226f3d-fc16-580d-ab9e-2127cb86400c")
+		)
+		(pin "2"
+			(uuid "7d540f19-4c4f-5f09-81cf-a50e4cb2b3ca")
+		)
+		(pin "3"
+			(uuid "c2e2d142-175c-5a19-b120-1438b1308e5e")
+		)
+		(pin "4"
+			(uuid "2e6c7a79-97d7-5e01-a1dc-1c4dbf86c30a")
+		)
+		(instances
+			(project "moto-bike"
+				(path "/d1ecf1c5-b472-58d1-85f3-f37a22695706/0d8e66a3-70d3-5793-a35f-69ddad4ddfc5"
+					(reference "BOX4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "moto-blocks:SYS_C1_IMU_BOX")
+		(at 328.93 189.23 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "be15fd8f-78ee-5810-8b4c-1a5a982f3bcd")
+		(property "Reference" "BOX3"
+			(at 331.53 187.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C1-IMU BOX (frame, near centre of mass)"
+			(at 331.53 190.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 328.93 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 328.93 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 328.93 189.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34bea7be-29d3-502d-83c1-d378d58ea8e0")
+		)
+		(pin "2"
+			(uuid "bc274f76-2f0f-5e75-a19d-8efc8dc65a82")
+		)
+		(pin "3"
+			(uuid "274c7a92-bc06-5beb-9746-6108ea115c20")
+		)
+		(instances
+			(project "moto-bike"
+				(path "/d1ecf1c5-b472-58d1-85f3-f37a22695706/0d8e66a3-70d3-5793-a35f-69ddad4ddfc5"
+					(reference "BOX3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "moto-blocks:SYS_PI_BOX")
+		(at 189.23 259.08 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "e2c0a7c6-ae56-50a8-8fc8-706efe654f32")
+		(property "Reference" "BOX5"
+			(at 191.83 257.68 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Pi 5 BOX"
+			(at 191.83 260.48 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 189.23 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 189.23 259.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 189.23 259.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6eae3ba8-f2e2-5c5a-85f8-7fa0b341a81c")
+		)
+		(pin "2"
+			(uuid "3a15d9f1-f359-55c7-9b98-d3653dbdb0d3")
+		)
+		(pin "3"
+			(uuid "184daa19-cc14-5f17-8e4a-230bf4ed8b33")
+		)
+		(pin "4"
+			(uuid "a72738e2-8df6-526e-bfec-35b898b11654")
+		)
+		(instances
+			(project "moto-bike"
+				(path "/d1ecf1c5-b472-58d1-85f3-f37a22695706/0d8e66a3-70d3-5793-a35f-69ddad4ddfc5"
+					(reference "BOX5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "moto-blocks:SYS_BIKE_OUTPUTS")
+		(at 478.79 59.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f918dedf-36bf-52fe-95c8-40d871a08e42")
+		(property "Reference" "BIKE2"
+			(at 481.39 58.29 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BIKE: warning + immobilizer loom"
+			(at 481.39 61.09 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 478.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 478.79 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 478.79 59.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4812dea7-c0a4-55d3-9d05-a67890d58207")
+		)
+		(pin "2"
+			(uuid "0d5bfe00-d20e-5eb9-984b-eb4e5087a2a0")
+		)
+		(pin "3"
+			(uuid "bd0f5cd8-254e-5aba-9e20-73d9fe14927a")
+		)
+		(pin "4"
+			(uuid "9fcd5d85-8809-5130-97b3-4098873b29eb")
+		)
+		(pin "5"
+			(uuid "9272b4ec-43cc-5cc5-8cb6-ee71eb32501f")
+		)
+		(pin "6"
+			(uuid "99139b32-6f55-5428-a88c-6cc6a779a14f")
+		)
+		(pin "7"
+			(uuid "442c0d50-d5e5-5e96-b3a9-042cfbf611fe")
+		)
+		(pin "8"
+			(uuid "97f5f407-60a4-562c-b59e-56642c5072f2")
+		)
+		(instances
+			(project "moto-bike"
+				(path "/d1ecf1c5-b472-58d1-85f3-f37a22695706/0d8e66a3-70d3-5793-a35f-69ddad4ddfc5"
+					(reference "BIKE2")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

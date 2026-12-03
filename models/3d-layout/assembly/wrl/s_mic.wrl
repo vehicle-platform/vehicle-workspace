@@ -1,0 +1,9 @@
+#VRML V2.0 utf8
+Transform { translation 0.000 0.000 0.800 children Shape { appearance Appearance { material Material { diffuseColor 0.05 0.25 0.60 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Box { size 14.000 14.000 1.600 } } }
+Transform { translation 0.000 0.000 2.500 rotation 1 0 0 1.5708 children Shape { appearance Appearance { material Material { diffuseColor 0.62 0.64 0.68 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Cylinder { radius 1.500 height 1.800 } } }
+Transform { translation -2.600 5.000 2.850 children Shape { appearance Appearance { material Material { diffuseColor 0.08 0.08 0.08 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Box { size 2.500 2.500 2.500 } } }
+Transform { translation -2.600 5.000 7.100 children Shape { appearance Appearance { material Material { diffuseColor 0.90 0.75 0.20 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Box { size 0.600 0.600 6.000 } } }
+Transform { translation -0.060 5.000 2.850 children Shape { appearance Appearance { material Material { diffuseColor 0.08 0.08 0.08 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Box { size 2.500 2.500 2.500 } } }
+Transform { translation -0.060 5.000 7.100 children Shape { appearance Appearance { material Material { diffuseColor 0.90 0.75 0.20 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Box { size 0.600 0.600 6.000 } } }
+Transform { translation 2.480 5.000 2.850 children Shape { appearance Appearance { material Material { diffuseColor 0.08 0.08 0.08 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Box { size 2.500 2.500 2.500 } } }
+Transform { translation 2.480 5.000 7.100 children Shape { appearance Appearance { material Material { diffuseColor 0.90 0.75 0.20 specularColor 0.4 0.4 0.4 shininess 0.4 } } geometry Box { size 0.600 0.600 6.000 } } }

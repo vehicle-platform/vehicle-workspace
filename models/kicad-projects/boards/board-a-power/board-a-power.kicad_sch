@@ -1,0 +1,89 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a0a97377-4d52-50f7-91e8-16004a18a4b5")
+	(paper "A3")
+	(title_block
+		(title "board-a-power")
+		(date "2026-12-02")
+		(rev "0.1")
+		(comment 1 "Standalone board project (same sheet file as in moto-bike)")
+		(comment 2 "Pin-plan based MCU nets are PROPOSALS (h743-pin-plan, g474-pin-plan v0.1)")
+	)
+	(lib_symbols)
+	(text "Board A power: fuse, TVS, buck, INA226, branches, battery sense"
+		(exclude_from_sim no)
+		(at 25.4 90 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "3cc41d99-aedd-5cec-87d6-de34c68653c3")
+	)
+	(text "board-a-power: S1 Power"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "e9260ddf-c985-5f06-ab92-c3429fd4b285")
+	)
+	(sheet
+		(at 25.4 55.88)
+		(size 70 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "19b464e6-8333-5f9c-ab8e-ccf40a4cc578")
+		(property "Sheetname" "S1 Power"
+			(at 25.4 55.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "s1-power.kicad_sch"
+			(at 25.4 81.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "board-a-power"
+				(path "/a0a97377-4d52-50f7-91e8-16004a18a4b5"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

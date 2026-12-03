@@ -1,0 +1,89 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "a79881e0-6eda-533c-89c0-97e20a18f51e")
+	(paper "A3")
+	(title_block
+		(title "safety-g474")
+		(date "2026-12-02")
+		(rev "0.1")
+		(comment 1 "Standalone board project (same sheet file as in moto-bike)")
+		(comment 2 "Pin-plan based MCU nets are PROPOSALS (h743-pin-plan, g474-pin-plan v0.1)")
+	)
+	(lib_symbols)
+	(text "safety-g474: S4 Safety"
+		(exclude_from_sim no)
+		(at 25.4 20.32 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "bb55f70c-dfdd-5b0e-8f62-136a0c55aa22")
+	)
+	(text "G474: C1-IO, C1-IMU, C2, immobilizer"
+		(exclude_from_sim no)
+		(at 25.4 90 0)
+		(effects
+			(font
+				(size 1 1)
+			)
+			(justify left top)
+		)
+		(uuid "f0292192-b16e-59af-a09e-09a5f093bfa5")
+	)
+	(sheet
+		(at 25.4 55.88)
+		(size 70 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "2172f556-3227-58e4-89fc-a89af63ba2f4")
+		(property "Sheetname" "S4 Safety"
+			(at 25.4 55.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "s4-safety.kicad_sch"
+			(at 25.4 81.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "safety-g474"
+				(path "/a79881e0-6eda-533c-89c0-97e20a18f51e"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

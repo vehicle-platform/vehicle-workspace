@@ -20,3 +20,19 @@ __pycache__/
 
 # IDE (Android Studio / IntelliJ)
 .idea/
+
+# generated 3D exports (large; the .kicad_pcb files and the generators are the source)
+/models/3d-layout/**/*.step
+/models/3d-layout/**/*.glb
+/models/3d-layout/*.obj
+/models/3d-layout/*.mtl
+/models/3d-layout/bike/
+
+# KiCad local state
+*.kicad_prl
+.history/
+*.lck
+~*.lck
+*-backups/
+fp-info-cache
+__pycache__/

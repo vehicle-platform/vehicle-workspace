@@ -1,0 +1,6 @@
+{
+  "erc": {"rule_severities": {"lib_symbol_mismatch": "ignore"}},
+  "meta": {"filename": "moto-bike-p0.kicad_pro", "version": 3},
+  "sheets": [],
+  "text_variables": {}
+}

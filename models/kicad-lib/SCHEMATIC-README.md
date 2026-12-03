@@ -103,12 +103,12 @@ LM2596HVS OUT+ (set to 5.0 V) ─ +5V ─ ESP32-S3 5V pin            (IN-/OUT- �
 
 | Option | What | Pro / con |
 |---|---|---|
-| (a) Nucleo's 3V3 output | On-board regulator | No extra part. But how much current it can supply to external sensors must be **CONFIRM**ed from UM2407. If a short circuit occurs on a long sensor cable, the MCU supply collapses too |
+| (a) Nucleo's 3V3 output | On-board regulator | No extra part. But how much current it can supply to external sensors must be **CONFIRM**ed from UM1974. If a short circuit occurs on a long sensor cable, the MCU supply collapses too |
 | (b) Separate 3.3 V LDO on Board A (`+5V` input) | Separate rail for external sensors | The MCU supply is isolated from a sensor short. The LDO and PTCs are in the procurement list (Part 1, v2.6, only if (b) is chosen) |
 
 **Proposal:** (b). Also put a series PTC or a low-value resistor on the `+3V3` end of every sensor cable that leaves the enclosure. The current budget (number of sensors × typical current) must be calculated during the decision.
 
-**`AGND` ↔ `GND` tie:** two separate nets in KiCad. So that `AGND` does not float, it is connected to `GND` at the H743 analogue reference point with a **single** 0 Ω resistor (net-tie / star connection). It is not tied anywhere else. Whether the Nucleo board's AGND pin is already connected to GND on the board must be **CONFIRM**ed from UM2407. If it is, that is the star point and no external 0 Ω is fitted.
+**`AGND` ↔ `GND` tie:** two separate nets in KiCad. So that `AGND` does not float, it is connected to `GND` at the H743 analogue reference point with a **single** 0 Ω resistor (net-tie / star connection). It is not tied anywhere else. Whether the Nucleo board's AGND pin is already connected to GND on the board must be **CONFIRM**ed from UM1974. If it is, that is the star point and no external 0 Ω is fitted.
 
 **Harness EMI (not in the schematic, in the BOM and assembly):** clip-on ferrite cores (5–7 mm) on the CAN, SPI (ADXL345), camera and 12 V cables, just outside the PG7 cable glands of the main enclosure and the Pi enclosure. These are not schematic elements. Write a note (text) on the schematic sheet and add them to the BOM manually as mechanical items (§8).
 
@@ -263,7 +263,7 @@ Not on the vehicle. The bench has its own CAN bus and **120 Ω termination at bo
 Which H743 / G474 pin goes to which function has not been written as a decision yet. The proposals are `vehicle-defs/docs/h743-pin-plan.md` and `g474-pin-plan.md` (v0.1). Order:
 1. Build S1–S5 with global labels; leave the MCU side empty.
 2. Produce the pin map in STM32CubeMX. **For M7:** FDCAN1/2, SDMMC (or SPI), I2C, SPI (ADXL ×2, MAX31856), UART (GPS, GSM), ADC (V_BAT, I_BAT, NTCs), timer capture (`GPS_PPS`, `SPARK_IN`, `WHEEL_F/R`), `TAP_*` GPIOs. **For the G474 (separate NUCLEO-G474RE, own FDCAN1 on the platform bus):** SPI (IMU), UART ×2 (radars), ring DIN ×2 (timer/DMA), `MIRROR_LED_L/R`, `DEADMAN_KICK`, `IND_L/R`, `IMMO_SET/RESET`, PN532, PIN input.
-3. Add the map to `DECISIONS.md` as an item, then connect only the used pins on the NUCLEO-H743ZI2 (CN7–CN12) and NUCLEO-G474RE (CN7/CN10).
+3. Add the map to `DECISIONS.md` as an item, then connect only the used pins on the NUCLEO-H743ZI (CN7–CN12) and NUCLEO-G474RE (CN7/CN10).
 
 ---
 
