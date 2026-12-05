@@ -77,7 +77,7 @@ Order (hardware critical path first; Gemini run 8 runs in parallel from `externa
 | T44 | Conversations + memory (D-128 items 1-3, 6): store, API, carried state, follow-up resolution, budgets, user memory, FTS search | **done 2026-11-26** (server#103: conversations, memory, follow-ups 10/10, chips, budgets, symptom fallback) | vehicle-server |
 | T45 | No-dead-end ladder + follow-up chips (D-128 item 5) | after T43, T44 | vehicle-server |
 | T46 | Streaming answers (`/chat` SSE) | after T44 | vehicle-server |
-| T47 | Mobile: chat list, temporary chat, chips, memory settings, streaming (functional only; look waits for Q-039) | **done** (mobile#55-#58 era: conversation list, temporary chat, chips, memory UI; streaming moved to T80) | vehicle-mobile |
+| T47 | Mobile: chat list, temporary chat, chips, memory settings, streaming (functional only; look waits for Q-039) | **done** (mobile#55: conversation list, temporary chat, chips, memory UI; streaming moved to T80) | vehicle-mobile |
 | T48 | D-129 alert rules in defs (schema + codegen Python/Dart) | **done 2026-11-26** (defs#199, 5 PROVISIONAL rules, Python + Dart) | vehicle-defs |
 | T49 | D-129 evaluator on vehicle-server live stream + `/alerts/stream` + `anomaly` notifications; mobile banner + P1 voice | **done 2026-11-26** (server#102 engine + SSE + replay; mobile#54 banner + P1 voice + mutes; verified end to end) | vehicle-server, vehicle-mobile |
 | T50 | After-run eval vs T41 baseline, `docs/test-results/` write-up, STATUS handoff | last | defs, workspace |
