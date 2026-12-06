@@ -18,7 +18,7 @@ You are an AI coding tool (Codex, Gemini, DeepSeek, Cursor, Aider, Copilot, …)
 - **green** — allowed; still log it.
 
 - **All repos (checked first)** — red: `.claude/*`, `AGENTS.md`, `GEMINI.md`, `CLAUDE.md`, `.github/*`, `external/vehicle-defs`, `external/*`, `gen/*`, `*/gen/*`, `misra/*`; yellow: `pyproject.toml`, `*/pyproject.toml`, `pubspec.yaml`, `package.json`, `Cargo.toml`, `*/Cargo.toml`
-- **vehicle-workspace** — red: `external-ai/log/TEMPLATE.md`, `external-ai/*`, `PLATFORM-RULES.md`, `manifest.yaml`, `scripts/*`, `setup.sh`; yellow: `STATUS.md`, `ISSUES.md`; green: `external-ai/log/*`; everything else: **yellow**
+- **vehicle-workspace** — red: `external-ai/log/TEMPLATE.md`, `external-ai/*`, `PLATFORM-RULES.md`, `manifest.yaml`, `scripts/*`, `setup.sh`; yellow: `STATUS.md`, `docs/ISSUES.md`; green: `external-ai/log/*`; everything else: **yellow**
 - **vehicle-defs** — red: `docs/DECISIONS.md`, `docs/ARCHITECTURE.md`; yellow: `docs/*`; green: `docs/ideas/*`; everything else: **red**
 - **vehicle-safety-node** — everything: **red**
 - **vehicle-io-node** — everything: **red**
@@ -97,7 +97,7 @@ Every session writes one file: `external-ai/log/YYYY-MM-DD-<tool>-<topic>.md` in
 
 ## 6. What only Claude does
 
-Red-zone edits; signal, UDS, BLE and limit changes (`/signal-change`) and every vehicle-defs edit outside `docs/`; new or changed decisions in `DECISIONS.md`; safety reviews (`safety-reviewer`) of invariant-8 modules; vehicle-bus tester changes; releases, tags and pins; synced files (`.claude/`, `AGENTS.md`, `GEMINI.md`, `PLATFORM-RULES.md`). You may update `STATUS.md` (keep ≤ 60 lines and its sections) and add rows to `ISSUES.md`.
+Red-zone edits; signal, UDS, BLE and limit changes (`/signal-change`) and every vehicle-defs edit outside `docs/`; new or changed decisions in `DECISIONS.md`; safety reviews (`safety-reviewer`) of invariant-8 modules; vehicle-bus tester changes; releases, tags and pins; synced files (`.claude/`, `AGENTS.md`, `GEMINI.md`, `PLATFORM-RULES.md`). You may update `STATUS.md` (keep ≤ 60 lines and its sections) and add rows to `docs/ISSUES.md`.
 
 ## 7. Platform rules (copied from PLATFORM-RULES.md; "Claude" there means any AI tool unless a rule names Claude's agents or skills)
 

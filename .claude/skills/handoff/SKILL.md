@@ -14,14 +14,15 @@ Goal: the next session should resume by reading only `STATUS.md` (≤60 lines), 
    - what is uncommitted: run `git -C <repo> status --short` for each repo touched this session,
    - decisions made with the user, open questions raised or resolved,
    - the next concrete step and any blockers.
-2. **Decisions:** for every decision the user made (or approved), append a `D-0NN` entry to `vehicle-defs/docs/DECISIONS.md` (next free number, date, who decided, what, why). For a resolved `Q-0NN`, move it into a decision and remove the row from the open-questions table. New open questions get a new `Q-0NN` row.
+2. **Decisions:** for every decision the user made (or approved), append a `D-0NN` entry to `vehicle-defs/docs/DECISIONS.md` (next free number, date, who decided, what, why), then regenerate the index with `python3 scripts/decisions_index.py` in vehicle-defs (CI fails on a stale `DECISIONS-INDEX.md`). For a resolved `Q-0NN`, move it into a decision and remove the row from the open-questions table. New open questions get a new `Q-0NN` row.
 3. **Rewrite `STATUS.md`** at the workspace root, keeping its sections:
    - header: phase + last updated date (absolute, e.g. 2026-09-25),
    - `Where we are` — current state, max ~8 bullets,
    - `Next up` — ordered, each item actionable and naming the skill/agent to use (e.g. "`/signal-change` add IMU messages to platform.dbc"),
-   - `Blockers / pending decisions` — reference Q-IDs,
+   - `Waiting on you` — everything only the user can do (hardware, device checks, decisions, purchases), grouped, short; drop items that are done,
+   - `Blockers` — reference Q-IDs,
    - `Recent sessions` — prepend one line for this session; keep at most 5 lines, drop the oldest.
-   Stay under 60 lines. Remove anything stale.
+   Stay under 60 lines. Remove anything stale. Move finished cards from `TASKS.md` to `docs/history/tasks-done.md` (TASKS.md lists open cards only).
 4. **Worktrees:** run `python3 scripts/worktrees.py --check` from the workspace root. List the rows marked **remove** in the reply and ask the user before running `python3 scripts/worktrees.py --prune`. Never delete a worktree marked keep/review.
 5. If a repo's `CLAUDE.md` became inaccurate (new module, changed build command), fix that line too.
 6. Reply to the user with a 3-5 line summary, list the uncommitted repos, and suggest `/clear` (or a fresh chat) to continue with a clean context.
