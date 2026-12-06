@@ -31,7 +31,7 @@
     {"repo": "vehicle-workspace", "glob": "scripts/*", "zone": "red", "why": "sync, worktree and zone tooling"},
     {"repo": "vehicle-workspace", "glob": "setup.sh", "zone": "red", "why": "clone/update tooling"},
     {"repo": "vehicle-workspace", "glob": "STATUS.md", "zone": "yellow", "why": "session handoff; keep its format (<= 60 lines, sections unchanged)"},
-    {"repo": "vehicle-workspace", "glob": "ISSUES.md", "zone": "yellow", "why": "issue table; add rows, do not close Claude's"},
+    {"repo": "vehicle-workspace", "glob": "docs/ISSUES.md", "zone": "yellow", "why": "issue table; add rows, do not close Claude's"},
     {"repo": "vehicle-workspace", "glob": "*", "zone": "yellow", "why": "workspace files"},
 
     {"repo": "vehicle-defs", "glob": "docs/ideas/*", "zone": "green", "why": "idea notes, not decisions"},

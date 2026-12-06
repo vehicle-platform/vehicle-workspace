@@ -7,10 +7,17 @@ This folder is the `vehicle-workspace` repo (manifest, setup, shared `.claude/`)
 ## Session protocol
 
 1. At session start read `STATUS.md` (short). Do NOT read the large docs. Also run `grep -l '^review: pending' external-ai/log/*.md`: pending work by other AI tools → tell the user and offer `/external-review` (D-071).
-2. Architecture: `vehicle-defs/docs/ARCHITECTURE.md` + `DECISIONS.md` first. For details, use the `docs/README.md` index or the `docs-researcher` agent.
+2. Architecture: `vehicle-defs/docs/ARCHITECTURE.md` + `DECISIONS-INDEX.md` first (generated: every decision with its status and line number, the PROVISIONAL ones and the open questions); read a single entry of `DECISIONS.md` by its line, never the whole file. For details, use the `vehicle-defs/docs/README.md` index or the `docs-researcher` agent.
 3. Broad code search → `Explore` agent. Single file/symbol → Grep/Read directly.
 4. One session = one task. When done, run `/handoff` to update `STATUS.md` and suggest `/clear`.
 5. Keep Opus for architecture and safety judgment. Bulk work goes to `sonnet`/`haiku` subagents.
+
+## Workspace layout
+
+- Root: `STATUS.md` (where we are, next up, **Waiting on you**), `TASKS.md` (open cards only, grouped by blocker), `manifest.yaml`, `PLATFORM-RULES.md`, rendered `AGENTS.md`/`GEMINI.md`.
+- `docs/`: `ISSUES.md`, `QUALITY.md` (live backlogs) and `docs/history/` (finished task cards, old analyses; not updated). Index: `docs/README.md`.
+- `external-ai/` (D-071), `scripts/`, `models/`, local-only `learning/` and `local/` (gitignored).
+- When a card is done, move its row to `docs/history/tasks-done.md`. Items only the user can do go to "Waiting on you" in STATUS.md, not into chat questions.
 
 ## Shared Claude assets (source of truth here)
 
