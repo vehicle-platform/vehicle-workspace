@@ -10,11 +10,11 @@ repos:
 
   - name: vehicle-rt-core
     url: https://github.com/vehicle-platform/vehicle-rt-core.git
-    ref: v0.13.0          # commit 0fd16de (D-103 class-A/B derived signals, D-079 health windows (49 class-A + 42 class-B), D-093 mailbox DTCs U0300-00/U3000-87, pins defs v0.26.0); v0.12.0 = a155426 (D-098 ride-summary DIDs 0xFD40-0xFD4E via services/ride_records, D-070 part 2a ride summaries, pins defs v0.22.0); v0.11.0 = babca5b (D-080 DTC freeze frames in the tester, D-086 lean sender rule (E-22), `features/derived` part 1 (28 class-A signals, D-070); pins defs v0.19.0; v0.10.0 skipped); v0.9.0 = e654120 (heartbeat 0x081 D-064, EKF lean link D-065, 0xFD03 LEAN_HEALTH D-067 + rt-core#46 follow-ups, D-068/D-069/D-075 tester rules; pins defs v0.15.0); v0.8.0 = f51b214 (D-056, ISSUES D-5: features/vehicle_republish 0x021 E2E + 0x110 at 50 ms, FDCAN2 dedicated replace-on-new TX buffers + one Tx FIFO element (M_CAN erratum); pins defs v0.5.0)
+    ref: v0.14.0          # commit 53cf59f (T13a/T13b on the NUCLEO-H743ZI: static FreeRTOS + MPU, FDCAN port behind hal/, supervised IWDG1 + DWT/WCET + size gate, key-off glue (D-138); pins defs v0.36.0); v0.13.0 = 0fd16de (D-103 class-A/B derived signals, D-079 health windows (49 class-A + 42 class-B), D-093 mailbox DTCs U0300-00/U3000-87, pins defs v0.26.0); v0.12.0 = a155426 (D-098 ride-summary DIDs 0xFD40-0xFD4E via services/ride_records, D-070 part 2a ride summaries, pins defs v0.22.0); v0.11.0 = babca5b (D-080 DTC freeze frames in the tester, D-086 lean sender rule (E-22), `features/derived` part 1 (28 class-A signals, D-070); pins defs v0.19.0; v0.10.0 skipped); v0.9.0 = e654120 (heartbeat 0x081 D-064, EKF lean link D-065, 0xFD03 LEAN_HEALTH D-067 + rt-core#46 follow-ups, D-068/D-069/D-075 tester rules; pins defs v0.15.0); v0.8.0 = f51b214 (D-056, ISSUES D-5: features/vehicle_republish 0x021 E2E + 0x110 at 50 ms, FDCAN2 dedicated replace-on-new TX buffers + one Tx FIFO element (M_CAN erratum); pins defs v0.5.0)
 
   - name: vehicle-connectivity-node
     url: https://github.com/vehicle-platform/vehicle-connectivity-node.git
-    ref: v0.5.0           # commit b338831 (pins defs v0.27.0); v0.4.0 = ceac244 (E-21: an unlocked 0x19 run ignores NRC 0x78; pins defs v0.19.0); v0.3.0 = 68d78af (D-080 DTC freeze frames, conn#31 + round-2 safety fixes conn#33; pins defs v0.18.0); v0.2.0 = 55f5e2c (telemetry v4, IMU/GPS/vehicle-signal blocks, D-059 probe env, D-068 40 DIDs + stop rule, D-069 engine-start re-ask + conn#20 follow-ups; PROJECT_VER in the image; pins defs v0.12.0); v0.1.0 = 8be145a (D-036)
+    ref: v0.6.0           # commit ab3118d (pins defs v0.36.0; tester_policy and UDS gates unchanged); v0.5.0 = b338831 (pins defs v0.27.0); v0.4.0 = ceac244 (E-21: an unlocked 0x19 run ignores NRC 0x78; pins defs v0.19.0); v0.3.0 = 68d78af (D-080 DTC freeze frames, conn#31 + round-2 safety fixes conn#33; pins defs v0.18.0); v0.2.0 = 55f5e2c (telemetry v4, IMU/GPS/vehicle-signal blocks, D-059 probe env, D-068 40 DIDs + stop rule, D-069 engine-start re-ask + conn#20 follow-ups; PROJECT_VER in the image; pins defs v0.12.0); v0.1.0 = 8be145a (D-036)
 
   - name: vehicle-safety-node   # the firmware of the separate STM32G474RE safety MCU (D-118)
     url: https://github.com/vehicle-platform/vehicle-safety-node.git
@@ -46,8 +46,8 @@ repos:
 
   - name: vehicle-mcp
     url: https://github.com/vehicle-platform/vehicle-mcp.git
-    ref: v0.2.0           # commit 4ae4f3b (D-102: tool 8 `get_ride_summary`, class-B scalars in `query_ride_history`; needs server v0.7.0); v0.1.0 = c770f23 (D-092 v0.1: seven read-only stdio history tools incl. `query_ride_history`, exact `/stats` with a `/series` fallback; no defs submodule)
+    ref: v0.3.0           # commit e4119fb (hybrid FTS5 + vector search_knowledge with citations (T60) and Turkish retrieval (T84 part), get_related over the defs knowledge graph (T61), fault catalog, symptom matcher, explain_context, get_data_card, get_ride_marks); v0.2.0 = 4ae4f3b (D-102: tool 8 `get_ride_summary`, class-B scalars in `query_ride_history`; needs server v0.7.0); v0.1.0 = c770f23 (D-092 v0.1: seven read-only stdio history tools incl. `query_ride_history`, exact `/stats` with a `/series` fallback; no defs submodule)
 
   - name: vehicle-analyzer      # CAN analyzer, web host then Tauri desktop (D-081)
     url: https://github.com/vehicle-platform/vehicle-analyzer.git
-    ref: v0.3.0           # commit 8ba50a9 (pins defs v0.26.0); v0.2.0 = 26e270f (A3 recorded sessions, A4 session comparison; pins defs v0.18.0); v0.1.0 = fb31cac (A1 cluster, A2 `/ws/live` client; pins defs v0.18.0)
+    ref: v0.4.0           # commit 60b976e (osv audit fixes (cookie, serde_json, url), ShutdownRequest/ShutdownAck in the virtual bus; pins defs v0.36.0); v0.3.0 = 8ba50a9 (pins defs v0.26.0); v0.2.0 = 26e270f (A3 recorded sessions, A4 session comparison; pins defs v0.18.0); v0.1.0 = fb31cac (A1 cluster, A2 `/ws/live` client; pins defs v0.18.0)
