@@ -8,7 +8,7 @@
 ## Where we are
 
 - **Repos:** 12 platform repos + `vehicle-workspace`, public (D-033). Decisions up to **D-153**, questions up to **Q-046**; many recent decisions are PROVISIONAL (Claude) and wait for a batch review (see the index).
-- **Versions:** every consumer repo pins defs **v0.36.0** (2026-12-10 sync). Released: server v0.9.0, mobile v0.6.0; release-ready on main, tags pending (see Waiting on you): rt-core v0.14.0, conn v0.6.0, mcp v0.3.0, analyzer v0.4.0 (manifest PR vehicle-workspace#312 waits for the tags). Every alert rule and threshold is PROVISIONAL and validated on synthetic data only.
+- **Versions:** every consumer repo pins defs **v0.36.0** (2026-12-10 sync). Released and in the manifest: rt-core v0.14.0, conn v0.6.0, mcp v0.3.0, analyzer v0.4.0 (2026-12-10), server v0.9.0, mobile v0.6.0. Every alert rule and threshold is PROVISIONAL and validated on synthetic data only.
 - **Firmware:** rt-core runs on the NUCLEO-H743ZI (MB1137, D-147): T13a (static FreeRTOS, DMA region + MPU) flashed and boot-verified; T13b done: slice 1 FDCAN behind `hal/` (#107), slice 2 supervised IWDG1 + DWT/WCET + run-time stats + size gate (#108, T89 rt-core side), slice 3 key-off glue behind `hal/power_io` (#109, two safety reviews; no caller yet, PF2/PF3 not in the `.ioc`); bench steps `tests/bench/fdcan_loopback.md` not yet run on the board. safety-node waits for the NUCLEO-G474RE (ordered).
 - **Rider assistant (server + mcp):** deterministic router, template-first answers (comparisons and fact plans too), output filter, streaming `/chat/stream`, answer cache, LLM circuit breaker, schema-checked tool arguments, defs knowledge graph (`get_related`), hybrid RAG with sources (Turkish floor opt-in), cloud routing with redaction (default off). Eval: dev 89-90 % vs frozen held-out 66 % en / 78 % tr, forbidden 0.
 - **Mobile (Kanthaka):** cockpit theme, logo + intro, Garage/Logbook/Assistant, Signals screen (271 signals), riding mode, P1/P2 voice alerts, bike-live auto session and assistant dispatcher (both untested on the Redmi).
@@ -26,7 +26,6 @@
 
 ## Waiting on you
 
-- **Release tags (auto mode refuses them for Claude):** `gh release create v0.14.0 -R vehicle-platform/vehicle-rt-core --target 53cf59f645d39c5baf18a03edac5e5dcf103256c --title v0.14.0 --generate-notes`; same for `vehicle-connectivity-node` v0.6.0 `--target ab3118d1708932d9a001cbf2a171f4e757cf28c8`, `vehicle-mcp` v0.3.0 `--target e4119fb2fe86a08d54406bab2300842f71bad331`, `vehicle-analyzer` v0.4.0 `--target 60b976e96d3e19632fcf4d681cce5240459d52a2`; then Claude merges vehicle-workspace#312.
 - **Disk:** the Mac was full on 2026-12-10 (49 merged worktrees removed, ~5 GB free); `~/Library/Caches` 8 GB, `~/.cache` 4 GB and `local/models` 5.5 GB are your call.
 - **Hardware:** CubeMX GUI check of both `.ioc` files (runbook prerequisites); 3.3 V CAN transceivers from the plan B list (T90); buy the P1 items of `vehicle-defs/docs/hardware-procurement-list.md` ("Buy next"); G474 arrival.
 - **Device checks:** T94 UI on the phone and the web build; Redmi tests of bike live (T86) and the dispatcher button tests (T87); Pi check of the llama limits (systemd-analyze, real load).
