@@ -2,7 +2,7 @@
 
 > Keep it short (≤60 lines). Updated by the `/handoff` skill. Three parts: where we are, what comes next, what waits on the user. "Recent sessions" keeps at most 5 one-line entries. Open task cards: `TASKS.md` (finished ones: `docs/history/tasks-done.md`). Decisions: `vehicle-defs/docs/DECISIONS-INDEX.md` (generated; lists the PROVISIONAL ones and the open questions).
 
-**Phase:** 0, hardware bring-up + rider assistant. **Last updated:** 2026-12-10.
+**Phase:** 0, hardware bring-up + rider assistant. **Last updated:** 2026-12-11.
 **Working mode (2026-12-06):** the user starts a second project in parallel and has less time. Claude keeps working in worktrees, merges its own green PRs, and collects everything that needs the user in "Waiting on you" below instead of asking one by one.
 
 ## Where we are
@@ -13,13 +13,13 @@
 - **Rider assistant (server + mcp):** deterministic router, template-first answers (comparisons and fact plans too), output filter, streaming `/chat/stream`, answer cache, LLM circuit breaker, schema-checked tool arguments, defs knowledge graph (`get_related`), hybrid RAG with sources (Turkish floor opt-in), cloud routing with redaction (default off). Eval: dev 89-90 % vs frozen held-out 66 % en / 78 % tr, forbidden 0.
 - **Mobile (Kanthaka):** cockpit theme, logo + intro, Garage/Logbook/Assistant, Signals screen (271 signals), riding mode, P1/P2 voice alerts, bike-live auto session and assistant dispatcher (both untested on the Redmi).
 - **Pi 5:** server, mcp, llama and Kuksa (replay 31/31) run; the supply is marginal, so no Pi benchmarks (the 27 W supply is deferred by the user).
-- **Learning hub:** local `learning/` (gitignored), 160 pages indexed in `learning/INDEX.md`; every new mechanism gets a page (night run 2026-12-06: server 12-16, mcp 08).
+- **Learning hub:** local `learning/` (gitignored), indexed in `learning/INDEX.md` (#152-#156 added 2026-12-11: key-off glue, bench runbook + CAN plan B, version sync, supply-chain audit, T13c). Rule: every landed mechanism or process gets a page in the same session (CLAUDE.md item 4, `/handoff` step 5, workspace#314).
 - **External tools:** no pending logs; Gemini runs 1-9 closed.
 
 ## Next up (Claude, in order)
 
 1. **Bench session when the G474 arrives:** follow `vehicle-defs/docs/two-board-bringup-runbook.md` (defs#267): flash both, FDCAN internal loopback on each, then the first platform-bus link H743 FDCAN2 ↔ G474 (no SN65HVD230 modules available: plan B wired-AND bench link, runbook section 8, T90). T6 pre-check done 2026-12-10 (local `local/cubemx/t6-check-2026-12-10/report.md`: G474 clean; H743 clean except the 11 PROVISIONAL v0.2 pins not yet in the `.ioc`). Then the safety-node T13 wiring (`safety-reviewer` for every invariant-8 file).
-2. **Until then (board-free):** T13c on rt-core: EKF + comms tasks registered with the watchdog and bracketed by the WCET probes, the key-off glue's single call site, the PF2/PF3 (KL15/HOLD) pins into the `.ioc` (red zone: user GUI check), watchdog follow-ups in `cubemx/README.md`; T89 safety-node side with the G474.
+2. **Until then (board-free):** T13c slice 2 on rt-core: derived-signal task, log writer, real KL15/HOLD (needs PF2/PF3 in the `.ioc`, user GUI) and IMU ports, count every unplanned reset in the latch, the slice-1 MINORs (`cubemx/README.md`). Slice 1 done (rt-core#111: supervised `ekfTask` 20 ms + `commsTask` 1 ms, IWDG fed only when both alive counters move within 150 ms, key-off glue single call site, tester closed on a reset-loop latch or a TX-incapable vehicle port; fail-closed stubs for IMU and KL15). T89 safety-node side with the G474.
 3. **Assistant:** live-model eval of the new tools (KG, comparisons); T84 more Turkish questions + end-to-end citation eval; the held-out gap (T52/T53); T45 check.
 4. **Docs findings from the learning pass:** D-113 item 2, D-037 0x19 sub-function limits (E-23), linux-node pin text v0.31.0 vs v0.35.0, HeartbeatLinux 0x085 sender (details: `learning/repos/*/QUESTIONS.md`).
 5. **Learning pass leftovers:** rt-core 07-08, defs 10-13, conn + linux-node backbone, Hızlı Tur for 7 repos; publish the 66 unpublished pages.
@@ -37,8 +37,8 @@
 - G474 board (safety-node bring-up), CAN transceivers (plan B bench link until bought, T90), the G1 listen-only capture (T16, Q-001/Q-031) and real rides (threshold tuning, T14, T62-T64). Q-042 parked.
 
 ## Recent sessions
+- 2026-12-11: T13c slice 1 (rt-core#111, two safety reviews), learning-artifact rule into CLAUDE.md + `/handoff` (workspace#314), learning pages #152-#156, release tags v0.14.0/v0.6.0/v0.3.0/v0.4.0 + manifest#312, Mac caches cleared (14 GB free).
 - 2026-12-10: review + sync: analyzer osv fixes (#92), T13b slice 3 key-off glue (rt-core#109), all consumers on defs v0.36.0, release prep rt-core v0.14.0 / conn v0.6.0 / mcp v0.3.0 / analyzer v0.4.0, bench runbook + CAN plan B (defs#267), T6 pre-check; 13 PRs.
 - 2026-12-06 (day): workspace tidy-up (TASKS split into open/archive, loose root docs into `docs/`, STATUS rewritten), generated decision index, procurement list v3.2.
 - 2026-12-06 (night): assistant hardening T82, T81, T79, T61 (+ chat wiring), T83, T84 partial; 9 PRs merged, 6 learning pages; server v0.9.0.
 - 2026-12-05: mobile T93 leftovers, opt-in save bug, defs v0.36.0, Signals screen + landscape, T80 streaming; 9 PRs.
-- 2026-12-04 (later): T78 eval hardening, T13b slice 1 (two safety reviews), cockpit UI + Kanthaka brand, riding mode + voice alerts; 15 PRs.
