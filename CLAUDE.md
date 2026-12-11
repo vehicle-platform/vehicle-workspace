@@ -9,8 +9,9 @@ This folder is the `vehicle-workspace` repo (manifest, setup, shared `.claude/`)
 1. At session start read `STATUS.md` (short). Do NOT read the large docs. Also run `grep -l '^review: pending' external-ai/log/*.md`: pending work by other AI tools → tell the user and offer `/external-review` (D-071).
 2. Architecture: `vehicle-defs/docs/ARCHITECTURE.md` + `DECISIONS-INDEX.md` first (generated: every decision with its status and line number, the PROVISIONAL ones and the open questions); read a single entry of `DECISIONS.md` by its line, never the whole file. For details, use the `vehicle-defs/docs/README.md` index or the `docs-researcher` agent.
 3. Broad code search → `Explore` agent. Single file/symbol → Grep/Read directly.
-4. One session = one task. When done, run `/handoff` to update `STATUS.md` and suggest `/clear`.
-5. Keep Opus for architecture and safety judgment. Bulk work goes to `sonnet`/`haiku` subagents.
+4. Every mechanism, process or optimisation that lands gets a learning artifact in the local `learning/` tree in the same session (`/handoff` step 5); decision and task entries alone are not enough.
+5. One session = one task. When done, run `/handoff` to update `STATUS.md` and suggest `/clear`.
+6. Keep Opus for architecture and safety judgment. Bulk work goes to `sonnet`/`haiku` subagents.
 
 ## Workspace layout
 
