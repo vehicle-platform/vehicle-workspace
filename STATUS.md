@@ -13,7 +13,7 @@
 - **Rider assistant (server + mcp):** deterministic router, template-first answers (comparisons and fact plans too), output filter, streaming `/chat/stream`, answer cache, LLM circuit breaker, schema-checked tool arguments, defs knowledge graph (`get_related`), hybrid RAG with sources (Turkish floor opt-in), cloud routing with redaction (default off). Eval: dev 89-90 % vs frozen held-out 66 % en / 78 % tr, forbidden 0.
 - **Mobile (Kanthaka):** cockpit theme, logo + intro, Garage/Logbook/Assistant, Signals screen (271 signals), riding mode, P1/P2 voice alerts, bike-live auto session and assistant dispatcher (both untested on the Redmi).
 - **Pi 5:** server, mcp, llama and Kuksa (replay 31/31) run; the supply is marginal, so no Pi benchmarks (the 27 W supply is deferred by the user).
-- **Learning hub:** local `learning/` (gitignored), indexed in `learning/INDEX.md` (#157-#159 added 2026-12-13: reset latch, derived task + AXI SRAM, ride log). Rule: every landed mechanism or process gets a page in the same session (CLAUDE.md item 4, `/handoff` step 5, workspace#314).
+- **Learning hub:** local `learning/` (gitignored), indexed in `learning/INDEX.md` (#157-#160 added 2026-12-13: reset latch, derived task + AXI SRAM, ride log, no-dead-end ladder). Rule: every landed mechanism or process gets a page in the same session (CLAUDE.md item 4, `/handoff` step 5, workspace#314).
 - **External tools:** no pending logs; Gemini runs 1-9 closed.
 
 ## Next up (Claude, in order)
@@ -22,7 +22,7 @@
 2. **Until then (board-free):** SDMMC1 card port + log task on rt-core (D-154; FatFs comes through CubeMX, requirements in `src/hal/README.md`); DID 0xFD04 `RESET_STATUS` (D-155 item 4): defs#269, then the rt-core draft PR `claude/reset-did` once the defs tag exists. Real KL15/HOLD and IMU ports need PF2/PF3 in the `.ioc` (user GUI). T89 safety-node side with the G474.
 3. **Assistant:** live-model eval of the new tools (KG, comparisons); T84 more Turkish questions + end-to-end citation eval; the held-out gap (T52/T53). T45 and T85 are closed.
 4. **Docs findings from the learning pass:** D-113 item 2 (REQ ids in consumer test names + CI grep, with the next touch of each CI; audit 2026-12-13: all 25 test references in `requirements/` point at existing tests). Done 2026-12-13: D-037 sub-functions (defs#268), pin text (linux-node#45, conn#73). 0x085 sender: ISSUES E-32.
-5. **Learning pass leftovers:** rt-core 07-08, defs 10-13, conn + linux-node backbone, Hızlı Tur for 7 repos; publish the 69 unpublished pages.
+5. **Learning pass leftovers:** rt-core 07-08, defs 10-13, conn + linux-node backbone, Hızlı Tur for 7 repos; publish the 70 unpublished pages.
 
 ## Waiting on you
 
@@ -38,7 +38,7 @@
 - G474 board (safety-node bring-up), CAN transceivers (plan B bench link until bought, T90), the G1 listen-only capture (T16, Q-001/Q-031) and real rides (threshold tuning, T14, T62-T64). Q-042 parked.
 
 ## Recent sessions
-- 2026-12-13: T13c slice 2 (rt-core#112, #113, #114; D-154, D-155 in defs#268), T45 closed (server#153), T85 closed, pin texts, learning pages #157-#159.
+- 2026-12-13: T13c slice 2 (rt-core#112, #113, #114; D-154, D-155 in defs#268), T45 closed (server#153), T85 closed, pin texts, learning pages #157-#160.
 - 2026-12-11: T13c slice 1 (rt-core#111, two safety reviews), learning-artifact rule into CLAUDE.md + `/handoff` (workspace#314), learning pages #152-#156, release tags v0.14.0/v0.6.0/v0.3.0/v0.4.0 + manifest#312, Mac caches cleared (14 GB free).
 - 2026-12-10: review + sync: analyzer osv fixes (#92), T13b slice 3 key-off glue (rt-core#109), all consumers on defs v0.36.0, release prep rt-core v0.14.0 / conn v0.6.0 / mcp v0.3.0 / analyzer v0.4.0, bench runbook + CAN plan B (defs#267), T6 pre-check; 13 PRs.
 - 2026-12-06 (day): workspace tidy-up (TASKS split into open/archive, loose root docs into `docs/`, STATUS rewritten), generated decision index, procurement list v3.2.
