@@ -19,13 +19,14 @@
 ## Next up (Claude, in order)
 
 1. **Bench session when the G474 arrives:** follow `vehicle-defs/docs/two-board-bringup-runbook.md` (defs#267): flash both, FDCAN internal loopback on each, then the first platform-bus link H743 FDCAN2 ↔ G474 (no SN65HVD230 modules available: plan B wired-AND bench link, runbook section 8, T90). T6 pre-check done 2026-12-10 (local `local/cubemx/t6-check-2026-12-10/report.md`: G474 clean; H743 clean except the 11 PROVISIONAL v0.2 pins not yet in the `.ioc`). Then the safety-node T13 wiring (`safety-reviewer` for every invariant-8 file).
-2. **Until then (board-free):** SDMMC1 card port + log task on rt-core (D-154; FatFs comes through CubeMX, requirements in `src/hal/README.md`); defs `/signal-change` for the reset cause and count (D-155 item 4). Real KL15/HOLD and IMU ports need PF2/PF3 in the `.ioc` (user GUI). T89 safety-node side with the G474.
+2. **Until then (board-free):** SDMMC1 card port + log task on rt-core (D-154; FatFs comes through CubeMX, requirements in `src/hal/README.md`); DID 0xFD04 `RESET_STATUS` (D-155 item 4): defs#269, then the rt-core draft PR `claude/reset-did` once the defs tag exists. Real KL15/HOLD and IMU ports need PF2/PF3 in the `.ioc` (user GUI). T89 safety-node side with the G474.
 3. **Assistant:** live-model eval of the new tools (KG, comparisons); T84 more Turkish questions + end-to-end citation eval; the held-out gap (T52/T53). T45 and T85 are closed.
-4. **Docs findings from the learning pass:** D-113 item 2 (REQ ids in consumer test names + CI grep, with the next touch of each CI). Done 2026-12-13: D-037 sub-functions (defs#268), pin text (linux-node#45, conn#73). 0x085 sender: ISSUES E-32.
+4. **Docs findings from the learning pass:** D-113 item 2 (REQ ids in consumer test names + CI grep, with the next touch of each CI; audit 2026-12-13: all 25 test references in `requirements/` point at existing tests). Done 2026-12-13: D-037 sub-functions (defs#268), pin text (linux-node#45, conn#73). 0x085 sender: ISSUES E-32.
 5. **Learning pass leftovers:** rt-core 07-08, defs 10-13, conn + linux-node backbone, Hızlı Tur for 7 repos; publish the 69 unpublished pages.
 
 ## Waiting on you
 
+- **Release tag:** vehicle-defs v0.37.0 (DID 0xFD04, defs#269); the rt-core side waits for it.
 - **Disk:** the Mac was full on 2026-12-10 (49 merged worktrees removed, ~5 GB free); `~/Library/Caches` 8 GB, `~/.cache` 4 GB and `local/models` 5.5 GB are your call.
 - **Hardware:** CubeMX GUI check of both `.ioc` files (runbook prerequisites); 3.3 V CAN transceivers from the plan B list (T90); buy the P1 items of `vehicle-defs/docs/hardware-procurement-list.md` ("Buy next"); G474 arrival.
 - **Device checks:** T94 UI on the phone and the web build; Redmi tests of bike live (T86) and the dispatcher button tests (T87); Pi check of the llama limits (systemd-analyze, real load).
