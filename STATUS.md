@@ -2,7 +2,7 @@
 
 > Keep it short (≤60 lines). Updated by the `/handoff` skill. Three parts: where we are, what comes next, what waits on the user. "Recent sessions" keeps at most 5 one-line entries. Open task cards: `TASKS.md` (finished ones: `docs/history/tasks-done.md`). Decisions: `vehicle-defs/docs/DECISIONS-INDEX.md` (generated; lists the PROVISIONAL ones and the open questions).
 
-**Phase:** 0, hardware bring-up + rider assistant. **Last updated:** 2026-12-13.
+**Phase:** 0, hardware bring-up + rider assistant. **Last updated:** 2026-12-16.
 **Working mode (2026-12-06):** the user starts a second project in parallel and has less time. Claude keeps working in worktrees, merges its own green PRs, and collects everything that needs the user in "Waiting on you" below instead of asking one by one.
 
 ## Where we are
@@ -15,6 +15,7 @@
 - **Pi 5:** server, mcp, llama and Kuksa (replay 31/31) run; the supply is marginal, so no Pi benchmarks (the 27 W supply is deferred by the user).
 - **Learning hub:** local `learning/` (gitignored), indexed in `learning/INDEX.md` (#157-#160 added 2026-12-13: reset latch, derived task + AXI SRAM, ride log, no-dead-end ladder). Rule: every landed mechanism or process gets a page in the same session (CLAUDE.md item 4, `/handoff` step 5, workspace#314).
 - **External tools:** no pending logs; Gemini runs 1-9 closed.
+- **T88 (2026-12-16):** vibration, spark and charging-ripple features on the H743 (D-156 PROVISIONAL): defs frames 0x400-0x404 (defs#275, untagged), rt-core pure FFT/vib/spark cores (#118) and the ADXL345 SPI driver + vibTask behind `RTCORE_VIB` (off, #119, safety review: no blocker, MAJOR SPI mode-3 fixed). Not run on a board; spark capture is a stub until TIM4 is set in the `.ioc`; no CAN sender until the defs tag. BLE pairing provisionally decided (D-157), so T28 is unblocked. T53 embedding router merged opt-in and off (server#154, defs#276: dev neutral, held-out +2 en / -2 tr, 9 ms).
 
 ## Next up (Claude, in order)
 
@@ -26,12 +27,13 @@
 
 ## Waiting on you
 
-- **Release tag:** vehicle-defs v0.37.0 (DID 0xFD04, defs#269 merged); rt-core draft #116 waits for it.
+- **Release tag:** vehicle-defs v0.37.0 (DID 0xFD04 defs#269 + T88 frames 0x400-0x404 defs#275); rt-core draft #116 and the T88 CAN sender wait for it.
+- **T88 follow-ups:** approve VSS paths for the new frames (D-004; proposal `Vehicle.Motorcycle.Vibration.*`, `.Ignition.*`, `.Charging.*` in D-156 item 5); CubeMX GUI: TIM4 CH1 prescaler + interrupt for the spark clip, PF9/PF10 ADXL345 data-ready, SPI1 8-bit mode 3 with keep-IO-state (`vehicle-rt-core/tests/bench/vibration_spark.md`).
 - **Bench (H743, no G474 needed):** ride log card, `vehicle-rt-core/tests/bench/ride_log_card.md` (build with `-DRTCORE_LOG_CARD=ON`, microSD on the NUCLEO's SDMMC1 pins).
 - **Disk:** the Mac was full on 2026-12-10 (49 merged worktrees removed, ~5 GB free); `~/Library/Caches` 8 GB, `~/.cache` 4 GB and `local/models` 5.5 GB are your call.
 - **Hardware:** CubeMX GUI check of both `.ioc` files (runbook prerequisites); 3.3 V CAN transceivers from the plan B list (T90); buy the P1 items of `vehicle-defs/docs/hardware-procurement-list.md` ("Buy next"); G474 arrival.
 - **Device checks:** T94 UI on the phone and the web build; Redmi tests of bike live (T86) and the dispatcher button tests (T87); Pi check of the llama limits (systemd-analyze, real load).
-- **Decisions:** batch review of the PROVISIONAL decisions (list in `DECISIONS-INDEX.md`), newest first D-154 (ride log) and D-155 (one unplanned reset drops the QM tasks until the next power cycle); may the Pi send its heartbeat 0x085 (E-32); Q-046 cloud host (unblocks T85 fully); Q-041 BLE pairing (T28/T29); Q-008 time sync (you lean to (d) → (a) → (b)); T76 visibility split: inventory `local/visibility-split/2026-12-13-inventory.md` (nothing public is reverse-engineered today; recommendation: private `vehicle-pack-cl250` before the G1 capture; 2 questions at the end); T74: VSS already has `Vehicle.LeanAngle` (motorbike profile) and `Orientation.Roll` (6.1), so the draft is a small issue (side stand, align the profile), `local/upstream-drafts/`, submit under your name if you agree; T88 H743 DSP offload (yes/no); T69 SIL placement.
+- **Decisions:** batch review of the PROVISIONAL decisions (list in `DECISIONS-INDEX.md`), newest first D-156 (T88 features on the H743), D-157 (BLE pairing: Just Works in a physical pairing window), D-154 (ride log) and D-155 (one unplanned reset drops the QM tasks until the next power cycle); may the Pi send its heartbeat 0x085 (E-32); Q-046 cloud host (unblocks T85 fully); Q-041 BLE pairing (T28/T29); Q-008 time sync (you lean to (d) → (a) → (b)); T76 visibility split: inventory `local/visibility-split/2026-12-13-inventory.md` (nothing public is reverse-engineered today; recommendation: private `vehicle-pack-cl250` before the G1 capture; 2 questions at the end); T74: VSS already has `Vehicle.LeanAngle` (motorbike profile) and `Orientation.Roll` (6.1), so the draft is a small issue (side stand, align the profile), `local/upstream-drafts/`, submit under your name if you agree; T88 H743 DSP offload (yes/no); T69 SIL placement.
 - **Other:** Renovate GitHub App; keystore + applicationId (T34); monorepo yes/no (T35); CL250 service manual numbers (T9); KiCad S-sheets (T5).
 
 ## Blockers
@@ -39,8 +41,8 @@
 - G474 board (safety-node bring-up), CAN transceivers (plan B bench link until bought, T90), the G1 listen-only capture (T16, Q-001/Q-031) and real rides (threshold tuning, T14, T62-T64). Q-042 parked.
 
 ## Recent sessions
+- 2026-12-16: T88 slices 1-2 (defs#275 D-156/D-157, rt-core#118 FFT/vib/spark cores, #119 ADXL345 driver + vibTask, safety review fixed), T53 embedding router opt-in (server#154, defs#276); Duet session was on another project, work ran in subagents.
 - 2026-12-13: T13c slice 2 (rt-core#112-#115 + SDMMC1 driver/log task #117; D-154, D-155 in defs#268; DID 0xFD04 defs#269, D-154 status defs#270, VSS motorbike-profile correction defs#271), T45 closed (server#153), T85 closed, pin texts, T74/T76 drafts, learning pages #157-#163.
 - 2026-12-11: T13c slice 1 (rt-core#111, two safety reviews), learning-artifact rule into CLAUDE.md + `/handoff` (workspace#314), learning pages #152-#156, release tags v0.14.0/v0.6.0/v0.3.0/v0.4.0 + manifest#312, Mac caches cleared (14 GB free).
 - 2026-12-10: review + sync: analyzer osv fixes (#92), T13b slice 3 key-off glue (rt-core#109), all consumers on defs v0.36.0, release prep rt-core v0.14.0 / conn v0.6.0 / mcp v0.3.0 / analyzer v0.4.0, bench runbook + CAN plan B (defs#267), T6 pre-check; 13 PRs.
 - 2026-12-06 (day): workspace tidy-up (TASKS split into open/archive, loose root docs into `docs/`, STATUS rewritten), generated decision index, procurement list v3.2.
-- 2026-12-06 (night): assistant hardening T82, T81, T79, T61 (+ chat wiring), T83, T84 partial; 9 PRs merged, 6 learning pages; server v0.9.0.
